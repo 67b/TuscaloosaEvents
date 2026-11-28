@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-11-28T18:02:10.188Z",
+  "updatedAt": "2026-11-28T18:04:50.410Z",
   "timezone": "America/Chicago",
   "weatherSource": "https://api.weather.gov/",
-  "weatherUpdatedAt": "2026-11-28T18:02:10.188Z",
+  "weatherUpdatedAt": "2026-11-28T18:04:50.410Z",
   "sources": [
     "University of Alabama",
     "Alabama Athletics",
@@ -10,7 +10,10 @@
     "Tuscaloosa Public Library",
     "Mercedes-Benz Amphitheater"
   ],
-  "warnings": [],
+  "warnings": [
+    "Visit Tuscaloosa: https://visittuscaloosa.com/wp-json/kraken/v1/events-expanded?date_filter=true&start_date=2026-11-28&end_date=2026-12-28&per_page=50&page=1: HTTP 403. Retained 91 upcoming event(s) from the previous snapshot.",
+    "Tuscaloosa Public Library: https://www.tuscaloosa-library.org/wp-json/tribe/events/v1/events?start_date=2026-11-28&end_date=2026-12-28&per_page=50&page=1: HTTP 403. Retained 48 upcoming event(s) from the previous snapshot."
+  ],
   "events": [
     {
       "id": "visit-19952_20261128",
@@ -573,7 +576,7 @@
       "timeStatus": "confirmed",
       "venue": "Weaver Bolden Branch",
       "address": "2522 Lanier Ave, Tuscaloosa, AL, 35401",
-      "description": "Come to the Weaver Bolden Sewing Lab for all your sewing needs! Sign up for an hour slot (2:30, 3:30, and 4:30) for one-on-one instruction on our sewing machines. Bring a project you are working on, a simple repair or alteration, or learn...",
+      "description": "Come to the Weaver Bolden Sewing Lab for all your sewing needs! Sign up for an hour slot (2:30, 3:30, and 4:30) for one-on-one instruction on our sewing machines. Bring a project you are working on, a simple repair or alteration, or learn....",
       "category": "Library",
       "isVirtual": false,
       "weather": {
@@ -1255,7 +1258,7 @@
       "timeStatus": "confirmed",
       "venue": "Weaver Bolden Branch",
       "address": "2522 Lanier Ave, Tuscaloosa, AL, 35401",
-      "description": "Drop into the Open Sewing Lab for all your sewing needs! Bring a project you are working on, a simple repair or alteration, or learn to sew by making a small project such as a pot holder, grocery bag keeper, or drawstring bag. For lessons...",
+      "description": "Drop into the Open Sewing Lab for all your sewing needs! Bring a project you are working on, a simple repair or alteration, or learn to sew by making a small project such as a pot holder, grocery bag keeper, or drawstring bag. For lessons....",
       "category": "Library",
       "isVirtual": false,
       "weather": {
@@ -1650,7 +1653,7 @@
       "timeStatus": "confirmed",
       "venue": "Weaver Bolden Branch",
       "address": "2522 Lanier Ave, Tuscaloosa, AL, 35401",
-      "description": "Come to the Weaver Bolden Sewing Lab for all your sewing needs! Sign up for an hour slot (2:30, 3:30, and 4:30) for one-on-one instruction on our sewing machines. Bring a project you are working on, a simple repair or alteration, or learn...",
+      "description": "Come to the Weaver Bolden Sewing Lab for all your sewing needs! Sign up for an hour slot (2:30, 3:30, and 4:30) for one-on-one instruction on our sewing machines. Bring a project you are working on, a simple repair or alteration, or learn....",
       "category": "Library",
       "isVirtual": false
     },
@@ -1665,7 +1668,7 @@
       "timeStatus": "confirmed",
       "venue": "Main Library – Rotary Room",
       "address": "1801 Jack Warner PKWY, Tuscaloosa, AL, 35401",
-      "description": "The program will work similarly to a book club. Patrons will gather monthly to listen to one album all the way through together without distractions. We will have a discussion afterwards. Guests from the community, such as local musicians...",
+      "description": "The program will work similarly to a book club. Patrons will gather monthly to listen to one album all the way through together without distractions. We will have a discussion afterwards. Guests from the community, such as local musicians....",
       "category": "Library",
       "isVirtual": false
     },
@@ -1890,7 +1893,7 @@
       "timeStatus": "confirmed",
       "venue": "Weaver Bolden Branch",
       "address": "2522 Lanier Ave, Tuscaloosa, AL, 35401",
-      "description": "Drop into the Open Sewing Lab for all your sewing needs! Bring a project you are working on, a simple repair or alteration, or learn to sew by making a small project such as a pot holder, grocery bag keeper, or drawstring bag. For lessons...",
+      "description": "Drop into the Open Sewing Lab for all your sewing needs! Bring a project you are working on, a simple repair or alteration, or learn to sew by making a small project such as a pot holder, grocery bag keeper, or drawstring bag. For lessons....",
       "category": "Library",
       "isVirtual": false
     },
@@ -2250,7 +2253,7 @@
       "timeStatus": "confirmed",
       "venue": "Weaver Bolden Branch",
       "address": "2522 Lanier Ave, Tuscaloosa, AL, 35401",
-      "description": "Come to the Weaver Bolden Sewing Lab for all your sewing needs! Sign up for an hour slot (2:30, 3:30, and 4:30) for one-on-one instruction on our sewing machines. Bring a project you are working on, a simple repair or alteration, or learn...",
+      "description": "Come to the Weaver Bolden Sewing Lab for all your sewing needs! Sign up for an hour slot (2:30, 3:30, and 4:30) for one-on-one instruction on our sewing machines. Bring a project you are working on, a simple repair or alteration, or learn....",
       "category": "Library",
       "isVirtual": false
     },
@@ -2550,7 +2553,7 @@
       "timeStatus": "confirmed",
       "venue": "Weaver Bolden Branch",
       "address": "2522 Lanier Ave, Tuscaloosa, AL, 35401",
-      "description": "Drop into the Open Sewing Lab for all your sewing needs! Bring a project you are working on, a simple repair or alteration, or learn to sew by making a small project such as a pot holder, grocery bag keeper, or drawstring bag. For lessons...",
+      "description": "Drop into the Open Sewing Lab for all your sewing needs! Bring a project you are working on, a simple repair or alteration, or learn to sew by making a small project such as a pot holder, grocery bag keeper, or drawstring bag. For lessons....",
       "category": "Library",
       "isVirtual": false
     },
