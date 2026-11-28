@@ -2,6 +2,9 @@ import { cleanText, parseTime, TIMEZONE } from "./normalize.mjs";
 
 export const VISIT = "Visit Tuscaloosa";
 export const LIBRARY = "Tuscaloosa Public Library";
+export const ARTS_COUNCIL = "The Arts Council of Tuscaloosa";
+const artsCalendar = "https://tuscarts.org/calendar";
+const artsFeed = "https://tuscarts.org/fetch/calendar/";
 const visitApi = "https://visittuscaloosa.com/wp-json/kraken/v1/events-expanded";
 const libraryApi = "https://www.tuscaloosa-library.org/wp-json/tribe/events/v1/events";
 const pageSize = 50;
@@ -49,12 +52,9 @@ function sourceLink(value, api) {
   return value;
 }
 
-function visitEvent(row) {
-  const fields = row.acf;
-  const date = visitDate(fields.event_start_date);
-  const lastDay = fields.event_end_date ? visitDate(fields.event_end_date) : date;
-  const time = parseTime(fields.event_start_time);
-  const endTime = parseTime(fields.event_end_time);
+function localEventTimes(date, lastDay, startText, endText) {
+  const time = parseTime(startText);
+  const endTime = parseTime(endText);
   const start = wallTime(date, time ?? undefined);
   let end;
   if (!time) {
@@ -66,9 +66,16 @@ function visitEvent(row) {
   } else {
     end = fromInstant(new Date(Date.parse(wallTime(lastDay, time)) + 3600000));
   }
+  return { start, end, allDay: !time, timeStatus: time ? "confirmed" : "unknown" };
+}
+
+function visitEvent(row) {
+  const fields = row.acf;
+  const date = visitDate(fields.event_start_date);
+  const lastDay = fields.event_end_date ? visitDate(fields.event_end_date) : date;
   return {
     id: `visit-${row.id}`, title: row.title, source: VISIT, sourceUrl: sourceLink(row.link, visitApi),
-    start, end, allDay: !time, timeStatus: time ? "confirmed" : "unknown",
+    ...localEventTimes(date, lastDay, fields.event_start_time, fields.event_end_time),
     venue: fields.events_addr_multi,
     address: [fields.events_addr1, fields.events_addr2, fields.events_city, fields.events_state, fields.events_zip].filter(Boolean).join(", "),
     category: "Community"
@@ -129,4 +136,44 @@ export function fetchLibraryEvents(getText, now = new Date()) {
     if (!Number.isInteger(data.total_pages)) throw new Error("missing library page count");
     return { rows: data.events, lastPage: page >= data.total_pages };
   }, libraryEvent, getText, now);
+}
+
+// Street addresses published at https://tuscarts.org/contact-us
+const artsAddresses = {
+  "Bama Theatre": "600 Greensboro Ave, Tuscaloosa, AL, 35401",
+  "Cultural Arts Center": "620 Greensboro Ave, Tuscaloosa, AL, 35401"
+};
+
+export async function fetchArtsEvents(getText) {
+  const text = await getText(artsFeed);
+  try {
+    const calendar = JSON.parse(text);
+    if (!Array.isArray(calendar.filters)) throw new Error("unrecognized calendar response");
+    const events = [];
+    for (const [key, row] of Object.entries(calendar)) {
+      if (!/^\d+$/.test(key)) continue; // Other entries describe the site's calendar controls.
+      if (!row.id || !row.name || !row.startDate) throw new Error("missing performance ID, name or date");
+      events.push({
+        id: `tuscarts-${row.id}`, title: row.name, source: ARTS_COUNCIL,
+        sourceUrl: /^https?:\/\//i.test(row.ticket_link) ? row.ticket_link : artsCalendar,
+        ...localEventTimes(row.startDate, row.endDate || row.startDate, row.startTime, row.endTime),
+        venue: row.location_name, address: artsAddresses[row.location_name] || "",
+        category: "Arts"
+      });
+    }
+    return events;
+  } catch (error) {
+    throw new Error(`${artsFeed}: ${error.message}`);
+  }
+}
+
+// For a production at the same street address on the same day, the host
+// lists each performance and has first-hand information about the showtimes.
+export function preferArtsPerformances(events) {
+  function production(event) {
+    const street = event.address.split(",")[0].toLowerCase().replace(/\bavenue\b|\bave\./g, "ave").trim();
+    return JSON.stringify([event.title.toLowerCase(), event.start.slice(0, 10), street]);
+  }
+  const hosted = new Set(events.filter((event) => event.source === ARTS_COUNCIL && event.address).map(production));
+  return events.filter((event) => event.source !== VISIT || !hosted.has(production(event)));
 }

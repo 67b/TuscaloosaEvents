@@ -23,7 +23,7 @@ Tuscaloosa Events is an event aggregator for the Tuscaloosa area.  The site runs
 
 ## Community calendar coverage
 
-Visit Tuscaloosa and the Tuscaloosa Public Library provide public event APIs. The daily refresh follows both calendars from today through 30 days ahead, including dated occurrences of recurring events. The amphitheater publishes concert times on its official show pages. Each listing links back to the publisher so visitors can check changes. [Source details and access decisions](ARCHITECTURE.md#source-ingestion)
+Visit Tuscaloosa and the Tuscaloosa Public Library provide public event APIs. The daily refresh follows both calendars from today through 30 days ahead, including dated occurrences of recurring events. The Arts Council supplies an independent calendar of local performances and workshops. The amphitheater publishes concert times on its official show pages. Each listing links back to the publisher so visitors can check changes. [Source details and access decisions](ARCHITECTURE.md#source-ingestion)
 
 During an outage the refresh keeps upcoming events from the affected calendar that were already in the snapshot. The refresh log and the `warnings` in `data/events.json` identify the source and the number retained. These events reflect the last successful retrieval.
 

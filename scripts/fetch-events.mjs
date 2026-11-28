@@ -1,6 +1,9 @@
 import { pathToFileURL } from "node:url";
 import { ATHLETICS_SCHEDULES, parseAthleticsSchedule } from "./lib/athletics.mjs";
-import { VISIT, LIBRARY, fetchVisitEvents, fetchLibraryEvents, startOfLocalDay } from "./lib/community-feeds.mjs";
+import {
+  ARTS_COUNCIL, LIBRARY, VISIT, fetchArtsEvents, fetchLibraryEvents, fetchVisitEvents,
+  preferArtsPerformances, startOfLocalDay
+} from "./lib/community-feeds.mjs";
 import { execFile } from "node:child_process";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { promisify } from "node:util";
@@ -61,10 +64,12 @@ async function main() {
       refresh(ATHLETICS, () => fetchAthleticsEvents(sport), sport.url)),
     refresh(VISIT, () => fetchVisitEvents(fetchText)),
     refresh(LIBRARY, () => fetchLibraryEvents(fetchText)),
+    refresh(ARTS_COUNCIL, () => fetchArtsEvents(fetchText)),
     refresh(AMPHITHEATER, () => fetchAmphitheaterEvents(refresh))
   ]);
 
-  let normalized = dedupeAndSort(results.flat().map(normalizeEvent).filter(Boolean))
+  const events = results.flat().map(normalizeEvent).filter(Boolean);
+  let normalized = dedupeAndSort(preferArtsPerformances(events))
     .filter((event) => new Date(event.start) >= today);
 
   let weatherUpdatedAt = "";
@@ -90,7 +95,7 @@ async function main() {
     timezone: TIMEZONE,
     weatherSource: "https://api.weather.gov/",
     weatherUpdatedAt,
-    sources: [UA, ATHLETICS, VISIT, LIBRARY, AMPHITHEATER],
+    sources: [UA, ATHLETICS, VISIT, LIBRARY, ARTS_COUNCIL, AMPHITHEATER],
     warnings: failures,
     events: normalized
   };

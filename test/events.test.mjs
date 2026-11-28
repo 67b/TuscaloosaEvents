@@ -2,7 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { createServer } from "node:http";
 import { createSourceRefresher, fetchAmphitheaterEvents, fetchText } from "../scripts/fetch-events.mjs";
-import { fetchVisitEvents, fetchLibraryEvents, startOfLocalDay } from "../scripts/lib/community-feeds.mjs";
+import { ARTS_COUNCIL, VISIT, fetchArtsEvents, fetchVisitEvents, fetchLibraryEvents, preferArtsPerformances, startOfLocalDay } from "../scripts/lib/community-feeds.mjs";
 
 const now = new Date("2026-10-01T03:00:00Z"); // Still September 30 in Tuscaloosa.
 const visit = {
@@ -105,4 +105,21 @@ test("amphitheater uses show start time and keeps other shows when a listing dis
   assert.equal(events[0].start, "2027-04-01T19:00:00-05:00");
   assert.match(warnings[0], /shows\/silent.*MusicEvent.*Retained 1/);
   await assert.rejects(fetchAmphitheaterEvents(refresh, async () => "<html>Homepage</html>"), /section missing/);
+});
+
+test("the Arts Council supplies independent performances and its venue's published showtimes win", async () => {
+  const row = { id: "1", name: "Film", startDate: "2026-12-15", endDate: "2026-12-15",
+    startTime: "07:00 PM", endTime: "08:37 PM", location_name: "Bama Theatre" };
+  const shows = await fetchArtsEvents(async () => JSON.stringify({
+    0: row, 1: { ...row, id: "2", startTime: "02:00 PM" }, filters: []
+  }));
+  assert.equal(shows[0].source, ARTS_COUNCIL);
+  assert.equal(shows[0].start, "2026-12-15T19:00:00-06:00");
+  assert.equal(shows[0].sourceUrl, "https://tuscarts.org/calendar");
+  const visitorListing = { ...shows[0], source: VISIT, start: "2026-12-15T07:00:00-06:00",
+    venue: "", address: "600 Greensboro Avenue, Tuscaloosa" };
+  const otherVenue = { ...visitorListing, address: "Another venue" };
+  assert.deepEqual(preferArtsPerformances([...shows, visitorListing, otherVenue]), [...shows, otherVenue]);
+  assert.deepEqual(await fetchArtsEvents(async () => '{"filters":[]}'), []);
+  await assert.rejects(fetchArtsEvents(async () => "{}"), /tuscarts.org.*unrecognized/);
 });
