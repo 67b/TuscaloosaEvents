@@ -29,13 +29,21 @@ flowchart TD
 The pipeline is implemented in `scripts/fetch-events.mjs`.
 
 ### Source ingestion
-The script pulls event data from multiple public community sources.
+The daily job reads public event data with an identifying user agent. Each source has its own retrieval method.
 
-It uses a mix of parsing strategies depending on each source format:
-- JSON-LD extraction,
-- HTML parsing with regex/text cleanup,
-- ICS calendar parsing,
-- and fetch fallbacks (including `curl`) when needed.
+| Source | How the refresh gets events |
+| --- | --- |
+| Visit Tuscaloosa | The publisher's WordPress API lists individual dated occurrences, including featured events when their dates enter the window. One paged query replaces the events page and the separate hard-coded Oktoberfest request. [Public API directory](https://visittuscaloosa.com/wp-json/kraken/v1) |
+| Tuscaloosa Public Library | The library advertises both a REST API and an iCalendar export. The REST API provides all pages in a given date range, occurrence IDs, branch addresses and UTC timestamps. [Events API](https://www.tuscaloosa-library.org/wp-json/tribe/events/v1/events) · [iCalendar subscription](https://www.tuscaloosa-library.org/events/?ical=1) |
+| The Arts Council of Tuscaloosa | Its public calendar reads a JSON feed of performances, films and workshops, including multiple showtimes at the Bama Theatre. This independently hosted source supplies local arts listings when a tourism or library request fails. For matching titles at the same street address on the same day, the council supplies the showtimes. [Council calendar](https://tuscarts.org/calendar) · [Calendar feed](https://tuscarts.org/fetch/calendar/) |
+| Mercedes-Benz Amphitheater | The old WordPress calendar export now returns the homepage as HTML with HTTP 200. The refresh finds shows on the official listing and reads the published `MusicEvent` JSON-LD on each detail page. The start time is the performance time. [Upcoming shows](https://www.mercedesbenzamphitheater.com/shows) |
+| University of Alabama and Alabama Athletics | The campus calendar supplies structured event data and the 15 official athletics schedules supply home fixtures. Each sport refreshes independently. [Campus calendar](https://calendar.ua.edu/) · [Athletics schedules](https://rolltide.com/) |
+
+The November 27, 2026 refresh received HTTP 403 for both Visit Tuscaloosa HTML requests and the library HTML listing. It published 113 campus and athletics events. Visit and the library expose public machine-readable endpoints that return more than one page when necessary. The job requests today through 30 days ahead in Tuscaloosa and follows the pages sequentially. [Scheduled run](https://github.com/67b/TuscaloosaEvents/actions/runs/46060127579)
+
+The GitHub-hosted branch refresh also received HTTP 403 from both public APIs, although they served current events to the local refresh. Upcoming events in the snapshot provide temporary coverage. New library-specific programs require a successful library request. The library also offers iCalendar on the same host. The independent Arts Council calendar provides fresh local programming under its own attribution. [Branch refresh](https://github.com/67b/TuscaloosaEvents/actions/runs/46173868027)
+
+Browser automation would add a browser installation to the daily job and would still be subject to each publisher's access rules. The refresh uses the publishers' public interfaces and stops on HTTP refusals and recognized access challenges. Patch prohibits automated collection from its calendar. [Patch Terms of Use](https://patch.com/terms)
 
 ### Normalization and cleanup
 After source fetches complete:
@@ -112,9 +120,9 @@ Why this helps:
 ## 7) Failure tolerance philosophy
 
 The project prefers **graceful degradation**:
-- If one source fails, other sources can still produce useful output.
+- Each failed source can retain its own still-upcoming events from the last snapshot. A failed sport or individual show keeps only records with that schedule or show URL. Successful refreshes, including empty calendars, replace earlier listings.
 - If weather enrichment fails, events still publish.
-- Pipeline warnings are captured for transparency.
+- The log reports upcoming totals per source. Warnings in the log and snapshot describe the failure and how many events came from an earlier refresh. Those listings can miss cancellations or newly announced events until the source recovers.
 
 This supports reliability and keeps the site useful even during partial outages.
 

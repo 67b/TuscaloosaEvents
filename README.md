@@ -21,6 +21,12 @@ Tuscaloosa Events is an event aggregator for the Tuscaloosa area.  The site runs
 * Calendar export: Visitors can add an event to their device’s calendar by downloading an .ics file.
 * Source links: Each event retains a link back to the original source so you can confirm details before attending.
 
+## Community calendar coverage
+
+Visit Tuscaloosa and the Tuscaloosa Public Library provide public event APIs. The daily refresh follows both calendars from today through 30 days ahead, including dated occurrences of recurring events. The Arts Council supplies an independent calendar of local performances and workshops. The amphitheater publishes concert times on its official show pages. Each listing links back to the publisher so visitors can check changes. [Source details and access decisions](ARCHITECTURE.md#source-ingestion)
+
+During an outage the refresh keeps upcoming events from the affected calendar that were already in the snapshot. The refresh log and the `warnings` in `data/events.json` identify the source and the number retained. These events reflect the last successful retrieval.
+
 ## Athletics coverage
 
 The pipeline reads 15 official Alabama Athletics schedules: football, men's and women's basketball, baseball, softball, gymnastics, volleyball, soccer, men's and women's tennis, men's and women's golf, swimming and diving, rowing, and track and field/cross country. Shared schedules cover both men's and women's teams where applicable.
