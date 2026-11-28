@@ -55,9 +55,12 @@ After running `npm run preview`, verify:
 Run these commands from the repository root:
 
 ```bash
+npm test
 npm run fetch
 npm run validate
 ```
+
+The tests use local fixtures for recurring events, pagination, Central time, access challenges and a failed schedule. For a live check, compare the per-source totals in the fetch log with the previous snapshot. A valid empty array can pass schema validation. Read `warnings` and check the attributed event URLs and start times on a few records before publishing. A retained count in a warning identifies listings carried forward during a failure.
 
 Optional (recommended before opening a PR):
 
