@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-11-29T19:13:33.454Z",
+  "updatedAt": "2026-12-01T00:03:45.381Z",
   "timezone": "America/Chicago",
   "weatherSource": "https://api.weather.gov/",
-  "weatherUpdatedAt": "2026-11-29T19:13:33.454Z",
+  "weatherUpdatedAt": "2026-12-01T00:03:45.380Z",
   "sources": [
     "University of Alabama",
     "Alabama Athletics",
@@ -12,54 +12,10 @@
     "Mercedes-Benz Amphitheater"
   ],
   "warnings": [
-    "Tuscaloosa Public Library: https://www.tuscaloosa-library.org/wp-json/tribe/events/v1/events?start_date=2026-11-29&end_date=2026-12-29&per_page=50&page=1: HTTP 403. Retained 48 upcoming event(s) from the previous snapshot.",
-    "Visit Tuscaloosa: https://visittuscaloosa.com/wp-json/kraken/v1/events-expanded?date_filter=true&start_date=2026-11-29&end_date=2026-12-29&per_page=50&page=1: HTTP 403. Retained 86 upcoming event(s) from the previous snapshot."
+    "Visit Tuscaloosa: https://visittuscaloosa.com/wp-json/kraken/v1/events-expanded?date_filter=true&start_date=2026-11-30&end_date=2026-12-30&per_page=50&page=1: HTTP 403. Retained 85 upcoming event(s) from the previous snapshot.",
+    "Tuscaloosa Public Library: https://www.tuscaloosa-library.org/wp-json/tribe/events/v1/events?start_date=2026-11-30&end_date=2026-12-30&per_page=50&page=1: HTTP 403. Retained 48 upcoming event(s) from the previous snapshot."
   ],
   "events": [
-    {
-      "id": "visit-19952_20261129",
-      "title": "Holidays on the Plaza 2026 – Ice Skating",
-      "source": "Visit Tuscaloosa",
-      "sourceUrl": "https://visittuscaloosa.com/event/holidays-on-the-plaza-2026-ice-skating/",
-      "start": "2026-11-29T00:00:00-06:00",
-      "end": "2026-11-30T00:00:00-06:00",
-      "allDay": true,
-      "timeStatus": "unknown",
-      "venue": "",
-      "address": "2230 7th St., Tuscaloosa, AL, 35401",
-      "description": "",
-      "category": "Community",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-11-29",
-        "temperature": 69,
-        "temperatureUnit": "F",
-        "precipitationChance": 99,
-        "periodName": "This Afternoon"
-      }
-    },
-    {
-      "id": "university-of-alabama-pum-vculvke-enliketv-tate-the-home-of-our-ancestors-exhibit-2026-11-29-moundville-archaeological-p",
-      "title": "‘Pum vculvke enliketv tate’: “The Home of Our Ancestors” Exhibit",
-      "source": "University of Alabama",
-      "sourceUrl": "https://calendar.ua.edu/event/pum-vculvke-enliketv-tate-the-home-of-our-ancestors-exhibit",
-      "start": "2026-11-29T09:00:00-06:00",
-      "end": "2026-11-29T17:00:00-06:00",
-      "allDay": false,
-      "timeStatus": "confirmed",
-      "venue": "Moundville Archaeological Park",
-      "address": "634 Mound State Parkway, Moundville, AL 35474-6413",
-      "description": "Moundville Archaeological Park is thrilled to announce the opening of a new exhibition, ‘Pum vculvke enliketv tate’: “The Home of Our Ancestors”, co-curated by Jake Tiger of the Seminole Nation of Oklahoma. The exhibition makes a powerful...",
-      "category": "Campus",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-11-29",
-        "temperature": 69,
-        "temperatureUnit": "F",
-        "precipitationChance": 99,
-        "periodName": "This Afternoon"
-      }
-    },
     {
       "id": "visit-19952_20261130",
       "title": "Holidays on the Plaza 2026 – Ice Skating",
@@ -76,10 +32,32 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-11-30",
-        "temperature": 55,
+        "temperature": 35,
         "temperatureUnit": "F",
         "precipitationChance": 0,
-        "periodName": "Monday"
+        "periodName": "Tonight"
+      }
+    },
+    {
+      "id": "university-of-alabama-pum-vculvke-enliketv-tate-the-home-of-our-ancestors-exhibit-2026-11-30-moundville-archaeological-p",
+      "title": "‘Pum vculvke enliketv tate’: “The Home of Our Ancestors” Exhibit",
+      "source": "University of Alabama",
+      "sourceUrl": "https://calendar.ua.edu/event/pum-vculvke-enliketv-tate-the-home-of-our-ancestors-exhibit",
+      "start": "2026-11-30T09:00:00-06:00",
+      "end": "2026-11-30T17:00:00-06:00",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "Moundville Archaeological Park",
+      "address": "634 Mound State Parkway, Moundville, AL 35474-6413",
+      "description": "Moundville Archaeological Park is thrilled to announce the opening of a new exhibition, ‘Pum vculvke enliketv tate’: “The Home of Our Ancestors”, co-curated by Jake Tiger of the Seminole Nation of Oklahoma. The exhibition makes a powerful...",
+      "category": "Campus",
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-11-30",
+        "temperature": 35,
+        "temperatureUnit": "F",
+        "precipitationChance": 0,
+        "periodName": "Tonight"
       }
     },
     {
@@ -98,10 +76,10 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-11-30",
-        "temperature": 55,
+        "temperature": 35,
         "temperatureUnit": "F",
         "precipitationChance": 0,
-        "periodName": "Monday"
+        "periodName": "Tonight"
       }
     },
     {
@@ -120,10 +98,10 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-11-30",
-        "temperature": 55,
+        "temperature": 35,
         "temperatureUnit": "F",
         "precipitationChance": 0,
-        "periodName": "Monday"
+        "periodName": "Tonight"
       }
     },
     {
@@ -142,10 +120,10 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-11-30",
-        "temperature": 55,
+        "temperature": 35,
         "temperatureUnit": "F",
         "precipitationChance": 0,
-        "periodName": "Monday"
+        "periodName": "Tonight"
       }
     },
     {
@@ -164,10 +142,10 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-11-30",
-        "temperature": 55,
+        "temperature": 35,
         "temperatureUnit": "F",
         "precipitationChance": 0,
-        "periodName": "Monday"
+        "periodName": "Tonight"
       }
     },
     {
@@ -186,10 +164,10 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-11-30",
-        "temperature": 55,
+        "temperature": 35,
         "temperatureUnit": "F",
         "precipitationChance": 0,
-        "periodName": "Monday"
+        "periodName": "Tonight"
       }
     },
     {
@@ -208,10 +186,10 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-11-30",
-        "temperature": 55,
+        "temperature": 35,
         "temperatureUnit": "F",
         "precipitationChance": 0,
-        "periodName": "Monday"
+        "periodName": "Tonight"
       }
     },
     {
@@ -230,10 +208,10 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-11-30",
-        "temperature": 55,
+        "temperature": 35,
         "temperatureUnit": "F",
         "precipitationChance": 0,
-        "periodName": "Monday"
+        "periodName": "Tonight"
       }
     },
     {
@@ -252,10 +230,10 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-11-30",
-        "temperature": 55,
+        "temperature": 35,
         "temperatureUnit": "F",
         "precipitationChance": 0,
-        "periodName": "Monday"
+        "periodName": "Tonight"
       }
     },
     {
@@ -274,10 +252,10 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-11-30",
-        "temperature": 55,
+        "temperature": 35,
         "temperatureUnit": "F",
         "precipitationChance": 0,
-        "periodName": "Monday"
+        "periodName": "Tonight"
       }
     },
     {
@@ -296,10 +274,10 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-11-30",
-        "temperature": 55,
+        "temperature": 35,
         "temperatureUnit": "F",
         "precipitationChance": 0,
-        "periodName": "Monday"
+        "periodName": "Tonight"
       }
     },
     {
@@ -318,10 +296,10 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-11-30",
-        "temperature": 55,
+        "temperature": 35,
         "temperatureUnit": "F",
         "precipitationChance": 0,
-        "periodName": "Monday"
+        "periodName": "Tonight"
       }
     },
     {
@@ -340,32 +318,10 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-11-30",
-        "temperature": 55,
+        "temperature": 35,
         "temperatureUnit": "F",
         "precipitationChance": 0,
-        "periodName": "Monday"
-      }
-    },
-    {
-      "id": "university-of-alabama-late-night-legends-2026-11-30-gorgas-library",
-      "title": "Late Night Legends",
-      "source": "University of Alabama",
-      "sourceUrl": "https://calendar.ua.edu/event/late-night-legends",
-      "start": "2026-11-30T19:00:00-06:00",
-      "end": "2026-11-30T22:00:00-06:00",
-      "allDay": false,
-      "timeStatus": "confirmed",
-      "venue": "Gorgas Library",
-      "address": "711 CAPSTONE DRIVE , TUSCALOOSA , AL 35401",
-      "description": "Join us at Bruno or Gorga Library to grab a dougnut, hangout, and chat with SGA as we aim support you during studying for finals! This is a free, come and go event. Goodluck on Final Exams! Need a place to study? Feel free to pop by the SG...",
-      "category": "Campus",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-11-30",
-        "temperature": 36,
-        "temperatureUnit": "F",
-        "precipitationChance": 0,
-        "periodName": "Monday Night"
+        "periodName": "Tonight"
       }
     },
     {
@@ -384,10 +340,32 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-11-30",
-        "temperature": 36,
+        "temperature": 35,
         "temperatureUnit": "F",
         "precipitationChance": 0,
-        "periodName": "Monday Night"
+        "periodName": "Tonight"
+      }
+    },
+    {
+      "id": "university-of-alabama-late-night-legends-2026-11-30-gorgas-library",
+      "title": "Late Night Legends",
+      "source": "University of Alabama",
+      "sourceUrl": "https://calendar.ua.edu/event/late-night-legends",
+      "start": "2026-11-30T19:00:00-06:00",
+      "end": "2026-11-30T22:00:00-06:00",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "Gorgas Library",
+      "address": "711 CAPSTONE DRIVE , TUSCALOOSA , AL 35401",
+      "description": "Join us at Bruno or Gorga Library to grab a dougnut, hangout, and chat with SGA as we aim support you during studying for finals! This is a free, come and go event. Goodluck on Final Exams! Need a place to study? Feel free to pop by the SG...",
+      "category": "Campus",
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-11-30",
+        "temperature": 35,
+        "temperatureUnit": "F",
+        "precipitationChance": 0,
+        "periodName": "Tonight"
       }
     },
     {
@@ -406,7 +384,7 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-01",
-        "temperature": 60,
+        "temperature": 62,
         "temperatureUnit": "F",
         "precipitationChance": 0,
         "periodName": "Tuesday"
@@ -428,7 +406,7 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-01",
-        "temperature": 60,
+        "temperature": 62,
         "temperatureUnit": "F",
         "precipitationChance": 0,
         "periodName": "Tuesday"
@@ -450,7 +428,7 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-01",
-        "temperature": 60,
+        "temperature": 62,
         "temperatureUnit": "F",
         "precipitationChance": 0,
         "periodName": "Tuesday"
@@ -472,7 +450,7 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-01",
-        "temperature": 60,
+        "temperature": 62,
         "temperatureUnit": "F",
         "precipitationChance": 0,
         "periodName": "Tuesday"
@@ -494,7 +472,7 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-01",
-        "temperature": 60,
+        "temperature": 62,
         "temperatureUnit": "F",
         "precipitationChance": 0,
         "periodName": "Tuesday"
@@ -516,7 +494,7 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-01",
-        "temperature": 60,
+        "temperature": 62,
         "temperatureUnit": "F",
         "precipitationChance": 0,
         "periodName": "Tuesday"
@@ -538,7 +516,7 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-01",
-        "temperature": 60,
+        "temperature": 62,
         "temperatureUnit": "F",
         "precipitationChance": 0,
         "periodName": "Tuesday"
@@ -560,7 +538,7 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-01",
-        "temperature": 60,
+        "temperature": 62,
         "temperatureUnit": "F",
         "precipitationChance": 0,
         "periodName": "Tuesday"
@@ -582,7 +560,7 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-01",
-        "temperature": 40,
+        "temperature": 39,
         "temperatureUnit": "F",
         "precipitationChance": 0,
         "periodName": "Tuesday Night"
@@ -604,7 +582,7 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-02",
-        "temperature": 65,
+        "temperature": 66,
         "temperatureUnit": "F",
         "precipitationChance": 0,
         "periodName": "Wednesday"
@@ -626,7 +604,7 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-02",
-        "temperature": 65,
+        "temperature": 66,
         "temperatureUnit": "F",
         "precipitationChance": 0,
         "periodName": "Wednesday"
@@ -648,7 +626,7 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-02",
-        "temperature": 65,
+        "temperature": 66,
         "temperatureUnit": "F",
         "precipitationChance": 0,
         "periodName": "Wednesday"
@@ -670,7 +648,7 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-02",
-        "temperature": 65,
+        "temperature": 66,
         "temperatureUnit": "F",
         "precipitationChance": 0,
         "periodName": "Wednesday"
@@ -692,7 +670,7 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-02",
-        "temperature": 65,
+        "temperature": 66,
         "temperatureUnit": "F",
         "precipitationChance": 0,
         "periodName": "Wednesday"
@@ -714,7 +692,7 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-02",
-        "temperature": 65,
+        "temperature": 66,
         "temperatureUnit": "F",
         "precipitationChance": 0,
         "periodName": "Wednesday"
@@ -736,7 +714,7 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-02",
-        "temperature": 65,
+        "temperature": 66,
         "temperatureUnit": "F",
         "precipitationChance": 0,
         "periodName": "Wednesday"
@@ -824,9 +802,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-03",
-        "temperature": 69,
+        "temperature": 70,
         "temperatureUnit": "F",
-        "precipitationChance": 15,
+        "precipitationChance": 5,
         "periodName": "Thursday"
       }
     },
@@ -846,9 +824,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-03",
-        "temperature": 69,
+        "temperature": 70,
         "temperatureUnit": "F",
-        "precipitationChance": 15,
+        "precipitationChance": 5,
         "periodName": "Thursday"
       }
     },
@@ -868,9 +846,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-03",
-        "temperature": 69,
+        "temperature": 70,
         "temperatureUnit": "F",
-        "precipitationChance": 15,
+        "precipitationChance": 5,
         "periodName": "Thursday"
       }
     },
@@ -890,9 +868,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-03",
-        "temperature": 69,
+        "temperature": 70,
         "temperatureUnit": "F",
-        "precipitationChance": 15,
+        "precipitationChance": 5,
         "periodName": "Thursday"
       }
     },
@@ -912,9 +890,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-03",
-        "temperature": 69,
+        "temperature": 70,
         "temperatureUnit": "F",
-        "precipitationChance": 15,
+        "precipitationChance": 5,
         "periodName": "Thursday"
       }
     },
@@ -934,9 +912,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-03",
-        "temperature": 69,
+        "temperature": 70,
         "temperatureUnit": "F",
-        "precipitationChance": 15,
+        "precipitationChance": 5,
         "periodName": "Thursday"
       }
     },
@@ -956,9 +934,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-03",
-        "temperature": 69,
+        "temperature": 70,
         "temperatureUnit": "F",
-        "precipitationChance": 15,
+        "precipitationChance": 5,
         "periodName": "Thursday"
       }
     },
@@ -978,9 +956,31 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-03",
-        "temperature": 69,
+        "temperature": 70,
         "temperatureUnit": "F",
-        "precipitationChance": 15,
+        "precipitationChance": 5,
+        "periodName": "Thursday"
+      }
+    },
+    {
+      "id": "university-of-alabama-using-technology-to-increase-student-engagement-2026-12-03",
+      "title": "Using Technology to Increase Student Engagement",
+      "source": "University of Alabama",
+      "sourceUrl": "https://calendar.ua.edu/event/using-technology-to-increase-student-engagement-1965",
+      "start": "2026-12-03T14:00:00-06:00",
+      "end": "2026-12-03T15:00:00-06:00",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "",
+      "address": "",
+      "description": "This session focuses on practical, high‑impact ways to use instructional technology to increase student engagement and support learning before students fall behind. Participants will explore strategies for designing more interactive learni...",
+      "category": "Campus",
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-03",
+        "temperature": 70,
+        "temperatureUnit": "F",
+        "precipitationChance": 5,
         "periodName": "Thursday"
       }
     },
@@ -1000,9 +1000,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-03",
-        "temperature": 69,
+        "temperature": 70,
         "temperatureUnit": "F",
-        "precipitationChance": 15,
+        "precipitationChance": 5,
         "periodName": "Thursday"
       }
     },
@@ -1022,9 +1022,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-03",
-        "temperature": 69,
+        "temperature": 70,
         "temperatureUnit": "F",
-        "precipitationChance": 15,
+        "precipitationChance": 5,
         "periodName": "Thursday"
       }
     },
@@ -1044,9 +1044,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-03",
-        "temperature": 69,
+        "temperature": 70,
         "temperatureUnit": "F",
-        "precipitationChance": 15,
+        "precipitationChance": 5,
         "periodName": "Thursday"
       }
     },
@@ -1066,9 +1066,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-03",
-        "temperature": 69,
+        "temperature": 70,
         "temperatureUnit": "F",
-        "precipitationChance": 15,
+        "precipitationChance": 5,
         "periodName": "Thursday"
       }
     },
@@ -1088,9 +1088,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-03",
-        "temperature": 69,
+        "temperature": 70,
         "temperatureUnit": "F",
-        "precipitationChance": 15,
+        "precipitationChance": 5,
         "periodName": "Thursday"
       }
     },
@@ -1112,7 +1112,7 @@
         "forecastDate": "2026-12-03",
         "temperature": 60,
         "temperatureUnit": "F",
-        "precipitationChance": 62,
+        "precipitationChance": 72,
         "periodName": "Thursday Night"
       }
     },
@@ -1134,7 +1134,7 @@
         "forecastDate": "2026-12-04",
         "temperature": 73,
         "temperatureUnit": "F",
-        "precipitationChance": 93,
+        "precipitationChance": 92,
         "periodName": "Friday"
       }
     },
@@ -1156,7 +1156,7 @@
         "forecastDate": "2026-12-04",
         "temperature": 73,
         "temperatureUnit": "F",
-        "precipitationChance": 93,
+        "precipitationChance": 92,
         "periodName": "Friday"
       }
     },
@@ -1178,7 +1178,7 @@
         "forecastDate": "2026-12-04",
         "temperature": 73,
         "temperatureUnit": "F",
-        "precipitationChance": 93,
+        "precipitationChance": 92,
         "periodName": "Friday"
       }
     },
@@ -1200,7 +1200,7 @@
         "forecastDate": "2026-12-04",
         "temperature": 73,
         "temperatureUnit": "F",
-        "precipitationChance": 93,
+        "precipitationChance": 92,
         "periodName": "Friday"
       }
     },
@@ -1222,7 +1222,7 @@
         "forecastDate": "2026-12-04",
         "temperature": 73,
         "temperatureUnit": "F",
-        "precipitationChance": 93,
+        "precipitationChance": 92,
         "periodName": "Friday"
       }
     },
@@ -1244,7 +1244,7 @@
         "forecastDate": "2026-12-04",
         "temperature": 73,
         "temperatureUnit": "F",
-        "precipitationChance": 93,
+        "precipitationChance": 92,
         "periodName": "Friday"
       }
     },
@@ -1266,7 +1266,7 @@
         "forecastDate": "2026-12-04",
         "temperature": 73,
         "temperatureUnit": "F",
-        "precipitationChance": 93,
+        "precipitationChance": 92,
         "periodName": "Friday"
       }
     },
@@ -1288,7 +1288,7 @@
         "forecastDate": "2026-12-04",
         "temperature": 73,
         "temperatureUnit": "F",
-        "precipitationChance": 93,
+        "precipitationChance": 92,
         "periodName": "Friday"
       }
     },
@@ -1308,9 +1308,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-04",
-        "temperature": 54,
+        "temperature": 57,
         "temperatureUnit": "F",
-        "precipitationChance": 20,
+        "precipitationChance": 17,
         "periodName": "Friday Night"
       }
     },
@@ -1330,9 +1330,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-04",
-        "temperature": 54,
+        "temperature": 57,
         "temperatureUnit": "F",
-        "precipitationChance": 20,
+        "precipitationChance": 17,
         "periodName": "Friday Night"
       }
     },
@@ -1352,9 +1352,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-04",
-        "temperature": 54,
+        "temperature": 57,
         "temperatureUnit": "F",
-        "precipitationChance": 20,
+        "precipitationChance": 17,
         "periodName": "Friday Night"
       }
     },
@@ -1374,9 +1374,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-05",
-        "temperature": 67,
+        "temperature": 70,
         "temperatureUnit": "F",
-        "precipitationChance": 8,
+        "precipitationChance": 2,
         "periodName": "Saturday"
       }
     },
@@ -1396,9 +1396,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-05",
-        "temperature": 67,
+        "temperature": 70,
         "temperatureUnit": "F",
-        "precipitationChance": 8,
+        "precipitationChance": 2,
         "periodName": "Saturday"
       }
     },
@@ -1418,9 +1418,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-05",
-        "temperature": 67,
+        "temperature": 70,
         "temperatureUnit": "F",
-        "precipitationChance": 8,
+        "precipitationChance": 2,
         "periodName": "Saturday"
       }
     },
@@ -1440,9 +1440,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-05",
-        "temperature": 67,
+        "temperature": 70,
         "temperatureUnit": "F",
-        "precipitationChance": 8,
+        "precipitationChance": 2,
         "periodName": "Saturday"
       }
     },
@@ -1462,9 +1462,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-05",
-        "temperature": 67,
+        "temperature": 70,
         "temperatureUnit": "F",
-        "precipitationChance": 8,
+        "precipitationChance": 2,
         "periodName": "Saturday"
       }
     },
@@ -1484,9 +1484,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-05",
-        "temperature": 67,
+        "temperature": 70,
         "temperatureUnit": "F",
-        "precipitationChance": 8,
+        "precipitationChance": 2,
         "periodName": "Saturday"
       }
     },
@@ -1506,9 +1506,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-05",
-        "temperature": 67,
+        "temperature": 70,
         "temperatureUnit": "F",
-        "precipitationChance": 8,
+        "precipitationChance": 2,
         "periodName": "Saturday"
       }
     },
@@ -1528,9 +1528,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-05",
-        "temperature": 67,
+        "temperature": 70,
         "temperatureUnit": "F",
-        "precipitationChance": 8,
+        "precipitationChance": 2,
         "periodName": "Saturday"
       }
     },
@@ -1550,9 +1550,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-05",
-        "temperature": 67,
+        "temperature": 70,
         "temperatureUnit": "F",
-        "precipitationChance": 8,
+        "precipitationChance": 2,
         "periodName": "Saturday"
       }
     },
@@ -1572,9 +1572,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-05",
-        "temperature": 67,
+        "temperature": 70,
         "temperatureUnit": "F",
-        "precipitationChance": 8,
+        "precipitationChance": 2,
         "periodName": "Saturday"
       }
     },
@@ -1594,9 +1594,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-05",
-        "temperature": 49,
+        "temperature": 52,
         "temperatureUnit": "F",
-        "precipitationChance": 7,
+        "precipitationChance": 15,
         "periodName": "Saturday Night"
       }
     },
@@ -1616,9 +1616,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-05",
-        "temperature": 49,
+        "temperature": 52,
         "temperatureUnit": "F",
-        "precipitationChance": 7,
+        "precipitationChance": 15,
         "periodName": "Saturday Night"
       }
     },
@@ -1635,7 +1635,14 @@
       "address": "2230 7th St., Tuscaloosa, AL, 35401",
       "description": "",
       "category": "Community",
-      "isVirtual": false
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-06",
+        "temperature": 70,
+        "temperatureUnit": "F",
+        "precipitationChance": 45,
+        "periodName": "Sunday"
+      }
     },
     {
       "id": "visit-19668_20261206",
@@ -1650,7 +1657,14 @@
       "address": "618 21st Ave, Tuscaloosa, AL, 35401",
       "description": "",
       "category": "Community",
-      "isVirtual": false
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-06",
+        "temperature": 70,
+        "temperatureUnit": "F",
+        "precipitationChance": 45,
+        "periodName": "Sunday"
+      }
     },
     {
       "id": "alabama-athletics-womens-basketball-21993",
@@ -1665,7 +1679,14 @@
       "address": "Tuscaloosa, AL",
       "description": "Alabama Women's Basketball in Tuscaloosa. See the official schedule for event details; end time is estimated.",
       "category": "Sports",
-      "isVirtual": false
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-06",
+        "temperature": 70,
+        "temperatureUnit": "F",
+        "precipitationChance": 45,
+        "periodName": "Sunday"
+      }
     },
     {
       "id": "visit-19566_20261206",
@@ -1680,7 +1701,14 @@
       "address": "Jemison-Van de Graaff Mansion, 1305 Greensboro Avenue, Tuscaloosa, AL, 35401",
       "description": "",
       "category": "Community",
-      "isVirtual": false
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-06",
+        "temperature": 70,
+        "temperatureUnit": "F",
+        "precipitationChance": 45,
+        "periodName": "Sunday"
+      }
     },
     {
       "id": "visit-19849_20261206",
@@ -1695,7 +1723,14 @@
       "address": "",
       "description": "",
       "category": "Community",
-      "isVirtual": false
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-06",
+        "temperature": 70,
+        "temperatureUnit": "F",
+        "precipitationChance": 45,
+        "periodName": "Sunday"
+      }
     },
     {
       "id": "university-of-alabama-final-exams-2026-12-07",
@@ -1710,7 +1745,14 @@
       "address": "",
       "description": "For more information regarding final exam times, information and policies please visit registrar.ua.edu/academiccalendar/.",
       "category": "Campus",
-      "isVirtual": false
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-07",
+        "temperature": 68,
+        "temperatureUnit": "F",
+        "precipitationChance": 17,
+        "periodName": "Monday"
+      }
     },
     {
       "id": "visit-19952_20261207",
@@ -1725,7 +1767,14 @@
       "address": "2230 7th St., Tuscaloosa, AL, 35401",
       "description": "",
       "category": "Community",
-      "isVirtual": false
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-07",
+        "temperature": 68,
+        "temperatureUnit": "F",
+        "precipitationChance": 17,
+        "periodName": "Monday"
+      }
     },
     {
       "id": "library-10007334",
@@ -1740,7 +1789,14 @@
       "address": "2522 Lanier Ave, Tuscaloosa, AL, 35401",
       "description": "Come to the Weaver Bolden Sewing Lab for all your sewing needs! Sign up for an hour slot (9:30, 10:30, and 11:30) for one-on-one instruction on our sewing machines. Bring a project you are working on, a simple repair or alteration, or lear...",
       "category": "Library",
-      "isVirtual": false
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-07",
+        "temperature": 68,
+        "temperatureUnit": "F",
+        "precipitationChance": 17,
+        "periodName": "Monday"
+      }
     },
     {
       "id": "visit-19835_20261207",
@@ -1755,7 +1811,14 @@
       "address": "714 Greensboro Ave., Tuscaloosa, AL, 35401",
       "description": "",
       "category": "Community",
-      "isVirtual": false
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-07",
+        "temperature": 68,
+        "temperatureUnit": "F",
+        "precipitationChance": 17,
+        "periodName": "Monday"
+      }
     },
     {
       "id": "visit-19952_20261208",
@@ -4158,21 +4221,6 @@
       "isVirtual": false
     },
     {
-      "id": "alabama-athletics-baseball-22113",
-      "title": "Alabama Baseball: Texas A&M",
-      "source": "Alabama Athletics",
-      "sourceUrl": "https://rolltide.com/sports/baseball/schedule",
-      "start": "2027-03-19T00:00:00-05:00",
-      "end": "2027-03-20T00:00:00-05:00",
-      "allDay": true,
-      "timeStatus": "unknown",
-      "venue": "Sewell-Thomas Stadium",
-      "address": "Tuscaloosa, AL",
-      "description": "Alabama Baseball in Tuscaloosa. Start time has not been announced; check the official schedule.",
-      "category": "Sports",
-      "isVirtual": false
-    },
-    {
       "id": "alabama-athletics-softball-22041",
       "title": "Alabama Softball: Texas A&M",
       "source": "Alabama Athletics",
@@ -4188,21 +4236,6 @@
       "isVirtual": false
     },
     {
-      "id": "alabama-athletics-baseball-22114",
-      "title": "Alabama Baseball: Texas A&M",
-      "source": "Alabama Athletics",
-      "sourceUrl": "https://rolltide.com/sports/baseball/schedule",
-      "start": "2027-03-20T00:00:00-05:00",
-      "end": "2027-03-21T00:00:00-05:00",
-      "allDay": true,
-      "timeStatus": "unknown",
-      "venue": "Sewell-Thomas Stadium",
-      "address": "Tuscaloosa, AL",
-      "description": "Alabama Baseball in Tuscaloosa. Start time has not been announced; check the official schedule.",
-      "category": "Sports",
-      "isVirtual": false
-    },
-    {
       "id": "alabama-athletics-softball-22042",
       "title": "Alabama Softball: Texas A&M",
       "source": "Alabama Athletics",
@@ -4214,21 +4247,6 @@
       "venue": "Rhoads Stadium",
       "address": "Tuscaloosa, AL",
       "description": "Alabama Softball in Tuscaloosa. Start time has not been announced; check the official schedule.",
-      "category": "Sports",
-      "isVirtual": false
-    },
-    {
-      "id": "alabama-athletics-baseball-22115",
-      "title": "Alabama Baseball: Texas A&M",
-      "source": "Alabama Athletics",
-      "sourceUrl": "https://rolltide.com/sports/baseball/schedule",
-      "start": "2027-03-21T00:00:00-05:00",
-      "end": "2027-03-22T00:00:00-05:00",
-      "allDay": true,
-      "timeStatus": "unknown",
-      "venue": "Sewell-Thomas Stadium",
-      "address": "Tuscaloosa, AL",
-      "description": "Alabama Baseball in Tuscaloosa. Start time has not been announced; check the official schedule.",
       "category": "Sports",
       "isVirtual": false
     },
@@ -4293,21 +4311,6 @@
       "isVirtual": false
     },
     {
-      "id": "alabama-athletics-baseball-22119",
-      "title": "Alabama Baseball: Texas",
-      "source": "Alabama Athletics",
-      "sourceUrl": "https://rolltide.com/sports/baseball/schedule",
-      "start": "2027-04-02T00:00:00-05:00",
-      "end": "2027-04-03T00:00:00-05:00",
-      "allDay": true,
-      "timeStatus": "unknown",
-      "venue": "Sewell-Thomas Stadium",
-      "address": "Tuscaloosa, AL",
-      "description": "Alabama Baseball in Tuscaloosa. Start time has not been announced; check the official schedule.",
-      "category": "Sports",
-      "isVirtual": false
-    },
-    {
       "id": "alabama-athletics-softball-22047",
       "title": "Alabama Softball: Ole Miss",
       "source": "Alabama Athletics",
@@ -4338,21 +4341,6 @@
       "isVirtual": false
     },
     {
-      "id": "alabama-athletics-baseball-22120",
-      "title": "Alabama Baseball: Texas",
-      "source": "Alabama Athletics",
-      "sourceUrl": "https://rolltide.com/sports/baseball/schedule",
-      "start": "2027-04-03T00:00:00-05:00",
-      "end": "2027-04-04T00:00:00-05:00",
-      "allDay": true,
-      "timeStatus": "unknown",
-      "venue": "Sewell-Thomas Stadium",
-      "address": "Tuscaloosa, AL",
-      "description": "Alabama Baseball in Tuscaloosa. Start time has not been announced; check the official schedule.",
-      "category": "Sports",
-      "isVirtual": false
-    },
-    {
       "id": "alabama-athletics-softball-22048",
       "title": "Alabama Softball: Ole Miss",
       "source": "Alabama Athletics",
@@ -4364,21 +4352,6 @@
       "venue": "Rhoads Stadium",
       "address": "Tuscaloosa, AL",
       "description": "Alabama Softball in Tuscaloosa. Start time has not been announced; check the official schedule.",
-      "category": "Sports",
-      "isVirtual": false
-    },
-    {
-      "id": "alabama-athletics-baseball-22121",
-      "title": "Alabama Baseball: Texas",
-      "source": "Alabama Athletics",
-      "sourceUrl": "https://rolltide.com/sports/baseball/schedule",
-      "start": "2027-04-04T00:00:00-05:00",
-      "end": "2027-04-05T00:00:00-05:00",
-      "allDay": true,
-      "timeStatus": "unknown",
-      "venue": "Sewell-Thomas Stadium",
-      "address": "Tuscaloosa, AL",
-      "description": "Alabama Baseball in Tuscaloosa. Start time has not been announced; check the official schedule.",
       "category": "Sports",
       "isVirtual": false
     },
@@ -4413,21 +4386,6 @@
       "isVirtual": false
     },
     {
-      "id": "alabama-athletics-baseball-22125",
-      "title": "Alabama Baseball: South Carolina",
-      "source": "Alabama Athletics",
-      "sourceUrl": "https://rolltide.com/sports/baseball/schedule",
-      "start": "2027-04-16T00:00:00-05:00",
-      "end": "2027-04-17T00:00:00-05:00",
-      "allDay": true,
-      "timeStatus": "unknown",
-      "venue": "Sewell-Thomas Stadium",
-      "address": "Tuscaloosa, AL",
-      "description": "Alabama Baseball in Tuscaloosa. Start time has not been announced; check the official schedule.",
-      "category": "Sports",
-      "isVirtual": false
-    },
-    {
       "id": "tuscarts-795f70b6-01ae-413a-9ba1-dcb6f7fd544f",
       "title": "The Music of ABBA",
       "source": "The Arts Council of Tuscaloosa",
@@ -4440,36 +4398,6 @@
       "address": "600 Greensboro Ave, Tuscaloosa, AL, 35401",
       "description": "",
       "category": "Arts",
-      "isVirtual": false
-    },
-    {
-      "id": "alabama-athletics-baseball-22126",
-      "title": "Alabama Baseball: South Carolina",
-      "source": "Alabama Athletics",
-      "sourceUrl": "https://rolltide.com/sports/baseball/schedule",
-      "start": "2027-04-17T00:00:00-05:00",
-      "end": "2027-04-18T00:00:00-05:00",
-      "allDay": true,
-      "timeStatus": "unknown",
-      "venue": "Sewell-Thomas Stadium",
-      "address": "Tuscaloosa, AL",
-      "description": "Alabama Baseball in Tuscaloosa. Start time has not been announced; check the official schedule.",
-      "category": "Sports",
-      "isVirtual": false
-    },
-    {
-      "id": "alabama-athletics-baseball-22127",
-      "title": "Alabama Baseball: South Carolina",
-      "source": "Alabama Athletics",
-      "sourceUrl": "https://rolltide.com/sports/baseball/schedule",
-      "start": "2027-04-18T00:00:00-05:00",
-      "end": "2027-04-19T00:00:00-05:00",
-      "allDay": true,
-      "timeStatus": "unknown",
-      "venue": "Sewell-Thomas Stadium",
-      "address": "Tuscaloosa, AL",
-      "description": "Alabama Baseball in Tuscaloosa. Start time has not been announced; check the official schedule.",
-      "category": "Sports",
       "isVirtual": false
     },
     {
@@ -4578,21 +4506,6 @@
       "isVirtual": false
     },
     {
-      "id": "alabama-athletics-baseball-22131",
-      "title": "Alabama Baseball: Kentucky",
-      "source": "Alabama Athletics",
-      "sourceUrl": "https://rolltide.com/sports/baseball/schedule",
-      "start": "2027-04-30T00:00:00-05:00",
-      "end": "2027-05-01T00:00:00-05:00",
-      "allDay": true,
-      "timeStatus": "unknown",
-      "venue": "Sewell-Thomas Stadium",
-      "address": "Tuscaloosa, AL",
-      "description": "Alabama Baseball in Tuscaloosa. Start time has not been announced; check the official schedule.",
-      "category": "Sports",
-      "isVirtual": false
-    },
-    {
       "id": "alabama-athletics-softball-22059",
       "title": "Alabama Softball: LSU",
       "source": "Alabama Athletics",
@@ -4608,21 +4521,6 @@
       "isVirtual": false
     },
     {
-      "id": "alabama-athletics-baseball-22132",
-      "title": "Alabama Baseball: Kentucky",
-      "source": "Alabama Athletics",
-      "sourceUrl": "https://rolltide.com/sports/baseball/schedule",
-      "start": "2027-05-01T00:00:00-05:00",
-      "end": "2027-05-02T00:00:00-05:00",
-      "allDay": true,
-      "timeStatus": "unknown",
-      "venue": "Sewell-Thomas Stadium",
-      "address": "Tuscaloosa, AL",
-      "description": "Alabama Baseball in Tuscaloosa. Start time has not been announced; check the official schedule.",
-      "category": "Sports",
-      "isVirtual": false
-    },
-    {
       "id": "alabama-athletics-softball-22060",
       "title": "Alabama Softball: LSU",
       "source": "Alabama Athletics",
@@ -4634,21 +4532,6 @@
       "venue": "Rhoads Stadium",
       "address": "Tuscaloosa, AL",
       "description": "Alabama Softball in Tuscaloosa. Start time has not been announced; check the official schedule.",
-      "category": "Sports",
-      "isVirtual": false
-    },
-    {
-      "id": "alabama-athletics-baseball-22133",
-      "title": "Alabama Baseball: Kentucky",
-      "source": "Alabama Athletics",
-      "sourceUrl": "https://rolltide.com/sports/baseball/schedule",
-      "start": "2027-05-02T00:00:00-05:00",
-      "end": "2027-05-03T00:00:00-05:00",
-      "allDay": true,
-      "timeStatus": "unknown",
-      "venue": "Sewell-Thomas Stadium",
-      "address": "Tuscaloosa, AL",
-      "description": "Alabama Baseball in Tuscaloosa. Start time has not been announced; check the official schedule.",
       "category": "Sports",
       "isVirtual": false
     },
@@ -4680,51 +4563,6 @@
       "address": "2710 Jack Warner Pkwy, Tuscaloosa, AL, 35401",
       "description": "Jason Isbell and the 400 Unit and Drive-By Truckers live at the Mercedes-Benz Amphitheater in Tuscaloosa, Alabama.",
       "category": "Music",
-      "isVirtual": false
-    },
-    {
-      "id": "alabama-athletics-baseball-22137",
-      "title": "Alabama Baseball: Tennessee",
-      "source": "Alabama Athletics",
-      "sourceUrl": "https://rolltide.com/sports/baseball/schedule",
-      "start": "2027-05-14T00:00:00-05:00",
-      "end": "2027-05-15T00:00:00-05:00",
-      "allDay": true,
-      "timeStatus": "unknown",
-      "venue": "Sewell-Thomas Stadium",
-      "address": "Tuscaloosa, AL",
-      "description": "Alabama Baseball in Tuscaloosa. Start time has not been announced; check the official schedule.",
-      "category": "Sports",
-      "isVirtual": false
-    },
-    {
-      "id": "alabama-athletics-baseball-22138",
-      "title": "Alabama Baseball: Tennessee",
-      "source": "Alabama Athletics",
-      "sourceUrl": "https://rolltide.com/sports/baseball/schedule",
-      "start": "2027-05-15T00:00:00-05:00",
-      "end": "2027-05-16T00:00:00-05:00",
-      "allDay": true,
-      "timeStatus": "unknown",
-      "venue": "Sewell-Thomas Stadium",
-      "address": "Tuscaloosa, AL",
-      "description": "Alabama Baseball in Tuscaloosa. Start time has not been announced; check the official schedule.",
-      "category": "Sports",
-      "isVirtual": false
-    },
-    {
-      "id": "alabama-athletics-baseball-22139",
-      "title": "Alabama Baseball: Tennessee",
-      "source": "Alabama Athletics",
-      "sourceUrl": "https://rolltide.com/sports/baseball/schedule",
-      "start": "2027-05-16T00:00:00-05:00",
-      "end": "2027-05-17T00:00:00-05:00",
-      "allDay": true,
-      "timeStatus": "unknown",
-      "venue": "Sewell-Thomas Stadium",
-      "address": "Tuscaloosa, AL",
-      "description": "Alabama Baseball in Tuscaloosa. Start time has not been announced; check the official schedule.",
-      "category": "Sports",
       "isVirtual": false
     }
   ]
