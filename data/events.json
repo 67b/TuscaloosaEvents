@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-01T00:03:45.381Z",
+  "updatedAt": "2026-12-02T08:59:22.300Z",
   "timezone": "America/Chicago",
   "weatherSource": "https://api.weather.gov/",
-  "weatherUpdatedAt": "2026-12-01T00:03:45.380Z",
+  "weatherUpdatedAt": "2026-12-02T08:59:22.300Z",
   "sources": [
     "University of Alabama",
     "Alabama Athletics",
@@ -12,560 +12,10 @@
     "Mercedes-Benz Amphitheater"
   ],
   "warnings": [
-    "Visit Tuscaloosa: https://visittuscaloosa.com/wp-json/kraken/v1/events-expanded?date_filter=true&start_date=2026-11-30&end_date=2026-12-30&per_page=50&page=1: HTTP 403. Retained 85 upcoming event(s) from the previous snapshot.",
-    "Tuscaloosa Public Library: https://www.tuscaloosa-library.org/wp-json/tribe/events/v1/events?start_date=2026-11-30&end_date=2026-12-30&per_page=50&page=1: HTTP 403. Retained 48 upcoming event(s) from the previous snapshot."
+    "Visit Tuscaloosa: https://visittuscaloosa.com/wp-json/kraken/v1/events-expanded?date_filter=true&start_date=2026-12-02&end_date=2027-01-01&per_page=50&page=1: HTTP 403. Retained 82 upcoming event(s) from the previous snapshot.",
+    "Tuscaloosa Public Library: https://www.tuscaloosa-library.org/wp-json/tribe/events/v1/events?start_date=2026-12-02&end_date=2027-01-01&per_page=50&page=1: HTTP 403. Retained 40 upcoming event(s) from the previous snapshot."
   ],
   "events": [
-    {
-      "id": "visit-19952_20261130",
-      "title": "Holidays on the Plaza 2026 – Ice Skating",
-      "source": "Visit Tuscaloosa",
-      "sourceUrl": "https://visittuscaloosa.com/event/holidays-on-the-plaza-2026-ice-skating/",
-      "start": "2026-11-30T00:00:00-06:00",
-      "end": "2026-12-01T00:00:00-06:00",
-      "allDay": true,
-      "timeStatus": "unknown",
-      "venue": "",
-      "address": "2230 7th St., Tuscaloosa, AL, 35401",
-      "description": "",
-      "category": "Community",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-11-30",
-        "temperature": 35,
-        "temperatureUnit": "F",
-        "precipitationChance": 0,
-        "periodName": "Tonight"
-      }
-    },
-    {
-      "id": "university-of-alabama-pum-vculvke-enliketv-tate-the-home-of-our-ancestors-exhibit-2026-11-30-moundville-archaeological-p",
-      "title": "‘Pum vculvke enliketv tate’: “The Home of Our Ancestors” Exhibit",
-      "source": "University of Alabama",
-      "sourceUrl": "https://calendar.ua.edu/event/pum-vculvke-enliketv-tate-the-home-of-our-ancestors-exhibit",
-      "start": "2026-11-30T09:00:00-06:00",
-      "end": "2026-11-30T17:00:00-06:00",
-      "allDay": false,
-      "timeStatus": "confirmed",
-      "venue": "Moundville Archaeological Park",
-      "address": "634 Mound State Parkway, Moundville, AL 35474-6413",
-      "description": "Moundville Archaeological Park is thrilled to announce the opening of a new exhibition, ‘Pum vculvke enliketv tate’: “The Home of Our Ancestors”, co-curated by Jake Tiger of the Seminole Nation of Oklahoma. The exhibition makes a powerful...",
-      "category": "Campus",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-11-30",
-        "temperature": 35,
-        "temperatureUnit": "F",
-        "precipitationChance": 0,
-        "periodName": "Tonight"
-      }
-    },
-    {
-      "id": "university-of-alabama-art-exhibit-jerry-siegel-uncommon-lens-2026-11-30-paul-r-jones-museum",
-      "title": "Art Exhibit: Jerry Siegel - UNCOMMON LENS",
-      "source": "University of Alabama",
-      "sourceUrl": "https://calendar.ua.edu/event/art-exhibit-jerry-siegel-uncommon-lens",
-      "start": "2026-11-30T09:00:00-06:00",
-      "end": "2026-11-30T17:00:00-06:00",
-      "allDay": false,
-      "timeStatus": "confirmed",
-      "venue": "Paul R. Jones Museum",
-      "address": "2308 6th St. Tuscaloosa, AL 35401",
-      "description": "The Paul R. Jones Museum presents our fall exhibition Jerry Siegel: Uncommon Lens. Derived from Siegel’s signature artist portraits, the exhibition combines works from the permanent collection alongside each artist’s “behind-the-scenes” po...",
-      "category": "Campus",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-11-30",
-        "temperature": 35,
-        "temperatureUnit": "F",
-        "precipitationChance": 0,
-        "periodName": "Tonight"
-      }
-    },
-    {
-      "id": "university-of-alabama-dead-week-tabling-2026-11-30-rodgers-library",
-      "title": "Dead Week Tabling",
-      "source": "University of Alabama",
-      "sourceUrl": "https://calendar.ua.edu/event/dead-week-tabling",
-      "start": "2026-11-30T09:00:00-06:00",
-      "end": "2026-11-30T12:00:00-06:00",
-      "allDay": false,
-      "timeStatus": "confirmed",
-      "venue": "Rodgers Library",
-      "address": "335 Hackberry Ln, Tuscaloosa, Alabama, Tuscaloosa, Alabama",
-      "description": "We will be tabling in front of Rodgers Library to give encouragement to students during a day in Dead Week. We will have a table and be handing out goodie bags with a treat and a prayer card.",
-      "category": "Campus",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-11-30",
-        "temperature": 35,
-        "temperatureUnit": "F",
-        "precipitationChance": 0,
-        "periodName": "Tonight"
-      }
-    },
-    {
-      "id": "university-of-alabama-graduate-student-online-writing-groups-2026-11-30",
-      "title": "Graduate Student Online Writing Groups",
-      "source": "University of Alabama",
-      "sourceUrl": "https://calendar.ua.edu/event/graduate-student-online-writing-groups",
-      "start": "2026-11-30T09:00:00-06:00",
-      "end": "2026-11-30T12:00:00-06:00",
-      "allDay": false,
-      "timeStatus": "confirmed",
-      "venue": "",
-      "address": "",
-      "description": "Are you a graduate student facing end-of-semester deadlines? Does your writing process thrive with community and accountability? It is not too late to join the UA Writing Center and Graduate School in our Online Graduate Student Writing Gr...",
-      "category": "Campus",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-11-30",
-        "temperature": 35,
-        "temperatureUnit": "F",
-        "precipitationChance": 0,
-        "periodName": "Tonight"
-      }
-    },
-    {
-      "id": "library-10007333",
-      "title": "Sewing Lab",
-      "source": "Tuscaloosa Public Library",
-      "sourceUrl": "https://www.tuscaloosa-library.org/event/sewing-lab-11/2026-11-30/",
-      "start": "2026-11-30T09:30:00-06:00",
-      "end": "2026-11-30T12:30:00-06:00",
-      "allDay": false,
-      "timeStatus": "confirmed",
-      "venue": "Weaver Bolden Branch",
-      "address": "2522 Lanier Ave, Tuscaloosa, AL, 35401",
-      "description": "Come to the Weaver Bolden Sewing Lab for all your sewing needs! Sign up for an hour slot (9:30, 10:30, and 11:30) for one-on-one instruction on our sewing machines. Bring a project you are working on, a simple repair or alteration, or lear...",
-      "category": "Library",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-11-30",
-        "temperature": 35,
-        "temperatureUnit": "F",
-        "precipitationChance": 0,
-        "periodName": "Tonight"
-      }
-    },
-    {
-      "id": "library-10007273",
-      "title": "Little Library Playdate",
-      "source": "Tuscaloosa Public Library",
-      "sourceUrl": "https://www.tuscaloosa-library.org/event/little-library-playdate-59/2026-11-30/",
-      "start": "2026-11-30T10:00:00-06:00",
-      "end": "2026-11-30T11:00:00-06:00",
-      "allDay": false,
-      "timeStatus": "confirmed",
-      "venue": "Main Library – First Floor",
-      "address": "1801 Jack Warner PKWY, Tuscaloosa, 35401",
-      "description": "Recommended ages: Ages 0–6. Looking for ways to have fun and socialize with other parents and children? Join us for an hour-long free-play session filled with a few toys and lots of laughter. (Ages 0-6)",
-      "category": "Library",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-11-30",
-        "temperature": 35,
-        "temperatureUnit": "F",
-        "precipitationChance": 0,
-        "periodName": "Tonight"
-      }
-    },
-    {
-      "id": "university-of-alabama-alabama-women-s-lacrosse-taco-mama-percentage-day-2026-11-30-taco-mama",
-      "title": "Alabama Women's Lacrosse Taco Mama Percentage Day",
-      "source": "University of Alabama",
-      "sourceUrl": "https://calendar.ua.edu/event/alabama-womens-lacrosse-taco-mama-percentage-day",
-      "start": "2026-11-30T11:00:00-06:00",
-      "end": "2026-11-30T21:00:00-06:00",
-      "allDay": false,
-      "timeStatus": "confirmed",
-      "venue": "Taco Mama",
-      "address": "2104A University Blvd, Tuscaloosa, AL, Tuscaloosa, AL",
-      "description": "Alabama Women's lacrosse is hosting a percentage day at Taco Mama on November 30th from open to close.",
-      "category": "Campus",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-11-30",
-        "temperature": 35,
-        "temperatureUnit": "F",
-        "precipitationChance": 0,
-        "periodName": "Tonight"
-      }
-    },
-    {
-      "id": "university-of-alabama-capstone-corner-2026-11-30-quad",
-      "title": "Capstone Corner",
-      "source": "University of Alabama",
-      "sourceUrl": "https://calendar.ua.edu/event/capstone-corner",
-      "start": "2026-11-30T11:00:00-06:00",
-      "end": "2026-11-30T14:00:00-06:00",
-      "allDay": false,
-      "timeStatus": "confirmed",
-      "venue": "Quad",
-      "address": "719 University Blvd, Tuscaloosa, AL, Tuscaloosa, AL",
-      "description": "Introducing, Capstone Corner! Stop by for a Q&A on the Quad with different branches from SGA answering questions about their respective roles, initiatives, and progress on goals for the 115th Administration!",
-      "category": "Campus",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-11-30",
-        "temperature": 35,
-        "temperatureUnit": "F",
-        "precipitationChance": 0,
-        "periodName": "Tonight"
-      }
-    },
-    {
-      "id": "university-of-alabama-cozy-creations-2026-11-30-uasc-great-hall",
-      "title": "Cozy Creations",
-      "source": "University of Alabama",
-      "sourceUrl": "https://calendar.ua.edu/event/cozy-creations",
-      "start": "2026-11-30T11:00:00-06:00",
-      "end": "2026-11-30T15:00:00-06:00",
-      "allDay": false,
-      "timeStatus": "confirmed",
-      "venue": "UASC Great Hall",
-      "address": "",
-      "description": "Join us in the Student Center Great Hall on Monday, November 30, at 11 a.m. for Day 1 of our Stress-Free Days series in partnership with the Counseling Center! Enjoy our hot chocolate bar and delicious cinnamon roll waffle while you put yo...",
-      "category": "Campus",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-11-30",
-        "temperature": 35,
-        "temperatureUnit": "F",
-        "precipitationChance": 0,
-        "periodName": "Tonight"
-      }
-    },
-    {
-      "id": "university-of-alabama-monitoring-student-success-in-blackboard-virtual-2026-11-30",
-      "title": "Monitoring Student Success in Blackboard​ - Virtual",
-      "source": "University of Alabama",
-      "sourceUrl": "https://calendar.ua.edu/event/monitoring-student-success-in-blackboard-virtual",
-      "start": "2026-11-30T14:00:00-06:00",
-      "end": "2026-11-30T15:00:00-06:00",
-      "allDay": false,
-      "timeStatus": "confirmed",
-      "venue": "",
-      "address": "",
-      "description": "See the signs, spot the patterns, and support student success! Learn how to use Blackboard’s performance alerts, Gradebook, and Analytics tools to monitor student progress, identify opportunities for early intervention, and make meaningful...",
-      "category": "Campus",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-11-30",
-        "temperature": 35,
-        "temperatureUnit": "F",
-        "precipitationChance": 0,
-        "periodName": "Tonight"
-      }
-    },
-    {
-      "id": "library-10007446",
-      "title": "After School Program",
-      "source": "Tuscaloosa Public Library",
-      "sourceUrl": "https://www.tuscaloosa-library.org/event/after-school-program-51/2026-11-30/",
-      "start": "2026-11-30T15:00:00-06:00",
-      "end": "2026-11-30T16:00:00-06:00",
-      "allDay": false,
-      "timeStatus": "confirmed",
-      "venue": "Weaver Bolden Branch",
-      "address": "2522 Lanier Ave, Tuscaloosa, AL, 35401",
-      "description": "Recommended ages: Ages 7–12. Drop in for an arts and crafts or STEM activity! From painting to paper circuits, slime to weaving, there’s always something fun to explore or create. (Ages 7 to 12)",
-      "category": "Library",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-11-30",
-        "temperature": 35,
-        "temperatureUnit": "F",
-        "precipitationChance": 0,
-        "periodName": "Tonight"
-      }
-    },
-    {
-      "id": "university-of-alabama-blackboard-exam-essentials-get-ready-for-finals-2026-11-30",
-      "title": "Blackboard Exam Essentials: Get Ready for Finals",
-      "source": "University of Alabama",
-      "sourceUrl": "https://calendar.ua.edu/event/blackboard-exam-essentials-get-ready-for-finals",
-      "start": "2026-11-30T15:30:00-06:00",
-      "end": "2026-11-30T16:00:00-06:00",
-      "allDay": false,
-      "timeStatus": "confirmed",
-      "venue": "",
-      "address": "",
-      "description": "Learn how to create, configure, and secure exams in Blackboard Ultra. We'll cover test creation, assessment settings, Respondus LockDown Browser and Monitor, feedback release options, and other tips to help ensure a smooth finals experienc...",
-      "category": "Campus",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-11-30",
-        "temperature": 35,
-        "temperatureUnit": "F",
-        "precipitationChance": 0,
-        "periodName": "Tonight"
-      }
-    },
-    {
-      "id": "library-10007306",
-      "title": "Youth Research Class",
-      "source": "Tuscaloosa Public Library",
-      "sourceUrl": "https://www.tuscaloosa-library.org/event/youth-research-class/2026-11-30/",
-      "start": "2026-11-30T16:00:00-06:00",
-      "end": "2026-11-30T18:00:00-06:00",
-      "allDay": false,
-      "timeStatus": "confirmed",
-      "venue": "Main Library – First Floor",
-      "address": "1801 Jack Warner PKWY, Tuscaloosa, 35401",
-      "description": "Having trouble finding resources for a school assignment? Register for an hour-long, one-on-one research class with Ms. Kaitlyn, where she will assist you in finding the necessary resources (print or digital) you need for a school assignme...",
-      "category": "Library",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-11-30",
-        "temperature": 35,
-        "temperatureUnit": "F",
-        "precipitationChance": 0,
-        "periodName": "Tonight"
-      }
-    },
-    {
-      "id": "university-of-alabama-late-night-legends-2026-11-30-bruno-library",
-      "title": "Late Night Legends",
-      "source": "University of Alabama",
-      "sourceUrl": "https://calendar.ua.edu/event/late-night-legends-9445",
-      "start": "2026-11-30T19:00:00-06:00",
-      "end": "2026-11-30T22:00:00-06:00",
-      "allDay": false,
-      "timeStatus": "confirmed",
-      "venue": "Bruno Library",
-      "address": "425 Stadium Dr, Tuscaloosa, AL, Tuscaloosa, AL",
-      "description": "Join us at Bruno or Gorga Library to grab a dougnut, hangout, and chat with SGA as we aim support you during studying for finals! This is a free, come and go event. Goodluck on Final Exams! Need a place to study? Feel free to pop by the SG...",
-      "category": "Campus",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-11-30",
-        "temperature": 35,
-        "temperatureUnit": "F",
-        "precipitationChance": 0,
-        "periodName": "Tonight"
-      }
-    },
-    {
-      "id": "university-of-alabama-late-night-legends-2026-11-30-gorgas-library",
-      "title": "Late Night Legends",
-      "source": "University of Alabama",
-      "sourceUrl": "https://calendar.ua.edu/event/late-night-legends",
-      "start": "2026-11-30T19:00:00-06:00",
-      "end": "2026-11-30T22:00:00-06:00",
-      "allDay": false,
-      "timeStatus": "confirmed",
-      "venue": "Gorgas Library",
-      "address": "711 CAPSTONE DRIVE , TUSCALOOSA , AL 35401",
-      "description": "Join us at Bruno or Gorga Library to grab a dougnut, hangout, and chat with SGA as we aim support you during studying for finals! This is a free, come and go event. Goodluck on Final Exams! Need a place to study? Feel free to pop by the SG...",
-      "category": "Campus",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-11-30",
-        "temperature": 35,
-        "temperatureUnit": "F",
-        "precipitationChance": 0,
-        "periodName": "Tonight"
-      }
-    },
-    {
-      "id": "visit-19952_20261201",
-      "title": "Holidays on the Plaza 2026 – Ice Skating",
-      "source": "Visit Tuscaloosa",
-      "sourceUrl": "https://visittuscaloosa.com/event/holidays-on-the-plaza-2026-ice-skating/",
-      "start": "2026-12-01T00:00:00-06:00",
-      "end": "2026-12-02T00:00:00-06:00",
-      "allDay": true,
-      "timeStatus": "unknown",
-      "venue": "",
-      "address": "2230 7th St., Tuscaloosa, AL, 35401",
-      "description": "",
-      "category": "Community",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-12-01",
-        "temperature": 62,
-        "temperatureUnit": "F",
-        "precipitationChance": 0,
-        "periodName": "Tuesday"
-      }
-    },
-    {
-      "id": "university-of-alabama-leading-with-authenticity-2026-12-01-employee-resource-center",
-      "title": "Leading with Authenticity",
-      "source": "University of Alabama",
-      "sourceUrl": "https://calendar.ua.edu/event/leading-with-authenticity",
-      "start": "2026-12-01T08:30:00-06:00",
-      "end": "2026-12-01T09:30:00-06:00",
-      "allDay": false,
-      "timeStatus": "confirmed",
-      "venue": "Employee Resource Center",
-      "address": "1515 FLINT RIVER DRIVE, TUSCALOOSA, AL 35401",
-      "description": "Authentic leaders are great leaders— are you one? Regardless of who you are or who you lead authenticity is vital to cultivating work environments that are safe and supportive. Employees are seeking leaders who are ethical, firm in their b...",
-      "category": "Campus",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-12-01",
-        "temperature": 62,
-        "temperatureUnit": "F",
-        "precipitationChance": 0,
-        "periodName": "Tuesday"
-      }
-    },
-    {
-      "id": "library-10007458",
-      "title": "Storytime Stars",
-      "source": "Tuscaloosa Public Library",
-      "sourceUrl": "https://www.tuscaloosa-library.org/event/storytime-stars-42/2026-12-01/",
-      "start": "2026-12-01T10:00:00-06:00",
-      "end": "2026-12-01T10:30:00-06:00",
-      "allDay": false,
-      "timeStatus": "confirmed",
-      "venue": "Weaver Bolden Branch",
-      "address": "2522 Lanier Ave, Tuscaloosa, AL, 35401",
-      "description": "Recommended ages: Ages 3–6. Get ready to move, learn, and play! Perfect for preschoolers and their caregivers, this storytime is full of books, music, movement, and more! (Ages 3 to 6)",
-      "category": "Library",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-12-01",
-        "temperature": 62,
-        "temperatureUnit": "F",
-        "precipitationChance": 0,
-        "periodName": "Tuesday"
-      }
-    },
-    {
-      "id": "library-10004301",
-      "title": "Community Knit/Crochet Group",
-      "source": "Tuscaloosa Public Library",
-      "sourceUrl": "https://www.tuscaloosa-library.org/event/community-knit-crochet-group-43/2026-12-01/",
-      "start": "2026-12-01T11:00:00-06:00",
-      "end": "2026-12-01T14:00:00-06:00",
-      "allDay": false,
-      "timeStatus": "confirmed",
-      "venue": "Main Library – First Floor",
-      "address": "1801 Jack Warner PKWY, Tuscaloosa, 35401",
-      "description": "Join the Knit and Crochet Group at the Tuscaloosa Public Library for a cozy way to spend your Tuesday and Thursday lunch hour. All skill levels are welcome. Bring your current, share ideas, and enjoy good conversation with kindred spirits....",
-      "category": "Library",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-12-01",
-        "temperature": 62,
-        "temperatureUnit": "F",
-        "precipitationChance": 0,
-        "periodName": "Tuesday"
-      }
-    },
-    {
-      "id": "library-10007882",
-      "title": "Sewing Lab",
-      "source": "Tuscaloosa Public Library",
-      "sourceUrl": "https://www.tuscaloosa-library.org/event/sewing-lab-12-2/2026-12-01/",
-      "start": "2026-12-01T14:30:00-06:00",
-      "end": "2026-12-01T17:30:00-06:00",
-      "allDay": false,
-      "timeStatus": "confirmed",
-      "venue": "Weaver Bolden Branch",
-      "address": "2522 Lanier Ave, Tuscaloosa, AL, 35401",
-      "description": "Come to the Weaver Bolden Sewing Lab for all your sewing needs! Sign up for an hour slot (2:30, 3:30, and 4:30) for one-on-one instruction on our sewing machines. Bring a project you are working on, a simple repair or alteration, or learn....",
-      "category": "Library",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-12-01",
-        "temperature": 62,
-        "temperatureUnit": "F",
-        "precipitationChance": 0,
-        "periodName": "Tuesday"
-      }
-    },
-    {
-      "id": "visit-19833_20261201",
-      "title": "Dickens Downtown",
-      "source": "Visit Tuscaloosa",
-      "sourceUrl": "https://visittuscaloosa.com/event/dickens-downtown-2/",
-      "start": "2026-12-01T17:00:00-06:00",
-      "end": "2026-12-01T20:30:00-06:00",
-      "allDay": false,
-      "timeStatus": "confirmed",
-      "venue": "Historic Downtown Northport",
-      "address": "503 Main Avenue, Northport, AL, 35476",
-      "description": "",
-      "category": "Community",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-12-01",
-        "temperature": 62,
-        "temperatureUnit": "F",
-        "precipitationChance": 0,
-        "periodName": "Tuesday"
-      }
-    },
-    {
-      "id": "university-of-alabama-qpr-suicide-prevention-training-2026-12-01-student-center-room-3108",
-      "title": "QPR: Suicide Prevention Training",
-      "source": "University of Alabama",
-      "sourceUrl": "https://calendar.ua.edu/event/qpr-suicide-prevention-training-6534",
-      "start": "2026-12-01T17:00:00-06:00",
-      "end": "2026-12-01T18:00:00-06:00",
-      "allDay": false,
-      "timeStatus": "confirmed",
-      "venue": "Student Center room 3108",
-      "address": "",
-      "description": "Promoting the wellness of our students, friends, families, co-workers, and fellow citizens and helping prevent suicide is every person’s responsibility. There are three steps anyone can learn to help prevent suicide. Question, Persuade, Re...",
-      "category": "Campus",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-12-01",
-        "temperature": 62,
-        "temperatureUnit": "F",
-        "precipitationChance": 0,
-        "periodName": "Tuesday"
-      }
-    },
-    {
-      "id": "library-10007750",
-      "title": "Genealogy Workshop",
-      "source": "Tuscaloosa Public Library",
-      "sourceUrl": "https://www.tuscaloosa-library.org/event/genealogy-workshop-6/2026-12-01/",
-      "start": "2026-12-01T17:30:00-06:00",
-      "end": "2026-12-01T19:00:00-06:00",
-      "allDay": false,
-      "timeStatus": "confirmed",
-      "venue": "Main Library – Rotary Room",
-      "address": "1801 Jack Warner PKWY, Tuscaloosa, AL, 35401",
-      "description": "Join us for our 2 nd genealogy workshop series starting Oct 20 at 5:30. This series will occur every other Tuesday in the Rotary Room. Patrons will receive more specialized instructions regarding family search, including how to navigate br...",
-      "category": "Library",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-12-01",
-        "temperature": 62,
-        "temperatureUnit": "F",
-        "precipitationChance": 0,
-        "periodName": "Tuesday"
-      }
-    },
-    {
-      "id": "tuscarts-83b6f9af-106c-4c98-a52e-dd4c4d4ec6b5",
-      "title": "Cozy & Creative: A Holiday Ornament Workshop",
-      "source": "The Arts Council of Tuscaloosa",
-      "sourceUrl": "https://ci.ovationtix.com/36768/production/1285400?performanceId=11850099",
-      "start": "2026-12-01T18:00:00-06:00",
-      "end": "2026-12-01T20:00:00-06:00",
-      "allDay": false,
-      "timeStatus": "confirmed",
-      "venue": "Cultural Arts Center",
-      "address": "620 Greensboro Ave, Tuscaloosa, AL, 35401",
-      "description": "",
-      "category": "Arts",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-12-01",
-        "temperature": 39,
-        "temperatureUnit": "F",
-        "precipitationChance": 0,
-        "periodName": "Tuesday Night"
-      }
-    },
     {
       "id": "visit-19952_20261202",
       "title": "Holidays on the Plaza 2026 – Ice Skating",
@@ -579,6 +29,94 @@
       "address": "2230 7th St., Tuscaloosa, AL, 35401",
       "description": "",
       "category": "Community",
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-02",
+        "temperature": 66,
+        "temperatureUnit": "F",
+        "precipitationChance": 0,
+        "periodName": "Wednesday"
+      }
+    },
+    {
+      "id": "university-of-alabama-ados-2-clinical-introductory-training-2026-12-02-northeast-medical-building",
+      "title": "ADOS-2 Clinical Introductory Training",
+      "source": "University of Alabama",
+      "sourceUrl": "https://calendar.ua.edu/event/ados-2-clinical-introductory-training",
+      "start": "2026-12-02T07:30:00-06:00",
+      "end": "2026-12-02T16:00:00-06:00",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "Northeast Medical Building",
+      "address": "211 PETER BRYCE BLVD, TUSCALOOSA, AL 35401",
+      "description": "Gain hands-on experience and practical knowledge during this three-day ADOS-2 Clinical Training workshop. Led by expert Stormi Pulver White, Psy.D., the training provides detailed instruction on ADOS-2 administration, coding, scoring and a...",
+      "category": "Campus",
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-02",
+        "temperature": 66,
+        "temperatureUnit": "F",
+        "precipitationChance": 0,
+        "periodName": "Wednesday"
+      }
+    },
+    {
+      "id": "university-of-alabama-pum-vculvke-enliketv-tate-the-home-of-our-ancestors-exhibit-2026-12-02-moundville-archaeological-p",
+      "title": "‘Pum vculvke enliketv tate’: “The Home of Our Ancestors” Exhibit",
+      "source": "University of Alabama",
+      "sourceUrl": "https://calendar.ua.edu/event/pum-vculvke-enliketv-tate-the-home-of-our-ancestors-exhibit",
+      "start": "2026-12-02T09:00:00-06:00",
+      "end": "2026-12-02T17:00:00-06:00",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "Moundville Archaeological Park",
+      "address": "634 Mound State Parkway, Moundville, AL 35474-6413",
+      "description": "Moundville Archaeological Park is thrilled to announce the opening of a new exhibition, ‘Pum vculvke enliketv tate’: “The Home of Our Ancestors”, co-curated by Jake Tiger of the Seminole Nation of Oklahoma. The exhibition makes a powerful...",
+      "category": "Campus",
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-02",
+        "temperature": 66,
+        "temperatureUnit": "F",
+        "precipitationChance": 0,
+        "periodName": "Wednesday"
+      }
+    },
+    {
+      "id": "university-of-alabama-talk-and-toys-exhibit-2026-12-02-gorgas-house-museum",
+      "title": "“Talk and Toys” Exhibit",
+      "source": "University of Alabama",
+      "sourceUrl": "https://calendar.ua.edu/event/talk-and-toys-exhibit",
+      "start": "2026-12-02T09:00:00-06:00",
+      "end": "2026-12-02T16:30:00-06:00",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "Gorgas House Museum",
+      "address": "810 Capstone Drive, Tuscaloosa, AL 35487",
+      "description": "Visit the Gorgas House Museum to see “Talk and Toys,\" an interactive history of American Christmas traditions. The exhibit features an etymological history of the words defining Christmas as well as the origin of gift-giving across differe...",
+      "category": "Campus",
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-02",
+        "temperature": 66,
+        "temperatureUnit": "F",
+        "precipitationChance": 0,
+        "periodName": "Wednesday"
+      }
+    },
+    {
+      "id": "university-of-alabama-art-exhibit-jerry-siegel-uncommon-lens-2026-12-02-paul-r-jones-museum",
+      "title": "Art Exhibit: Jerry Siegel - UNCOMMON LENS",
+      "source": "University of Alabama",
+      "sourceUrl": "https://calendar.ua.edu/event/art-exhibit-jerry-siegel-uncommon-lens",
+      "start": "2026-12-02T09:00:00-06:00",
+      "end": "2026-12-02T17:00:00-06:00",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "Paul R. Jones Museum",
+      "address": "2308 6th St. Tuscaloosa, AL 35401",
+      "description": "The Paul R. Jones Museum presents our fall exhibition Jerry Siegel: Uncommon Lens. Derived from Siegel’s signature artist portraits, the exhibition combines works from the permanent collection alongside each artist’s “behind-the-scenes” po...",
+      "category": "Campus",
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-02",
@@ -633,6 +171,50 @@
       }
     },
     {
+      "id": "university-of-alabama-food-truck-preview-day-2026-12-02-quad",
+      "title": "Food Truck Preview Day",
+      "source": "University of Alabama",
+      "sourceUrl": "https://calendar.ua.edu/event/food-truck-preview-day",
+      "start": "2026-12-02T11:00:00-06:00",
+      "end": "2026-12-02T14:00:00-06:00",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "Quad",
+      "address": "",
+      "description": "Join Bama Dining for Food Truck Prevew Day on The Quad! Enjoy a variety of food trucks during lunchtime, featuring both new trucks and familiar campus favorites. Students, faculty, and staff are invited to try something new, explore the op...",
+      "category": "Campus",
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-02",
+        "temperature": 66,
+        "temperatureUnit": "F",
+        "precipitationChance": 0,
+        "periodName": "Wednesday"
+      }
+    },
+    {
+      "id": "university-of-alabama-pause-and-play-2026-12-02-uasc-great-hall",
+      "title": "Pause & Play",
+      "source": "University of Alabama",
+      "sourceUrl": "https://calendar.ua.edu/event/pause-play",
+      "start": "2026-12-02T11:00:00-06:00",
+      "end": "2026-12-02T13:00:00-06:00",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "UASC Great Hall",
+      "address": "",
+      "description": "Join us in the Student Center Great Hall on Wednesday, December 2nd, at 11 a.m. for Day 3 of our Stress Free Days series in partnership with the Counseling Center! Come grab some grilled cheese, chicken bites, and yummy snacks while you st...",
+      "category": "Campus",
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-02",
+        "temperature": 66,
+        "temperatureUnit": "F",
+        "precipitationChance": 0,
+        "periodName": "Wednesday"
+      }
+    },
+    {
       "id": "library-10006570",
       "title": "Community Quilting Group",
       "source": "Tuscaloosa Public Library",
@@ -645,6 +227,50 @@
       "address": "1801 Jack Warner PKWY, Tuscaloosa, 35401",
       "description": "Beginners and seasoned quilters are welcome every Wednesday. Projects will include creating blankets for donations to hospitals, retirement homes, and local shelters.",
       "category": "Library",
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-02",
+        "temperature": 66,
+        "temperatureUnit": "F",
+        "precipitationChance": 0,
+        "periodName": "Wednesday"
+      }
+    },
+    {
+      "id": "university-of-alabama-wellness-week-paws-and-recharge-2026-12-02-the-university-of-alabama-student-center-lawn",
+      "title": "Wellness Week: 'Paws' and Recharge",
+      "source": "University of Alabama",
+      "sourceUrl": "https://calendar.ua.edu/event/wellness-week-paws-and-recharge",
+      "start": "2026-12-02T11:30:00-06:00",
+      "end": "2026-12-02T13:00:00-06:00",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "The University of Alabama Student Center Lawn",
+      "address": "751 Campus W Dr, Tuscaloosa, AL, Tuscaloosa, AL",
+      "description": "For the third day of Wellness Week, the focus will be on psychological wellness. UA Lobby Board will partner with UAPD to invite Maggie and Kenny to spend time with students on the Student Center Lawn, providing an opportunity for students...",
+      "category": "Campus",
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-02",
+        "temperature": 66,
+        "temperatureUnit": "F",
+        "precipitationChance": 0,
+        "periodName": "Wednesday"
+      }
+    },
+    {
+      "id": "university-of-alabama-creating-gradebook-columns-and-totals-in-blackboard-2026-12-02",
+      "title": "Creating Gradebook Columns & Totals in Blackboard",
+      "source": "University of Alabama",
+      "sourceUrl": "https://calendar.ua.edu/event/creating-gradebook-columns-totals-in-blackboard-8803",
+      "start": "2026-12-02T13:30:00-06:00",
+      "end": "2026-12-02T14:00:00-06:00",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "",
+      "address": "",
+      "description": "Take your Gradebook to the next level with calculated columns! This session will show you how to create custom columns that combine multiple grade items for advanced grading flexibility. Upcoming Sessions: Dec 2, 2026 at 1:30 pm virtual -...",
+      "category": "Campus",
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-02",
@@ -721,6 +347,28 @@
       }
     },
     {
+      "id": "university-of-alabama-stress-reduction-comedy-show-2026-12-02-h-m-comer-hall",
+      "title": "Stress Reduction Comedy Show",
+      "source": "University of Alabama",
+      "sourceUrl": "https://calendar.ua.edu/event/stress-reduction-comedy-show",
+      "start": "2026-12-02T17:30:00-06:00",
+      "end": "2026-12-02T19:00:00-06:00",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "H.M. Comer Hall",
+      "address": "245 7th Ave. Tuscaloosa, AL 35401",
+      "description": "Faculty, staff, and student comedians, and improvisation comedians from the Crimson Comedy Collective will help take your mind of the stress of finals and de-stigmatize mental health treatment. Counseling Center staff will be on hand with...",
+      "category": "Campus",
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-02",
+        "temperature": 66,
+        "temperatureUnit": "F",
+        "precipitationChance": 0,
+        "periodName": "Wednesday"
+      }
+    },
+    {
       "id": "visit-19053_20261202",
       "title": "Tasting Tuscaloosa Downtown Food Tour",
       "source": "Visit Tuscaloosa",
@@ -736,7 +384,51 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-02",
-        "temperature": 46,
+        "temperature": 44,
+        "temperatureUnit": "F",
+        "precipitationChance": 0,
+        "periodName": "Wednesday Night"
+      }
+    },
+    {
+      "id": "university-of-alabama-bitcoin-alabama-meeting-2026-12-02-north-lawn-room-2006",
+      "title": "Bitcoin Alabama Meeting",
+      "source": "University of Alabama",
+      "sourceUrl": "https://calendar.ua.edu/event/bitcoin-alabama-meeting",
+      "start": "2026-12-02T18:30:00-06:00",
+      "end": "2026-12-02T19:30:00-06:00",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "North Lawn Room 2006",
+      "address": "",
+      "description": "Alabama Bitcoin Club is a student-led group open to anyone interested in learning about Bitcoin. Join us for educational meetings, discussions on current events, and conversations about how Bitcoin is shaping the future. No experience or p...",
+      "category": "Campus",
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-02",
+        "temperature": 44,
+        "temperatureUnit": "F",
+        "precipitationChance": 0,
+        "periodName": "Wednesday Night"
+      }
+    },
+    {
+      "id": "university-of-alabama-bitcoin-alabama-meeting-2026-12-02-north-lawn-room-1014",
+      "title": "Bitcoin Alabama Meeting",
+      "source": "University of Alabama",
+      "sourceUrl": "https://calendar.ua.edu/event/bitcoin-alabama-meeting-1301",
+      "start": "2026-12-02T18:30:00-06:00",
+      "end": "2026-12-02T19:30:00-06:00",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "North Lawn Room 1014",
+      "address": "",
+      "description": "Alabama Bitcoin Club is a student-led group open to anyone interested in learning about Bitcoin. Join us for educational meetings, discussions on current events, and conversations about how Bitcoin is shaping the future. No experience or p...",
+      "category": "Campus",
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-02",
+        "temperature": 44,
         "temperatureUnit": "F",
         "precipitationChance": 0,
         "periodName": "Wednesday Night"
@@ -758,7 +450,7 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-02",
-        "temperature": 46,
+        "temperature": 44,
         "temperatureUnit": "F",
         "precipitationChance": 0,
         "periodName": "Wednesday Night"
@@ -780,7 +472,7 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-02",
-        "temperature": 46,
+        "temperature": 44,
         "temperatureUnit": "F",
         "precipitationChance": 0,
         "periodName": "Wednesday Night"
@@ -804,7 +496,7 @@
         "forecastDate": "2026-12-03",
         "temperature": 70,
         "temperatureUnit": "F",
-        "precipitationChance": 5,
+        "precipitationChance": 7,
         "periodName": "Thursday"
       }
     },
@@ -826,7 +518,7 @@
         "forecastDate": "2026-12-03",
         "temperature": 70,
         "temperatureUnit": "F",
-        "precipitationChance": 5,
+        "precipitationChance": 7,
         "periodName": "Thursday"
       }
     },
@@ -848,7 +540,7 @@
         "forecastDate": "2026-12-03",
         "temperature": 70,
         "temperatureUnit": "F",
-        "precipitationChance": 5,
+        "precipitationChance": 7,
         "periodName": "Thursday"
       }
     },
@@ -870,7 +562,7 @@
         "forecastDate": "2026-12-03",
         "temperature": 70,
         "temperatureUnit": "F",
-        "precipitationChance": 5,
+        "precipitationChance": 7,
         "periodName": "Thursday"
       }
     },
@@ -892,7 +584,7 @@
         "forecastDate": "2026-12-03",
         "temperature": 70,
         "temperatureUnit": "F",
-        "precipitationChance": 5,
+        "precipitationChance": 7,
         "periodName": "Thursday"
       }
     },
@@ -914,7 +606,7 @@
         "forecastDate": "2026-12-03",
         "temperature": 70,
         "temperatureUnit": "F",
-        "precipitationChance": 5,
+        "precipitationChance": 7,
         "periodName": "Thursday"
       }
     },
@@ -936,7 +628,7 @@
         "forecastDate": "2026-12-03",
         "temperature": 70,
         "temperatureUnit": "F",
-        "precipitationChance": 5,
+        "precipitationChance": 7,
         "periodName": "Thursday"
       }
     },
@@ -958,7 +650,7 @@
         "forecastDate": "2026-12-03",
         "temperature": 70,
         "temperatureUnit": "F",
-        "precipitationChance": 5,
+        "precipitationChance": 7,
         "periodName": "Thursday"
       }
     },
@@ -980,7 +672,7 @@
         "forecastDate": "2026-12-03",
         "temperature": 70,
         "temperatureUnit": "F",
-        "precipitationChance": 5,
+        "precipitationChance": 7,
         "periodName": "Thursday"
       }
     },
@@ -1002,7 +694,7 @@
         "forecastDate": "2026-12-03",
         "temperature": 70,
         "temperatureUnit": "F",
-        "precipitationChance": 5,
+        "precipitationChance": 7,
         "periodName": "Thursday"
       }
     },
@@ -1024,7 +716,7 @@
         "forecastDate": "2026-12-03",
         "temperature": 70,
         "temperatureUnit": "F",
-        "precipitationChance": 5,
+        "precipitationChance": 7,
         "periodName": "Thursday"
       }
     },
@@ -1046,7 +738,7 @@
         "forecastDate": "2026-12-03",
         "temperature": 70,
         "temperatureUnit": "F",
-        "precipitationChance": 5,
+        "precipitationChance": 7,
         "periodName": "Thursday"
       }
     },
@@ -1068,7 +760,7 @@
         "forecastDate": "2026-12-03",
         "temperature": 70,
         "temperatureUnit": "F",
-        "precipitationChance": 5,
+        "precipitationChance": 7,
         "periodName": "Thursday"
       }
     },
@@ -1090,7 +782,7 @@
         "forecastDate": "2026-12-03",
         "temperature": 70,
         "temperatureUnit": "F",
-        "precipitationChance": 5,
+        "precipitationChance": 7,
         "periodName": "Thursday"
       }
     },
@@ -1112,7 +804,7 @@
         "forecastDate": "2026-12-03",
         "temperature": 60,
         "temperatureUnit": "F",
-        "precipitationChance": 72,
+        "precipitationChance": 83,
         "periodName": "Thursday Night"
       }
     },
@@ -1132,9 +824,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-04",
-        "temperature": 73,
+        "temperature": 77,
         "temperatureUnit": "F",
-        "precipitationChance": 92,
+        "precipitationChance": 94,
         "periodName": "Friday"
       }
     },
@@ -1154,9 +846,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-04",
-        "temperature": 73,
+        "temperature": 77,
         "temperatureUnit": "F",
-        "precipitationChance": 92,
+        "precipitationChance": 94,
         "periodName": "Friday"
       }
     },
@@ -1176,9 +868,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-04",
-        "temperature": 73,
+        "temperature": 77,
         "temperatureUnit": "F",
-        "precipitationChance": 92,
+        "precipitationChance": 94,
         "periodName": "Friday"
       }
     },
@@ -1198,9 +890,53 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-04",
-        "temperature": 73,
+        "temperature": 77,
         "temperatureUnit": "F",
-        "precipitationChance": 92,
+        "precipitationChance": 94,
+        "periodName": "Friday"
+      }
+    },
+    {
+      "id": "university-of-alabama-dead-week-tabling-2026-12-04-rodgers-library",
+      "title": "Dead Week Tabling",
+      "source": "University of Alabama",
+      "sourceUrl": "https://calendar.ua.edu/event/dead-week-tabling",
+      "start": "2026-12-04T09:00:00-06:00",
+      "end": "2026-12-04T12:00:00-06:00",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "Rodgers Library",
+      "address": "335 Hackberry Ln, Tuscaloosa, Alabama, Tuscaloosa, Alabama",
+      "description": "We will be tabling in front of Rodgers Library to give encouragement to students during a day in Dead Week. We will have a table and be handing out goodie bags with a treat and a prayer card.",
+      "category": "Campus",
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-04",
+        "temperature": 77,
+        "temperatureUnit": "F",
+        "precipitationChance": 94,
+        "periodName": "Friday"
+      }
+    },
+    {
+      "id": "university-of-alabama-blackboard-exam-essentials-get-ready-for-finals-2026-12-04",
+      "title": "Blackboard Exam Essentials: Get Ready for Finals",
+      "source": "University of Alabama",
+      "sourceUrl": "https://calendar.ua.edu/event/blackboard-exam-essentials-get-ready-for-finals-9210",
+      "start": "2026-12-04T10:00:00-06:00",
+      "end": "2026-12-04T10:30:00-06:00",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "",
+      "address": "",
+      "description": "Learn how to create, configure, and secure exams in Blackboard Ultra. We'll cover test creation, assessment settings, Respondus LockDown Browser and Monitor, feedback release options, and other tips to help ensure a smooth testing experien...",
+      "category": "Campus",
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-04",
+        "temperature": 77,
+        "temperatureUnit": "F",
+        "precipitationChance": 94,
         "periodName": "Friday"
       }
     },
@@ -1220,9 +956,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-04",
-        "temperature": 73,
+        "temperature": 77,
         "temperatureUnit": "F",
-        "precipitationChance": 92,
+        "precipitationChance": 94,
         "periodName": "Friday"
       }
     },
@@ -1242,9 +978,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-04",
-        "temperature": 73,
+        "temperature": 77,
         "temperatureUnit": "F",
-        "precipitationChance": 92,
+        "precipitationChance": 94,
         "periodName": "Friday"
       }
     },
@@ -1264,9 +1000,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-04",
-        "temperature": 73,
+        "temperature": 77,
         "temperatureUnit": "F",
-        "precipitationChance": 92,
+        "precipitationChance": 94,
         "periodName": "Friday"
       }
     },
@@ -1286,9 +1022,31 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-04",
-        "temperature": 73,
+        "temperature": 77,
         "temperatureUnit": "F",
-        "precipitationChance": 92,
+        "precipitationChance": 94,
+        "periodName": "Friday"
+      }
+    },
+    {
+      "id": "university-of-alabama-public-astronomy-observing-event-2026-12-04-gallalee-hall",
+      "title": "Public Astronomy Observing Event",
+      "source": "University of Alabama",
+      "sourceUrl": "https://calendar.ua.edu/event/public-astronomy-observing-event-7185",
+      "start": "2026-12-04T17:30:00-06:00",
+      "end": "2026-12-04T20:00:00-06:00",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "Gallalee Hall",
+      "address": "",
+      "description": "The UA Department of Physics and Astronomy invites the public to attend a talk, followed by observing using the department's rooftop 16\" telescope. Talk TBD, followed by observing from the Gallalee Hall rooftop observatory, observing plane...",
+      "category": "Campus",
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-04",
+        "temperature": 77,
+        "temperatureUnit": "F",
+        "precipitationChance": 94,
         "periodName": "Friday"
       }
     },
@@ -1308,9 +1066,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-04",
-        "temperature": 57,
+        "temperature": 61,
         "temperatureUnit": "F",
-        "precipitationChance": 17,
+        "precipitationChance": 50,
         "periodName": "Friday Night"
       }
     },
@@ -1330,9 +1088,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-04",
-        "temperature": 57,
+        "temperature": 61,
         "temperatureUnit": "F",
-        "precipitationChance": 17,
+        "precipitationChance": 50,
         "periodName": "Friday Night"
       }
     },
@@ -1352,9 +1110,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-04",
-        "temperature": 57,
+        "temperature": 61,
         "temperatureUnit": "F",
-        "precipitationChance": 17,
+        "precipitationChance": 50,
         "periodName": "Friday Night"
       }
     },
@@ -1374,9 +1132,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-05",
-        "temperature": 70,
+        "temperature": 76,
         "temperatureUnit": "F",
-        "precipitationChance": 2,
+        "precipitationChance": 1,
         "periodName": "Saturday"
       }
     },
@@ -1396,9 +1154,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-05",
-        "temperature": 70,
+        "temperature": 76,
         "temperatureUnit": "F",
-        "precipitationChance": 2,
+        "precipitationChance": 1,
         "periodName": "Saturday"
       }
     },
@@ -1418,9 +1176,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-05",
-        "temperature": 70,
+        "temperature": 76,
         "temperatureUnit": "F",
-        "precipitationChance": 2,
+        "precipitationChance": 1,
         "periodName": "Saturday"
       }
     },
@@ -1440,9 +1198,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-05",
-        "temperature": 70,
+        "temperature": 76,
         "temperatureUnit": "F",
-        "precipitationChance": 2,
+        "precipitationChance": 1,
         "periodName": "Saturday"
       }
     },
@@ -1462,9 +1220,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-05",
-        "temperature": 70,
+        "temperature": 76,
         "temperatureUnit": "F",
-        "precipitationChance": 2,
+        "precipitationChance": 1,
         "periodName": "Saturday"
       }
     },
@@ -1484,9 +1242,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-05",
-        "temperature": 70,
+        "temperature": 76,
         "temperatureUnit": "F",
-        "precipitationChance": 2,
+        "precipitationChance": 1,
         "periodName": "Saturday"
       }
     },
@@ -1506,9 +1264,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-05",
-        "temperature": 70,
+        "temperature": 76,
         "temperatureUnit": "F",
-        "precipitationChance": 2,
+        "precipitationChance": 1,
         "periodName": "Saturday"
       }
     },
@@ -1528,9 +1286,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-05",
-        "temperature": 70,
+        "temperature": 76,
         "temperatureUnit": "F",
-        "precipitationChance": 2,
+        "precipitationChance": 1,
         "periodName": "Saturday"
       }
     },
@@ -1550,9 +1308,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-05",
-        "temperature": 70,
+        "temperature": 76,
         "temperatureUnit": "F",
-        "precipitationChance": 2,
+        "precipitationChance": 1,
         "periodName": "Saturday"
       }
     },
@@ -1572,9 +1330,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-05",
-        "temperature": 70,
+        "temperature": 76,
         "temperatureUnit": "F",
-        "precipitationChance": 2,
+        "precipitationChance": 1,
         "periodName": "Saturday"
       }
     },
@@ -1594,9 +1352,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-05",
-        "temperature": 52,
+        "temperature": 60,
         "temperatureUnit": "F",
-        "precipitationChance": 15,
+        "precipitationChance": 24,
         "periodName": "Saturday Night"
       }
     },
@@ -1616,9 +1374,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-05",
-        "temperature": 52,
+        "temperature": 60,
         "temperatureUnit": "F",
-        "precipitationChance": 15,
+        "precipitationChance": 24,
         "periodName": "Saturday Night"
       }
     },
@@ -1638,9 +1396,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-06",
-        "temperature": 70,
+        "temperature": 75,
         "temperatureUnit": "F",
-        "precipitationChance": 45,
+        "precipitationChance": 95,
         "periodName": "Sunday"
       }
     },
@@ -1660,9 +1418,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-06",
-        "temperature": 70,
+        "temperature": 75,
         "temperatureUnit": "F",
-        "precipitationChance": 45,
+        "precipitationChance": 95,
         "periodName": "Sunday"
       }
     },
@@ -1682,9 +1440,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-06",
-        "temperature": 70,
+        "temperature": 75,
         "temperatureUnit": "F",
-        "precipitationChance": 45,
+        "precipitationChance": 95,
         "periodName": "Sunday"
       }
     },
@@ -1704,9 +1462,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-06",
-        "temperature": 70,
+        "temperature": 75,
         "temperatureUnit": "F",
-        "precipitationChance": 45,
+        "precipitationChance": 95,
         "periodName": "Sunday"
       }
     },
@@ -1726,9 +1484,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-06",
-        "temperature": 70,
+        "temperature": 75,
         "temperatureUnit": "F",
-        "precipitationChance": 45,
+        "precipitationChance": 95,
         "periodName": "Sunday"
       }
     },
@@ -1748,9 +1506,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-07",
-        "temperature": 68,
+        "temperature": 64,
         "temperatureUnit": "F",
-        "precipitationChance": 17,
+        "precipitationChance": 4,
         "periodName": "Monday"
       }
     },
@@ -1770,9 +1528,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-07",
-        "temperature": 68,
+        "temperature": 64,
         "temperatureUnit": "F",
-        "precipitationChance": 17,
+        "precipitationChance": 4,
         "periodName": "Monday"
       }
     },
@@ -1792,9 +1550,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-07",
-        "temperature": 68,
+        "temperature": 64,
         "temperatureUnit": "F",
-        "precipitationChance": 17,
+        "precipitationChance": 4,
         "periodName": "Monday"
       }
     },
@@ -1814,9 +1572,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-07",
-        "temperature": 68,
+        "temperature": 64,
         "temperatureUnit": "F",
-        "precipitationChance": 17,
+        "precipitationChance": 4,
         "periodName": "Monday"
       }
     },
@@ -1833,7 +1591,14 @@
       "address": "2230 7th St., Tuscaloosa, AL, 35401",
       "description": "",
       "category": "Community",
-      "isVirtual": false
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-08",
+        "temperature": 58,
+        "temperatureUnit": "F",
+        "precipitationChance": 2,
+        "periodName": "Tuesday"
+      }
     },
     {
       "id": "library-10004303",
@@ -1848,7 +1613,14 @@
       "address": "1801 Jack Warner PKWY, Tuscaloosa, 35401",
       "description": "Join the Knit and Crochet Group at the Tuscaloosa Public Library for a cozy way to spend your Tuesday and Thursday lunch hour. All skill levels are welcome. Bring your current, share ideas, and enjoy good conversation with kindred spirits....",
       "category": "Library",
-      "isVirtual": false
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-08",
+        "temperature": 58,
+        "temperatureUnit": "F",
+        "precipitationChance": 2,
+        "periodName": "Tuesday"
+      }
     },
     {
       "id": "library-10007883",
@@ -1863,7 +1635,14 @@
       "address": "2522 Lanier Ave, Tuscaloosa, AL, 35401",
       "description": "Come to the Weaver Bolden Sewing Lab for all your sewing needs! Sign up for an hour slot (2:30, 3:30, and 4:30) for one-on-one instruction on our sewing machines. Bring a project you are working on, a simple repair or alteration, or learn....",
       "category": "Library",
-      "isVirtual": false
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-08",
+        "temperature": 58,
+        "temperatureUnit": "F",
+        "precipitationChance": 2,
+        "periodName": "Tuesday"
+      }
     },
     {
       "id": "library-10007735",
@@ -1878,7 +1657,14 @@
       "address": "1801 Jack Warner PKWY, Tuscaloosa, AL, 35401",
       "description": "The program will work similarly to a book club. Patrons will gather monthly to listen to one album all the way through together without distractions. We will have a discussion afterwards. Guests from the community, such as local musicians....",
       "category": "Library",
-      "isVirtual": false
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-08",
+        "temperature": 58,
+        "temperatureUnit": "F",
+        "precipitationChance": 2,
+        "periodName": "Tuesday"
+      }
     },
     {
       "id": "visit-19952_20261209",
@@ -2118,6 +1904,21 @@
       "address": "2230 7th St., Tuscaloosa, AL, 35401",
       "description": "",
       "category": "Community",
+      "isVirtual": false
+    },
+    {
+      "id": "university-of-alabama-c-and-is-fall-graduation-reception-2026-12-11-reese-phifer-hall",
+      "title": "C&IS Fall Graduation Reception",
+      "source": "University of Alabama",
+      "sourceUrl": "https://calendar.ua.edu/event/cis-fall-graduation-reception",
+      "start": "2026-12-11T09:00:00-06:00",
+      "end": "2026-12-11T11:00:00-06:00",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "Reese Phifer Hall",
+      "address": "901 UNIVERSITY BLVD , TUSCALOOSA, AL 35401",
+      "description": "Congratulations to all of our fall graduates! Come celebrate with C&IS at our graduation reception on December 11 from 9 am to 11 am. We will be serving a delicious breakfast, along with a festive hot chocolate bar! This special celebratio...",
+      "category": "Campus",
       "isVirtual": false
     },
     {
@@ -3471,6 +3272,36 @@
       "isVirtual": false
     },
     {
+      "id": "alabama-athletics-mens-tennis-22341",
+      "title": "Alabama Men's Tennis: Mercer",
+      "source": "Alabama Athletics",
+      "sourceUrl": "https://rolltide.com/sports/mens-tennis/schedule",
+      "start": "2027-01-18T11:00:00-06:00",
+      "end": "2027-01-18T19:00:00.000Z",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "",
+      "address": "Tuscaloosa, AL",
+      "description": "Alabama Men's Tennis in Tuscaloosa. See the official schedule for event details; end time is estimated.",
+      "category": "Sports",
+      "isVirtual": false
+    },
+    {
+      "id": "alabama-athletics-mens-tennis-22342",
+      "title": "Alabama Men's Tennis: UAB",
+      "source": "Alabama Athletics",
+      "sourceUrl": "https://rolltide.com/sports/mens-tennis/schedule",
+      "start": "2027-01-18T16:00:00-06:00",
+      "end": "2027-01-19T00:00:00.000Z",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "",
+      "address": "Tuscaloosa, AL",
+      "description": "Alabama Men's Tennis in Tuscaloosa. See the official schedule for event details; end time is estimated.",
+      "category": "Sports",
+      "isVirtual": false
+    },
+    {
       "id": "tuscarts-4ddbfb6f-009f-4680-87a1-4604b4321138",
       "title": "2027 West Alabama Juried Show Entrance Fee",
       "source": "The Arts Council of Tuscaloosa",
@@ -3501,18 +3332,33 @@
       "isVirtual": false
     },
     {
-      "id": "university-of-alabama-international-coffee-hour-2027-01-22-the-university-of-alabama-student-center",
-      "title": "International Coffee Hour",
-      "source": "University of Alabama",
-      "sourceUrl": "https://calendar.ua.edu/event/international-coffee-hour-2931",
-      "start": "2027-01-22T11:30:00-06:00",
-      "end": "2027-01-22T13:00:00-06:00",
+      "id": "alabama-athletics-womens-tennis-22368",
+      "title": "Alabama Women's Tennis: UAB",
+      "source": "Alabama Athletics",
+      "sourceUrl": "https://rolltide.com/sports/womens-tennis/schedule",
+      "start": "2027-01-22T10:00:00-06:00",
+      "end": "2027-01-22T18:00:00.000Z",
       "allDay": false,
       "timeStatus": "confirmed",
-      "venue": "The University of Alabama Student Center",
-      "address": "751 CAMPUS DRIVE WEST, TUSCALOOSA , AL 35401",
-      "description": "Join us for International Coffee Hour, a vibrant gathering where friends from around the world come together over a shared love of coffee, tea, and snacks from different parts of the world. Everyone is welcome to share, learn, and connect...",
-      "category": "Campus",
+      "venue": "",
+      "address": "Tuscaloosa, AL",
+      "description": "Alabama Women's Tennis in Tuscaloosa. See the official schedule for event details; end time is estimated.",
+      "category": "Sports",
+      "isVirtual": false
+    },
+    {
+      "id": "alabama-athletics-womens-tennis-22369",
+      "title": "Alabama Women's Tennis: Troy",
+      "source": "Alabama Athletics",
+      "sourceUrl": "https://rolltide.com/sports/womens-tennis/schedule",
+      "start": "2027-01-22T14:30:00-06:00",
+      "end": "2027-01-22T22:30:00.000Z",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "",
+      "address": "Tuscaloosa, AL",
+      "description": "Alabama Women's Tennis in Tuscaloosa. See the official schedule for event details; end time is estimated.",
+      "category": "Sports",
       "isVirtual": false
     },
     {
@@ -3621,6 +3467,21 @@
       "isVirtual": false
     },
     {
+      "id": "alabama-athletics-womens-tennis-22370",
+      "title": "Alabama Women's Tennis: Samford",
+      "source": "Alabama Athletics",
+      "sourceUrl": "https://rolltide.com/sports/womens-tennis/schedule",
+      "start": "2027-01-24T10:00:00-06:00",
+      "end": "2027-01-24T18:00:00.000Z",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "",
+      "address": "Tuscaloosa, AL",
+      "description": "Alabama Women's Tennis in Tuscaloosa. See the official schedule for event details; end time is estimated.",
+      "category": "Sports",
+      "isVirtual": false
+    },
+    {
       "id": "tuscarts-1c0ba0cb-3bcf-4252-93c0-2fe1c6f451cd",
       "title": "TCT: Seussical, Jr.",
       "source": "The Arts Council of Tuscaloosa",
@@ -3633,6 +3494,21 @@
       "address": "600 Greensboro Ave, Tuscaloosa, AL, 35401",
       "description": "",
       "category": "Arts",
+      "isVirtual": false
+    },
+    {
+      "id": "alabama-athletics-womens-tennis-22371",
+      "title": "Alabama Women's Tennis: Alabama A&M",
+      "source": "Alabama Athletics",
+      "sourceUrl": "https://rolltide.com/sports/womens-tennis/schedule",
+      "start": "2027-01-24T14:30:00-06:00",
+      "end": "2027-01-24T22:30:00.000Z",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "",
+      "address": "Tuscaloosa, AL",
+      "description": "Alabama Women's Tennis in Tuscaloosa. See the official schedule for event details; end time is estimated.",
+      "category": "Sports",
       "isVirtual": false
     },
     {
@@ -3678,6 +3554,36 @@
       "address": "600 Greensboro Ave, Tuscaloosa, AL, 35401",
       "description": "",
       "category": "Arts",
+      "isVirtual": false
+    },
+    {
+      "id": "alabama-athletics-womens-tennis-22372",
+      "title": "Alabama Women's Tennis: Georgia State",
+      "source": "Alabama Athletics",
+      "sourceUrl": "https://rolltide.com/sports/womens-tennis/schedule",
+      "start": "2027-01-30T10:00:00-06:00",
+      "end": "2027-01-30T18:00:00.000Z",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "",
+      "address": "Tuscaloosa, AL",
+      "description": "Alabama Women's Tennis in Tuscaloosa. See the official schedule for event details; end time is estimated.",
+      "category": "Sports",
+      "isVirtual": false
+    },
+    {
+      "id": "alabama-athletics-womens-tennis-22373",
+      "title": "Alabama Women's Tennis: North Alabama",
+      "source": "Alabama Athletics",
+      "sourceUrl": "https://rolltide.com/sports/womens-tennis/schedule",
+      "start": "2027-01-30T14:30:00-06:00",
+      "end": "2027-01-30T22:30:00.000Z",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "",
+      "address": "Tuscaloosa, AL",
+      "description": "Alabama Women's Tennis in Tuscaloosa. See the official schedule for event details; end time is estimated.",
+      "category": "Sports",
       "isVirtual": false
     },
     {
@@ -3756,6 +3662,21 @@
       "isVirtual": false
     },
     {
+      "id": "alabama-athletics-mens-tennis-22345",
+      "title": "Alabama Men's Tennis: Clemson",
+      "source": "Alabama Athletics",
+      "sourceUrl": "https://rolltide.com/sports/mens-tennis/schedule",
+      "start": "2027-02-05T18:00:00-06:00",
+      "end": "2027-02-06T02:00:00.000Z",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "",
+      "address": "Tuscaloosa, AL",
+      "description": "Alabama Men's Tennis in Tuscaloosa. See the official schedule for event details; end time is estimated.",
+      "category": "Sports",
+      "isVirtual": false
+    },
+    {
       "id": "alabama-athletics-womens-gymnastics-22077",
       "title": "Alabama Gymnastics: Florida",
       "source": "Alabama Athletics",
@@ -3767,6 +3688,36 @@
       "venue": "Coleman Coliseum",
       "address": "Tuscaloosa, AL",
       "description": "Alabama Gymnastics in Tuscaloosa. See the official schedule for event details; end time is estimated.",
+      "category": "Sports",
+      "isVirtual": false
+    },
+    {
+      "id": "alabama-athletics-mens-tennis-22346",
+      "title": "Alabama Men's Tennis: Memphis",
+      "source": "Alabama Athletics",
+      "sourceUrl": "https://rolltide.com/sports/mens-tennis/schedule",
+      "start": "2027-02-07T11:00:00-06:00",
+      "end": "2027-02-07T19:00:00.000Z",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "",
+      "address": "Tuscaloosa, AL",
+      "description": "Alabama Men's Tennis in Tuscaloosa. See the official schedule for event details; end time is estimated.",
+      "category": "Sports",
+      "isVirtual": false
+    },
+    {
+      "id": "alabama-athletics-mens-tennis-22347",
+      "title": "Alabama Men's Tennis: Alabama A&M",
+      "source": "Alabama Athletics",
+      "sourceUrl": "https://rolltide.com/sports/mens-tennis/schedule",
+      "start": "2027-02-07T16:00:00-06:00",
+      "end": "2027-02-08T00:00:00.000Z",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "",
+      "address": "Tuscaloosa, AL",
+      "description": "Alabama Men's Tennis in Tuscaloosa. See the official schedule for event details; end time is estimated.",
       "category": "Sports",
       "isVirtual": false
     },
@@ -3861,6 +3812,21 @@
       "isVirtual": false
     },
     {
+      "id": "alabama-athletics-baseball-22290",
+      "title": "Alabama Baseball: Utah Valley",
+      "source": "Alabama Athletics",
+      "sourceUrl": "https://rolltide.com/sports/baseball/schedule",
+      "start": "2027-02-19T16:00:00-06:00",
+      "end": "2027-02-20T00:00:00.000Z",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "Sewell-Thomas Stadium",
+      "address": "Tuscaloosa, AL",
+      "description": "Alabama Baseball in Tuscaloosa. See the official schedule for event details; end time is estimated.",
+      "category": "Sports",
+      "isVirtual": false
+    },
+    {
       "id": "alabama-athletics-womens-gymnastics-22080",
       "title": "Alabama Gymnastics: LSU",
       "source": "Alabama Athletics",
@@ -3872,6 +3838,96 @@
       "venue": "Coleman Coliseum",
       "address": "Tuscaloosa, AL",
       "description": "Alabama Gymnastics in Tuscaloosa. See the official schedule for event details; end time is estimated.",
+      "category": "Sports",
+      "isVirtual": false
+    },
+    {
+      "id": "alabama-athletics-baseball-22291",
+      "title": "Alabama Baseball: Utah Valley",
+      "source": "Alabama Athletics",
+      "sourceUrl": "https://rolltide.com/sports/baseball/schedule",
+      "start": "2027-02-20T13:00:00-06:00",
+      "end": "2027-02-20T21:00:00.000Z",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "Sewell-Thomas Stadium",
+      "address": "Tuscaloosa, AL",
+      "description": "Alabama Baseball in Tuscaloosa. See the official schedule for event details; end time is estimated.",
+      "category": "Sports",
+      "isVirtual": false
+    },
+    {
+      "id": "alabama-athletics-mens-tennis-22348",
+      "title": "Alabama Men's Tennis: Alabama State",
+      "source": "Alabama Athletics",
+      "sourceUrl": "https://rolltide.com/sports/mens-tennis/schedule",
+      "start": "2027-02-20T13:00:00-06:00",
+      "end": "2027-02-20T21:00:00.000Z",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "",
+      "address": "Tuscaloosa, AL",
+      "description": "Alabama Men's Tennis in Tuscaloosa. See the official schedule for event details; end time is estimated.",
+      "category": "Sports",
+      "isVirtual": false
+    },
+    {
+      "id": "alabama-athletics-baseball-22339",
+      "title": "Alabama Baseball: Utah Valley",
+      "source": "Alabama Athletics",
+      "sourceUrl": "https://rolltide.com/sports/baseball/schedule",
+      "start": "2027-02-20T16:30:00-06:00",
+      "end": "2027-02-21T00:30:00.000Z",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "Sewell-Thomas Stadium",
+      "address": "Tuscaloosa, AL",
+      "description": "Alabama Baseball in Tuscaloosa. See the official schedule for event details; end time is estimated.",
+      "category": "Sports",
+      "isVirtual": false
+    },
+    {
+      "id": "alabama-athletics-mens-tennis-22349",
+      "title": "Alabama Men's Tennis: Belmont",
+      "source": "Alabama Athletics",
+      "sourceUrl": "https://rolltide.com/sports/mens-tennis/schedule",
+      "start": "2027-02-20T18:00:00-06:00",
+      "end": "2027-02-21T02:00:00.000Z",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "",
+      "address": "Tuscaloosa, AL",
+      "description": "Alabama Men's Tennis in Tuscaloosa. See the official schedule for event details; end time is estimated.",
+      "category": "Sports",
+      "isVirtual": false
+    },
+    {
+      "id": "alabama-athletics-baseball-22292",
+      "title": "Alabama Baseball: Utah Valley",
+      "source": "Alabama Athletics",
+      "sourceUrl": "https://rolltide.com/sports/baseball/schedule",
+      "start": "2027-02-21T13:00:00-06:00",
+      "end": "2027-02-21T21:00:00.000Z",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "Sewell-Thomas Stadium",
+      "address": "Tuscaloosa, AL",
+      "description": "Alabama Baseball in Tuscaloosa. See the official schedule for event details; end time is estimated.",
+      "category": "Sports",
+      "isVirtual": false
+    },
+    {
+      "id": "alabama-athletics-baseball-22314",
+      "title": "Alabama Baseball: Alabama State",
+      "source": "Alabama Athletics",
+      "sourceUrl": "https://rolltide.com/sports/baseball/schedule",
+      "start": "2027-02-23T16:00:00-06:00",
+      "end": "2027-02-24T00:00:00.000Z",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "Sewell-Thomas Stadium",
+      "address": "Tuscaloosa, AL",
+      "description": "Alabama Baseball in Tuscaloosa. See the official schedule for event details; end time is estimated.",
       "category": "Sports",
       "isVirtual": false
     },
@@ -3888,6 +3944,21 @@
       "address": "Tuscaloosa, AL",
       "description": "Alabama Softball in Tuscaloosa. See the official schedule for event details; end time is estimated.",
       "category": "Sports",
+      "isVirtual": false
+    },
+    {
+      "id": "university-of-alabama-qpr-suicide-prevention-training-2027-02-23-student-center-room-3108",
+      "title": "QPR: Suicide Prevention Training",
+      "source": "University of Alabama",
+      "sourceUrl": "https://calendar.ua.edu/event/qpr-suicide-prevention-training-6534",
+      "start": "2027-02-23T18:00:00-06:00",
+      "end": "2027-02-23T19:00:00-06:00",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "Student Center room 3108",
+      "address": "",
+      "description": "Promoting the wellness of our students, friends, families, co-workers, and fellow citizens and helping prevent suicide is every person’s responsibility. There are three steps anyone can learn to help prevent suicide. Question, Persuade, Re...",
+      "category": "Campus",
       "isVirtual": false
     },
     {
@@ -3981,6 +4052,21 @@
       "isVirtual": false
     },
     {
+      "id": "alabama-athletics-mens-tennis-22350",
+      "title": "Alabama Men's Tennis: Mississippi State",
+      "source": "Alabama Athletics",
+      "sourceUrl": "https://rolltide.com/sports/mens-tennis/schedule",
+      "start": "2027-02-27T13:00:00-06:00",
+      "end": "2027-02-27T21:00:00.000Z",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "",
+      "address": "Tuscaloosa, AL",
+      "description": "Alabama Men's Tennis in Tuscaloosa. See the official schedule for event details; end time is estimated.",
+      "category": "Sports",
+      "isVirtual": false
+    },
+    {
       "id": "alabama-athletics-softball-22250",
       "title": "Alabama Softball: Georgia Tech",
       "source": "Alabama Athletics",
@@ -3992,6 +4078,21 @@
       "venue": "Rhoads Stadium",
       "address": "Tuscaloosa, AL",
       "description": "Alabama Softball in Tuscaloosa. See the official schedule for event details; end time is estimated.",
+      "category": "Sports",
+      "isVirtual": false
+    },
+    {
+      "id": "alabama-athletics-mens-tennis-22351",
+      "title": "Alabama Men's Tennis: West Florida",
+      "source": "Alabama Athletics",
+      "sourceUrl": "https://rolltide.com/sports/mens-tennis/schedule",
+      "start": "2027-02-27T18:00:00-06:00",
+      "end": "2027-02-28T02:00:00.000Z",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "",
+      "address": "Tuscaloosa, AL",
+      "description": "Alabama Men's Tennis in Tuscaloosa. See the official schedule for event details; end time is estimated.",
       "category": "Sports",
       "isVirtual": false
     },
@@ -4041,6 +4142,36 @@
       "isVirtual": false
     },
     {
+      "id": "alabama-athletics-womens-tennis-22379",
+      "title": "Alabama Women's Tennis: Mississippi State",
+      "source": "Alabama Athletics",
+      "sourceUrl": "https://rolltide.com/sports/womens-tennis/schedule",
+      "start": "2027-02-28T17:00:00-06:00",
+      "end": "2027-03-01T01:00:00.000Z",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "",
+      "address": "Tuscaloosa, AL",
+      "description": "Alabama Women's Tennis in Tuscaloosa. See the official schedule for event details; end time is estimated.",
+      "category": "Sports",
+      "isVirtual": false
+    },
+    {
+      "id": "alabama-athletics-baseball-22296",
+      "title": "Alabama Baseball: Samford",
+      "source": "Alabama Athletics",
+      "sourceUrl": "https://rolltide.com/sports/baseball/schedule",
+      "start": "2027-03-02T16:00:00-06:00",
+      "end": "2027-03-03T00:00:00.000Z",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "Sewell-Thomas Stadium",
+      "address": "Tuscaloosa, AL",
+      "description": "Alabama Baseball in Tuscaloosa. See the official schedule for event details; end time is estimated.",
+      "category": "Sports",
+      "isVirtual": false
+    },
+    {
       "id": "alabama-athletics-mens-basketball-21907",
       "title": "Alabama Men's Basketball: Georgia",
       "source": "Alabama Athletics",
@@ -4052,6 +4183,21 @@
       "venue": "Coleman Coliseum",
       "address": "Tuscaloosa, AL",
       "description": "Alabama Men's Basketball in Tuscaloosa. See the official schedule for event details; end time is estimated.",
+      "category": "Sports",
+      "isVirtual": false
+    },
+    {
+      "id": "alabama-athletics-baseball-22297",
+      "title": "Alabama Baseball: Morehead State",
+      "source": "Alabama Athletics",
+      "sourceUrl": "https://rolltide.com/sports/baseball/schedule",
+      "start": "2027-03-05T16:00:00-06:00",
+      "end": "2027-03-06T00:00:00.000Z",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "Sewell-Thomas Stadium",
+      "address": "Tuscaloosa, AL",
+      "description": "Alabama Baseball in Tuscaloosa. See the official schedule for event details; end time is estimated.",
       "category": "Sports",
       "isVirtual": false
     },
@@ -4116,6 +4262,21 @@
       "isVirtual": false
     },
     {
+      "id": "alabama-athletics-baseball-22298",
+      "title": "Alabama Baseball: Morehead State",
+      "source": "Alabama Athletics",
+      "sourceUrl": "https://rolltide.com/sports/baseball/schedule",
+      "start": "2027-03-06T14:00:00-06:00",
+      "end": "2027-03-06T22:00:00.000Z",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "Sewell-Thomas Stadium",
+      "address": "Tuscaloosa, AL",
+      "description": "Alabama Baseball in Tuscaloosa. See the official schedule for event details; end time is estimated.",
+      "category": "Sports",
+      "isVirtual": false
+    },
+    {
       "id": "alabama-athletics-softball-22257",
       "title": "Alabama Softball: Nicholls",
       "source": "Alabama Athletics",
@@ -4131,6 +4292,21 @@
       "isVirtual": false
     },
     {
+      "id": "alabama-athletics-baseball-22299",
+      "title": "Alabama Baseball: Morehead State",
+      "source": "Alabama Athletics",
+      "sourceUrl": "https://rolltide.com/sports/baseball/schedule",
+      "start": "2027-03-07T13:00:00-06:00",
+      "end": "2027-03-07T21:00:00.000Z",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "Sewell-Thomas Stadium",
+      "address": "Tuscaloosa, AL",
+      "description": "Alabama Baseball in Tuscaloosa. See the official schedule for event details; end time is estimated.",
+      "category": "Sports",
+      "isVirtual": false
+    },
+    {
       "id": "alabama-athletics-womens-gymnastics-22082",
       "title": "Alabama Gymnastics: Oklahoma",
       "source": "Alabama Athletics",
@@ -4142,6 +4318,36 @@
       "venue": "Coleman Coliseum",
       "address": "Tuscaloosa, AL",
       "description": "Alabama Gymnastics in Tuscaloosa. See the official schedule for event details; end time is estimated.",
+      "category": "Sports",
+      "isVirtual": false
+    },
+    {
+      "id": "alabama-athletics-womens-tennis-22382",
+      "title": "Alabama Women's Tennis: Texas A&M",
+      "source": "Alabama Athletics",
+      "sourceUrl": "https://rolltide.com/sports/womens-tennis/schedule",
+      "start": "2027-03-12T17:00:00-06:00",
+      "end": "2027-03-13T01:00:00.000Z",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "",
+      "address": "Tuscaloosa, AL",
+      "description": "Alabama Women's Tennis in Tuscaloosa. See the official schedule for event details; end time is estimated.",
+      "category": "Sports",
+      "isVirtual": false
+    },
+    {
+      "id": "alabama-athletics-baseball-22302",
+      "title": "Alabama Baseball: Central Arkansas",
+      "source": "Alabama Athletics",
+      "sourceUrl": "https://rolltide.com/sports/baseball/schedule",
+      "start": "2027-03-12T18:00:00-06:00",
+      "end": "2027-03-13T02:00:00.000Z",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "Sewell-Thomas Stadium",
+      "address": "Tuscaloosa, AL",
+      "description": "Alabama Baseball in Tuscaloosa. See the official schedule for event details; end time is estimated.",
       "category": "Sports",
       "isVirtual": false
     },
@@ -4206,6 +4412,36 @@
       "isVirtual": false
     },
     {
+      "id": "alabama-athletics-baseball-22303",
+      "title": "Alabama Baseball: Central Arkansas",
+      "source": "Alabama Athletics",
+      "sourceUrl": "https://rolltide.com/sports/baseball/schedule",
+      "start": "2027-03-13T16:00:00-06:00",
+      "end": "2027-03-14T00:00:00.000Z",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "Sewell-Thomas Stadium",
+      "address": "Tuscaloosa, AL",
+      "description": "Alabama Baseball in Tuscaloosa. See the official schedule for event details; end time is estimated.",
+      "category": "Sports",
+      "isVirtual": false
+    },
+    {
+      "id": "alabama-athletics-baseball-22304",
+      "title": "Alabama Baseball: Central Arkansas",
+      "source": "Alabama Athletics",
+      "sourceUrl": "https://rolltide.com/sports/baseball/schedule",
+      "start": "2027-03-14T13:00:00-05:00",
+      "end": "2027-03-14T20:00:00.000Z",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "Sewell-Thomas Stadium",
+      "address": "Tuscaloosa, AL",
+      "description": "Alabama Baseball in Tuscaloosa. See the official schedule for event details; end time is estimated.",
+      "category": "Sports",
+      "isVirtual": false
+    },
+    {
       "id": "alabama-athletics-softball-22262",
       "title": "Alabama Softball: Florida State",
       "source": "Alabama Athletics",
@@ -4217,6 +4453,51 @@
       "venue": "Rhoads Stadium",
       "address": "Tuscaloosa, AL",
       "description": "Alabama Softball in Tuscaloosa. See the official schedule for event details; end time is estimated.",
+      "category": "Sports",
+      "isVirtual": false
+    },
+    {
+      "id": "alabama-athletics-womens-tennis-22383",
+      "title": "Alabama Women's Tennis: Texas",
+      "source": "Alabama Athletics",
+      "sourceUrl": "https://rolltide.com/sports/womens-tennis/schedule",
+      "start": "2027-03-14T13:00:00-05:00",
+      "end": "2027-03-14T20:00:00.000Z",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "",
+      "address": "Tuscaloosa, AL",
+      "description": "Alabama Women's Tennis in Tuscaloosa. See the official schedule for event details; end time is estimated.",
+      "category": "Sports",
+      "isVirtual": false
+    },
+    {
+      "id": "alabama-athletics-baseball-22305",
+      "title": "Alabama Baseball: Southern Miss",
+      "source": "Alabama Athletics",
+      "sourceUrl": "https://rolltide.com/sports/baseball/schedule",
+      "start": "2027-03-16T18:00:00-05:00",
+      "end": "2027-03-17T01:00:00.000Z",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "Sewell-Thomas Stadium",
+      "address": "Tuscaloosa, AL",
+      "description": "Alabama Baseball in Tuscaloosa. See the official schedule for event details; end time is estimated.",
+      "category": "Sports",
+      "isVirtual": false
+    },
+    {
+      "id": "alabama-athletics-mens-tennis-22356",
+      "title": "Alabama Men's Tennis: Auburn",
+      "source": "Alabama Athletics",
+      "sourceUrl": "https://rolltide.com/sports/mens-tennis/schedule",
+      "start": "2027-03-18T18:00:00-05:00",
+      "end": "2027-03-19T01:00:00.000Z",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "",
+      "address": "Tuscaloosa, AL",
+      "description": "Alabama Men's Tennis in Tuscaloosa. See the official schedule for event details; end time is estimated.",
       "category": "Sports",
       "isVirtual": false
     },
@@ -4236,6 +4517,21 @@
       "isVirtual": false
     },
     {
+      "id": "alabama-athletics-baseball-22113",
+      "title": "Alabama Baseball: Texas A&M",
+      "source": "Alabama Athletics",
+      "sourceUrl": "https://rolltide.com/sports/baseball/schedule",
+      "start": "2027-03-19T18:00:00-05:00",
+      "end": "2027-03-20T01:00:00.000Z",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "Sewell-Thomas Stadium",
+      "address": "Tuscaloosa, AL",
+      "description": "Alabama Baseball in Tuscaloosa. See the official schedule for event details; end time is estimated.",
+      "category": "Sports",
+      "isVirtual": false
+    },
+    {
       "id": "alabama-athletics-softball-22042",
       "title": "Alabama Softball: Texas A&M",
       "source": "Alabama Athletics",
@@ -4251,6 +4547,51 @@
       "isVirtual": false
     },
     {
+      "id": "alabama-athletics-mens-tennis-22357",
+      "title": "Alabama Men's Tennis: Vanderbilt",
+      "source": "Alabama Athletics",
+      "sourceUrl": "https://rolltide.com/sports/mens-tennis/schedule",
+      "start": "2027-03-20T13:00:00-05:00",
+      "end": "2027-03-20T20:00:00.000Z",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "",
+      "address": "Tuscaloosa, AL",
+      "description": "Alabama Men's Tennis in Tuscaloosa. See the official schedule for event details; end time is estimated.",
+      "category": "Sports",
+      "isVirtual": false
+    },
+    {
+      "id": "alabama-athletics-baseball-22114",
+      "title": "Alabama Baseball: Texas A&M",
+      "source": "Alabama Athletics",
+      "sourceUrl": "https://rolltide.com/sports/baseball/schedule",
+      "start": "2027-03-20T16:00:00-05:00",
+      "end": "2027-03-20T23:00:00.000Z",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "Sewell-Thomas Stadium",
+      "address": "Tuscaloosa, AL",
+      "description": "Alabama Baseball in Tuscaloosa. See the official schedule for event details; end time is estimated.",
+      "category": "Sports",
+      "isVirtual": false
+    },
+    {
+      "id": "alabama-athletics-mens-tennis-22358",
+      "title": "Alabama Men's Tennis: Mississippi Valley State",
+      "source": "Alabama Athletics",
+      "sourceUrl": "https://rolltide.com/sports/mens-tennis/schedule",
+      "start": "2027-03-20T18:00:00-05:00",
+      "end": "2027-03-21T01:00:00.000Z",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "",
+      "address": "Tuscaloosa, AL",
+      "description": "Alabama Men's Tennis in Tuscaloosa. See the official schedule for event details; end time is estimated.",
+      "category": "Sports",
+      "isVirtual": false
+    },
+    {
       "id": "alabama-athletics-softball-22043",
       "title": "Alabama Softball: Texas A&M",
       "source": "Alabama Athletics",
@@ -4262,6 +4603,66 @@
       "venue": "Rhoads Stadium",
       "address": "Tuscaloosa, AL",
       "description": "Alabama Softball in Tuscaloosa. Start time has not been announced; check the official schedule.",
+      "category": "Sports",
+      "isVirtual": false
+    },
+    {
+      "id": "alabama-athletics-baseball-22306",
+      "title": "Alabama Baseball: Texas A&M",
+      "source": "Alabama Athletics",
+      "sourceUrl": "https://rolltide.com/sports/baseball/schedule",
+      "start": "2027-03-21T13:00:00-05:00",
+      "end": "2027-03-21T20:00:00.000Z",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "Sewell-Thomas Stadium",
+      "address": "Tuscaloosa, AL",
+      "description": "Alabama Baseball in Tuscaloosa. See the official schedule for event details; end time is estimated.",
+      "category": "Sports",
+      "isVirtual": false
+    },
+    {
+      "id": "alabama-athletics-baseball-22307",
+      "title": "Alabama Baseball: Jacksonville State",
+      "source": "Alabama Athletics",
+      "sourceUrl": "https://rolltide.com/sports/baseball/schedule",
+      "start": "2027-03-23T18:00:00-05:00",
+      "end": "2027-03-24T01:00:00.000Z",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "Sewell-Thomas Stadium",
+      "address": "Tuscaloosa, AL",
+      "description": "Alabama Baseball in Tuscaloosa. See the official schedule for event details; end time is estimated.",
+      "category": "Sports",
+      "isVirtual": false
+    },
+    {
+      "id": "alabama-athletics-womens-tennis-22386",
+      "title": "Alabama Women's Tennis: Auburn",
+      "source": "Alabama Athletics",
+      "sourceUrl": "https://rolltide.com/sports/womens-tennis/schedule",
+      "start": "2027-03-25T17:00:00-05:00",
+      "end": "2027-03-26T00:00:00.000Z",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "",
+      "address": "Tuscaloosa, AL",
+      "description": "Alabama Women's Tennis in Tuscaloosa. See the official schedule for event details; end time is estimated.",
+      "category": "Sports",
+      "isVirtual": false
+    },
+    {
+      "id": "alabama-athletics-womens-tennis-22387",
+      "title": "Alabama Women's Tennis: Florida",
+      "source": "Alabama Athletics",
+      "sourceUrl": "https://rolltide.com/sports/womens-tennis/schedule",
+      "start": "2027-03-27T12:00:00-05:00",
+      "end": "2027-03-27T19:00:00.000Z",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "",
+      "address": "Tuscaloosa, AL",
+      "description": "Alabama Women's Tennis in Tuscaloosa. See the official schedule for event details; end time is estimated.",
       "category": "Sports",
       "isVirtual": false
     },
@@ -4296,6 +4697,36 @@
       "isVirtual": false
     },
     {
+      "id": "alabama-athletics-baseball-22119",
+      "title": "Alabama Baseball: Texas",
+      "source": "Alabama Athletics",
+      "sourceUrl": "https://rolltide.com/sports/baseball/schedule",
+      "start": "2027-04-01T00:00:00-05:00",
+      "end": "2027-04-02T00:00:00-05:00",
+      "allDay": true,
+      "timeStatus": "unknown",
+      "venue": "Sewell-Thomas Stadium",
+      "address": "Tuscaloosa, AL",
+      "description": "Alabama Baseball in Tuscaloosa. Start time has not been announced; check the official schedule.",
+      "category": "Sports",
+      "isVirtual": false
+    },
+    {
+      "id": "alabama-athletics-mens-tennis-22361",
+      "title": "Alabama Men's Tennis: Kentucky",
+      "source": "Alabama Athletics",
+      "sourceUrl": "https://rolltide.com/sports/mens-tennis/schedule",
+      "start": "2027-04-01T18:00:00-05:00",
+      "end": "2027-04-02T01:00:00.000Z",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "",
+      "address": "Tuscaloosa, AL",
+      "description": "Alabama Men's Tennis in Tuscaloosa. See the official schedule for event details; end time is estimated.",
+      "category": "Sports",
+      "isVirtual": false
+    },
+    {
       "id": "mercedes-benz-amphitheater-chicago-at-the-mercedes-benz-amphitheater-2027-04-01-mercedes-benz-amphitheater",
       "title": "Chicago at the Mercedes-Benz Amphitheater",
       "source": "Mercedes-Benz Amphitheater",
@@ -4311,6 +4742,21 @@
       "isVirtual": false
     },
     {
+      "id": "alabama-athletics-baseball-22120",
+      "title": "Alabama Baseball: Texas",
+      "source": "Alabama Athletics",
+      "sourceUrl": "https://rolltide.com/sports/baseball/schedule",
+      "start": "2027-04-02T00:00:00-05:00",
+      "end": "2027-04-03T00:00:00-05:00",
+      "allDay": true,
+      "timeStatus": "unknown",
+      "venue": "Sewell-Thomas Stadium",
+      "address": "Tuscaloosa, AL",
+      "description": "Alabama Baseball in Tuscaloosa. Start time has not been announced; check the official schedule.",
+      "category": "Sports",
+      "isVirtual": false
+    },
+    {
       "id": "alabama-athletics-softball-22047",
       "title": "Alabama Softball: Ole Miss",
       "source": "Alabama Athletics",
@@ -4322,6 +4768,21 @@
       "venue": "Rhoads Stadium",
       "address": "Tuscaloosa, AL",
       "description": "Alabama Softball in Tuscaloosa. Start time has not been announced; check the official schedule.",
+      "category": "Sports",
+      "isVirtual": false
+    },
+    {
+      "id": "alabama-athletics-womens-tennis-22388",
+      "title": "Alabama Women's Tennis: LSU",
+      "source": "Alabama Athletics",
+      "sourceUrl": "https://rolltide.com/sports/womens-tennis/schedule",
+      "start": "2027-04-02T17:00:00-05:00",
+      "end": "2027-04-03T00:00:00.000Z",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "",
+      "address": "Tuscaloosa, AL",
+      "description": "Alabama Women's Tennis in Tuscaloosa. See the official schedule for event details; end time is estimated.",
       "category": "Sports",
       "isVirtual": false
     },
@@ -4341,6 +4802,21 @@
       "isVirtual": false
     },
     {
+      "id": "alabama-athletics-baseball-22121",
+      "title": "Alabama Baseball: Texas",
+      "source": "Alabama Athletics",
+      "sourceUrl": "https://rolltide.com/sports/baseball/schedule",
+      "start": "2027-04-03T00:00:00-05:00",
+      "end": "2027-04-04T00:00:00-05:00",
+      "allDay": true,
+      "timeStatus": "unknown",
+      "venue": "Sewell-Thomas Stadium",
+      "address": "Tuscaloosa, AL",
+      "description": "Alabama Baseball in Tuscaloosa. Start time has not been announced; check the official schedule.",
+      "category": "Sports",
+      "isVirtual": false
+    },
+    {
       "id": "alabama-athletics-softball-22048",
       "title": "Alabama Softball: Ole Miss",
       "source": "Alabama Athletics",
@@ -4352,6 +4828,21 @@
       "venue": "Rhoads Stadium",
       "address": "Tuscaloosa, AL",
       "description": "Alabama Softball in Tuscaloosa. Start time has not been announced; check the official schedule.",
+      "category": "Sports",
+      "isVirtual": false
+    },
+    {
+      "id": "alabama-athletics-mens-tennis-22362",
+      "title": "Alabama Men's Tennis: Georgia",
+      "source": "Alabama Athletics",
+      "sourceUrl": "https://rolltide.com/sports/mens-tennis/schedule",
+      "start": "2027-04-03T13:00:00-05:00",
+      "end": "2027-04-03T20:00:00.000Z",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "",
+      "address": "Tuscaloosa, AL",
+      "description": "Alabama Men's Tennis in Tuscaloosa. See the official schedule for event details; end time is estimated.",
       "category": "Sports",
       "isVirtual": false
     },
@@ -4371,6 +4862,36 @@
       "isVirtual": false
     },
     {
+      "id": "alabama-athletics-womens-tennis-22389",
+      "title": "Alabama Women's Tennis: Ole Miss",
+      "source": "Alabama Athletics",
+      "sourceUrl": "https://rolltide.com/sports/womens-tennis/schedule",
+      "start": "2027-04-04T13:00:00-05:00",
+      "end": "2027-04-04T20:00:00.000Z",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "",
+      "address": "Tuscaloosa, AL",
+      "description": "Alabama Women's Tennis in Tuscaloosa. See the official schedule for event details; end time is estimated.",
+      "category": "Sports",
+      "isVirtual": false
+    },
+    {
+      "id": "alabama-athletics-baseball-22309",
+      "title": "Alabama Baseball: Troy",
+      "source": "Alabama Athletics",
+      "sourceUrl": "https://rolltide.com/sports/baseball/schedule",
+      "start": "2027-04-06T18:00:00-05:00",
+      "end": "2027-04-07T01:00:00.000Z",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "Sewell-Thomas Stadium",
+      "address": "Tuscaloosa, AL",
+      "description": "Alabama Baseball in Tuscaloosa. See the official schedule for event details; end time is estimated.",
+      "category": "Sports",
+      "isVirtual": false
+    },
+    {
       "id": "alabama-athletics-xctrack-22209",
       "title": "Alabama Track & Field / Cross Country: Crimson Tide Invitational",
       "source": "Alabama Athletics",
@@ -4382,6 +4903,96 @@
       "venue": "",
       "address": "Tuscaloosa, AL",
       "description": "Alabama Track & Field / Cross Country in Tuscaloosa. Start time has not been announced; check the official schedule.",
+      "category": "Sports",
+      "isVirtual": false
+    },
+    {
+      "id": "alabama-athletics-mens-tennis-22363",
+      "title": "Alabama Men's Tennis: Nicholls",
+      "source": "Alabama Athletics",
+      "sourceUrl": "https://rolltide.com/sports/mens-tennis/schedule",
+      "start": "2027-04-09T11:00:00-05:00",
+      "end": "2027-04-09T18:00:00.000Z",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "",
+      "address": "Tuscaloosa, AL",
+      "description": "Alabama Men's Tennis in Tuscaloosa. See the official schedule for event details; end time is estimated.",
+      "category": "Sports",
+      "isVirtual": false
+    },
+    {
+      "id": "alabama-athletics-mens-tennis-22364",
+      "title": "Alabama Men's Tennis: Oklahoma",
+      "source": "Alabama Athletics",
+      "sourceUrl": "https://rolltide.com/sports/mens-tennis/schedule",
+      "start": "2027-04-09T18:00:00-05:00",
+      "end": "2027-04-10T01:00:00.000Z",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "",
+      "address": "Tuscaloosa, AL",
+      "description": "Alabama Men's Tennis in Tuscaloosa. See the official schedule for event details; end time is estimated.",
+      "category": "Sports",
+      "isVirtual": false
+    },
+    {
+      "id": "alabama-athletics-womens-tennis-22391",
+      "title": "Alabama Women's Tennis: South Carolina",
+      "source": "Alabama Athletics",
+      "sourceUrl": "https://rolltide.com/sports/womens-tennis/schedule",
+      "start": "2027-04-11T13:00:00-05:00",
+      "end": "2027-04-11T20:00:00.000Z",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "",
+      "address": "Tuscaloosa, AL",
+      "description": "Alabama Women's Tennis in Tuscaloosa. See the official schedule for event details; end time is estimated.",
+      "category": "Sports",
+      "isVirtual": false
+    },
+    {
+      "id": "alabama-athletics-baseball-22310",
+      "title": "Alabama Baseball: South Alabama",
+      "source": "Alabama Athletics",
+      "sourceUrl": "https://rolltide.com/sports/baseball/schedule",
+      "start": "2027-04-13T18:00:00-05:00",
+      "end": "2027-04-14T01:00:00.000Z",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "Sewell-Thomas Stadium",
+      "address": "Tuscaloosa, AL",
+      "description": "Alabama Baseball in Tuscaloosa. See the official schedule for event details; end time is estimated.",
+      "category": "Sports",
+      "isVirtual": false
+    },
+    {
+      "id": "alabama-athletics-baseball-22125",
+      "title": "Alabama Baseball: South Carolina",
+      "source": "Alabama Athletics",
+      "sourceUrl": "https://rolltide.com/sports/baseball/schedule",
+      "start": "2027-04-15T00:00:00-05:00",
+      "end": "2027-04-16T00:00:00-05:00",
+      "allDay": true,
+      "timeStatus": "unknown",
+      "venue": "Sewell-Thomas Stadium",
+      "address": "Tuscaloosa, AL",
+      "description": "Alabama Baseball in Tuscaloosa. Start time has not been announced; check the official schedule.",
+      "category": "Sports",
+      "isVirtual": false
+    },
+    {
+      "id": "alabama-athletics-baseball-22126",
+      "title": "Alabama Baseball: South Carolina",
+      "source": "Alabama Athletics",
+      "sourceUrl": "https://rolltide.com/sports/baseball/schedule",
+      "start": "2027-04-16T00:00:00-05:00",
+      "end": "2027-04-17T00:00:00-05:00",
+      "allDay": true,
+      "timeStatus": "unknown",
+      "venue": "Sewell-Thomas Stadium",
+      "address": "Tuscaloosa, AL",
+      "description": "Alabama Baseball in Tuscaloosa. Start time has not been announced; check the official schedule.",
       "category": "Sports",
       "isVirtual": false
     },
@@ -4398,6 +5009,36 @@
       "address": "600 Greensboro Ave, Tuscaloosa, AL, 35401",
       "description": "",
       "category": "Arts",
+      "isVirtual": false
+    },
+    {
+      "id": "alabama-athletics-baseball-22127",
+      "title": "Alabama Baseball: South Carolina",
+      "source": "Alabama Athletics",
+      "sourceUrl": "https://rolltide.com/sports/baseball/schedule",
+      "start": "2027-04-17T00:00:00-05:00",
+      "end": "2027-04-18T00:00:00-05:00",
+      "allDay": true,
+      "timeStatus": "unknown",
+      "venue": "Sewell-Thomas Stadium",
+      "address": "Tuscaloosa, AL",
+      "description": "Alabama Baseball in Tuscaloosa. Start time has not been announced; check the official schedule.",
+      "category": "Sports",
+      "isVirtual": false
+    },
+    {
+      "id": "alabama-athletics-mens-tennis-22366",
+      "title": "Alabama Men's Tennis: Tennessee",
+      "source": "Alabama Athletics",
+      "sourceUrl": "https://rolltide.com/sports/mens-tennis/schedule",
+      "start": "2027-04-18T13:00:00-05:00",
+      "end": "2027-04-18T20:00:00.000Z",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "",
+      "address": "Tuscaloosa, AL",
+      "description": "Alabama Men's Tennis in Tuscaloosa. See the official schedule for event details; end time is estimated.",
+      "category": "Sports",
       "isVirtual": false
     },
     {
@@ -4506,6 +5147,36 @@
       "isVirtual": false
     },
     {
+      "id": "alabama-athletics-baseball-22312",
+      "title": "Alabama Baseball: UAB",
+      "source": "Alabama Athletics",
+      "sourceUrl": "https://rolltide.com/sports/baseball/schedule",
+      "start": "2027-04-27T00:00:00-05:00",
+      "end": "2027-04-28T00:00:00-05:00",
+      "allDay": true,
+      "timeStatus": "unknown",
+      "venue": "Sewell-Thomas Stadium",
+      "address": "Tuscaloosa, AL",
+      "description": "Alabama Baseball in Tuscaloosa. Start time has not been announced; check the official schedule.",
+      "category": "Sports",
+      "isVirtual": false
+    },
+    {
+      "id": "alabama-athletics-baseball-22131",
+      "title": "Alabama Baseball: Kentucky",
+      "source": "Alabama Athletics",
+      "sourceUrl": "https://rolltide.com/sports/baseball/schedule",
+      "start": "2027-04-30T00:00:00-05:00",
+      "end": "2027-05-01T00:00:00-05:00",
+      "allDay": true,
+      "timeStatus": "unknown",
+      "venue": "Sewell-Thomas Stadium",
+      "address": "Tuscaloosa, AL",
+      "description": "Alabama Baseball in Tuscaloosa. Start time has not been announced; check the official schedule.",
+      "category": "Sports",
+      "isVirtual": false
+    },
+    {
       "id": "alabama-athletics-softball-22059",
       "title": "Alabama Softball: LSU",
       "source": "Alabama Athletics",
@@ -4521,6 +5192,21 @@
       "isVirtual": false
     },
     {
+      "id": "alabama-athletics-baseball-22132",
+      "title": "Alabama Baseball: Kentucky",
+      "source": "Alabama Athletics",
+      "sourceUrl": "https://rolltide.com/sports/baseball/schedule",
+      "start": "2027-05-01T00:00:00-05:00",
+      "end": "2027-05-02T00:00:00-05:00",
+      "allDay": true,
+      "timeStatus": "unknown",
+      "venue": "Sewell-Thomas Stadium",
+      "address": "Tuscaloosa, AL",
+      "description": "Alabama Baseball in Tuscaloosa. Start time has not been announced; check the official schedule.",
+      "category": "Sports",
+      "isVirtual": false
+    },
+    {
       "id": "alabama-athletics-softball-22060",
       "title": "Alabama Softball: LSU",
       "source": "Alabama Athletics",
@@ -4532,6 +5218,21 @@
       "venue": "Rhoads Stadium",
       "address": "Tuscaloosa, AL",
       "description": "Alabama Softball in Tuscaloosa. Start time has not been announced; check the official schedule.",
+      "category": "Sports",
+      "isVirtual": false
+    },
+    {
+      "id": "alabama-athletics-baseball-22133",
+      "title": "Alabama Baseball: Kentucky",
+      "source": "Alabama Athletics",
+      "sourceUrl": "https://rolltide.com/sports/baseball/schedule",
+      "start": "2027-05-02T00:00:00-05:00",
+      "end": "2027-05-03T00:00:00-05:00",
+      "allDay": true,
+      "timeStatus": "unknown",
+      "venue": "Sewell-Thomas Stadium",
+      "address": "Tuscaloosa, AL",
+      "description": "Alabama Baseball in Tuscaloosa. Start time has not been announced; check the official schedule.",
       "category": "Sports",
       "isVirtual": false
     },
@@ -4563,6 +5264,51 @@
       "address": "2710 Jack Warner Pkwy, Tuscaloosa, AL, 35401",
       "description": "Jason Isbell and the 400 Unit and Drive-By Truckers live at the Mercedes-Benz Amphitheater in Tuscaloosa, Alabama.",
       "category": "Music",
+      "isVirtual": false
+    },
+    {
+      "id": "alabama-athletics-baseball-22137",
+      "title": "Alabama Baseball: Tennessee",
+      "source": "Alabama Athletics",
+      "sourceUrl": "https://rolltide.com/sports/baseball/schedule",
+      "start": "2027-05-14T00:00:00-05:00",
+      "end": "2027-05-15T00:00:00-05:00",
+      "allDay": true,
+      "timeStatus": "unknown",
+      "venue": "Sewell-Thomas Stadium",
+      "address": "Tuscaloosa, AL",
+      "description": "Alabama Baseball in Tuscaloosa. Start time has not been announced; check the official schedule.",
+      "category": "Sports",
+      "isVirtual": false
+    },
+    {
+      "id": "alabama-athletics-baseball-22138",
+      "title": "Alabama Baseball: Tennessee",
+      "source": "Alabama Athletics",
+      "sourceUrl": "https://rolltide.com/sports/baseball/schedule",
+      "start": "2027-05-15T00:00:00-05:00",
+      "end": "2027-05-16T00:00:00-05:00",
+      "allDay": true,
+      "timeStatus": "unknown",
+      "venue": "Sewell-Thomas Stadium",
+      "address": "Tuscaloosa, AL",
+      "description": "Alabama Baseball in Tuscaloosa. Start time has not been announced; check the official schedule.",
+      "category": "Sports",
+      "isVirtual": false
+    },
+    {
+      "id": "alabama-athletics-baseball-22139",
+      "title": "Alabama Baseball: Tennessee",
+      "source": "Alabama Athletics",
+      "sourceUrl": "https://rolltide.com/sports/baseball/schedule",
+      "start": "2027-05-16T00:00:00-05:00",
+      "end": "2027-05-17T00:00:00-05:00",
+      "allDay": true,
+      "timeStatus": "unknown",
+      "venue": "Sewell-Thomas Stadium",
+      "address": "Tuscaloosa, AL",
+      "description": "Alabama Baseball in Tuscaloosa. Start time has not been announced; check the official schedule.",
+      "category": "Sports",
       "isVirtual": false
     }
   ]
