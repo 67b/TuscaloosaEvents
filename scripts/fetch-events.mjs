@@ -1,4 +1,5 @@
 import { pathToFileURL } from "node:url";
+import { applyCuratedEvents, YMCA } from "./lib/curated-events.mjs";
 import { ATHLETICS_SCHEDULES, parseAthleticsSchedule } from "./lib/athletics.mjs";
 import {
   ARTS_COUNCIL, LIBRARY, VISIT, fetchArtsEvents, fetchLibraryEvents, fetchVisitEvents,
@@ -68,7 +69,7 @@ async function main() {
     refresh(AMPHITHEATER, () => fetchAmphitheaterEvents(refresh))
   ]);
 
-  const events = results.flat().map(normalizeEvent).filter(Boolean);
+  const events = applyCuratedEvents(results.flat()).map(normalizeEvent).filter(Boolean);
   let normalized = dedupeAndSort(preferArtsPerformances(events))
     .filter((event) => new Date(event.start) >= today);
 
@@ -95,7 +96,7 @@ async function main() {
     timezone: TIMEZONE,
     weatherSource: "https://api.weather.gov/",
     weatherUpdatedAt,
-    sources: [UA, ATHLETICS, VISIT, LIBRARY, ARTS_COUNCIL, AMPHITHEATER],
+    sources: [UA, ATHLETICS, VISIT, LIBRARY, ARTS_COUNCIL, AMPHITHEATER, YMCA],
     warnings: failures,
     events: normalized
   };

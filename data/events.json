@@ -9,7 +9,8 @@
     "Visit Tuscaloosa",
     "Tuscaloosa Public Library",
     "The Arts Council of Tuscaloosa",
-    "Mercedes-Benz Amphitheater"
+    "Mercedes-Benz Amphitheater",
+    "YMCA of Tuscaloosa"
   ],
   "warnings": [
     "Visit Tuscaloosa: https://visittuscaloosa.com/wp-json/kraken/v1/events-expanded?date_filter=true&start_date=2026-12-03&end_date=2027-01-02&per_page=50&page=1: HTTP 403. Retained 78 upcoming event(s) from the previous snapshot.",
@@ -919,6 +920,28 @@
       }
     },
     {
+      "id": "ymca-rudolph-run-2026-12-05",
+      "title": "YMCA Rudolph Run",
+      "source": "YMCA of Tuscaloosa",
+      "sourceUrl": "https://runsignup.com/Race/AL/Tuscaloosa/YMCARudolphRun2023",
+      "start": "2026-12-05T07:45:00-06:00",
+      "end": "2026-12-05T10:00:00-06:00",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "Downtown YMCA",
+      "address": "2300 13th St., Tuscaloosa, AL, 35401",
+      "description": "Recommended ages: All ages. The one-mile fun run starts at 7:45 a.m. The 5K and 8K start at 8 a.m.",
+      "category": "Recreation",
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-05",
+        "temperature": 76,
+        "temperatureUnit": "F",
+        "precipitationChance": 1,
+        "periodName": "Saturday"
+      }
+    },
+    {
       "id": "visit-19854_20261205",
       "title": "Pancakes With Santa",
       "source": "Visit Tuscaloosa",
@@ -1318,14 +1341,14 @@
       "id": "visit-19835_20261207",
       "title": "50th Annual West Alabama Christmas Parade",
       "source": "Visit Tuscaloosa",
-      "sourceUrl": "https://visittuscaloosa.com/event/50th-annual-west-alabama-christmas-parade/",
-      "start": "2026-12-07T17:30:00-06:00",
+      "sourceUrl": "https://www.tcpara.org/parade",
+      "start": "2026-12-07T18:30:00-06:00",
       "end": "2026-12-07T20:00:00-06:00",
       "allDay": false,
       "timeStatus": "confirmed",
       "venue": "Downtown Tuscaloosa",
       "address": "714 Greensboro Ave., Tuscaloosa, AL, 35401",
-      "description": "",
+      "description": "The parade begins at 6:30 p.m. The tree lighting starts at 5:30 p.m. on the Tuscaloosa County Courthouse steps.",
       "category": "Community",
       "isVirtual": false,
       "weather": {
