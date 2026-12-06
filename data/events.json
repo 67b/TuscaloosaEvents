@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-05T19:14:29.048Z",
+  "updatedAt": "2026-12-06T19:15:50.723Z",
   "timezone": "America/Chicago",
   "weatherSource": "https://api.weather.gov/",
-  "weatherUpdatedAt": "2026-12-05T19:14:29.047Z",
+  "weatherUpdatedAt": "2026-12-06T19:15:50.723Z",
   "sources": [
     "University of Alabama",
     "Alabama Athletics",
@@ -13,384 +13,10 @@
     "YMCA of Tuscaloosa"
   ],
   "warnings": [
-    "Visit Tuscaloosa: https://visittuscaloosa.com/wp-json/kraken/v1/events-expanded?date_filter=true&start_date=2026-12-05&end_date=2027-01-04&per_page=50&page=1: HTTP 403. Retained 69 upcoming event(s) from the previous snapshot.",
-    "Tuscaloosa Public Library: https://www.tuscaloosa-library.org/wp-json/tribe/events/v1/events?start_date=2026-12-05&end_date=2027-01-04&per_page=50&page=1: HTTP 403. Retained 31 upcoming event(s) from the previous snapshot."
+    "Tuscaloosa Public Library: https://www.tuscaloosa-library.org/wp-json/tribe/events/v1/events?start_date=2026-12-06&end_date=2027-01-05&per_page=50&page=1: HTTP 403. Retained 30 upcoming event(s) from the previous snapshot.",
+    "Visit Tuscaloosa: https://visittuscaloosa.com/wp-json/kraken/v1/events-expanded?date_filter=true&start_date=2026-12-06&end_date=2027-01-05&per_page=50&page=1: HTTP 403. Retained 62 upcoming event(s) from the previous snapshot."
   ],
   "events": [
-    {
-      "id": "visit-19952_20261205",
-      "title": "Holidays on the Plaza 2026 – Ice Skating",
-      "source": "Visit Tuscaloosa",
-      "sourceUrl": "https://visittuscaloosa.com/event/holidays-on-the-plaza-2026-ice-skating/",
-      "start": "2026-12-05T00:00:00-06:00",
-      "end": "2026-12-06T00:00:00-06:00",
-      "allDay": true,
-      "timeStatus": "unknown",
-      "venue": "",
-      "address": "2230 7th St., Tuscaloosa, AL, 35401",
-      "description": "",
-      "category": "Community",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-12-05",
-        "temperature": 76,
-        "temperatureUnit": "F",
-        "precipitationChance": 5,
-        "periodName": "This Afternoon"
-      }
-    },
-    {
-      "id": "visit-14823_20261205",
-      "title": "Tuscaloosa Farmers Market – Every Saturday",
-      "source": "Visit Tuscaloosa",
-      "sourceUrl": "https://visittuscaloosa.com/event/tuscaloosa-farmers-market/",
-      "start": "2026-12-05T07:00:00-06:00",
-      "end": "2026-12-05T12:00:00-06:00",
-      "allDay": false,
-      "timeStatus": "confirmed",
-      "venue": "",
-      "address": "",
-      "description": "",
-      "category": "Community",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-12-05",
-        "temperature": 76,
-        "temperatureUnit": "F",
-        "precipitationChance": 5,
-        "periodName": "This Afternoon"
-      }
-    },
-    {
-      "id": "ymca-rudolph-run-2026-12-05",
-      "title": "YMCA Rudolph Run",
-      "source": "YMCA of Tuscaloosa",
-      "sourceUrl": "https://runsignup.com/Race/AL/Tuscaloosa/YMCARudolphRun2023",
-      "start": "2026-12-05T07:45:00-06:00",
-      "end": "2026-12-05T10:00:00-06:00",
-      "allDay": false,
-      "timeStatus": "confirmed",
-      "venue": "Downtown YMCA",
-      "address": "2300 13th St., Tuscaloosa, AL, 35401",
-      "description": "Recommended ages: All ages. The one-mile fun run starts at 7:45 a.m. The 5K and 8K start at 8 a.m.",
-      "category": "Recreation",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-12-05",
-        "temperature": 76,
-        "temperatureUnit": "F",
-        "precipitationChance": 5,
-        "periodName": "This Afternoon"
-      }
-    },
-    {
-      "id": "visit-19854_20261205",
-      "title": "Pancakes With Santa",
-      "source": "Visit Tuscaloosa",
-      "sourceUrl": "https://visittuscaloosa.com/event/pancakes-with-santa-2/",
-      "start": "2026-12-05T08:00:00-06:00",
-      "end": "2026-12-05T14:00:00-06:00",
-      "allDay": false,
-      "timeStatus": "confirmed",
-      "venue": "Tannehill Ironworks State Park",
-      "address": "12632 Jim Bennett Pkwy , McCalla, AL, 35111",
-      "description": "",
-      "category": "Community",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-12-05",
-        "temperature": 76,
-        "temperatureUnit": "F",
-        "precipitationChance": 5,
-        "periodName": "This Afternoon"
-      }
-    },
-    {
-      "id": "university-of-alabama-wellness-week-financial-wellness-day-spend-smart-showdown-2026-12-05-online",
-      "title": "Wellness Week: Financial Wellness Day, Spend Smart Showdown",
-      "source": "University of Alabama",
-      "sourceUrl": "https://calendar.ua.edu/event/wellness-week-financial-wellness-day-spend-smart-showdown",
-      "start": "2026-12-05T08:00:00-06:00",
-      "end": "2026-12-05T20:00:00-06:00",
-      "allDay": false,
-      "timeStatus": "confirmed",
-      "venue": "Online",
-      "address": "",
-      "description": "We're rolling onto talking about our Finances during Wellness Week! We are promoting the “Spend Smart Showdown”, a 10-question quiz about the difference between needs and wants when it comes to spending money. Join us!",
-      "category": "Campus",
-      "isVirtual": true,
-      "weather": {
-        "forecastDate": "2026-12-05",
-        "temperature": 76,
-        "temperatureUnit": "F",
-        "precipitationChance": 5,
-        "periodName": "This Afternoon"
-      }
-    },
-    {
-      "id": "tuscarts-8563edbe-1676-40b4-823b-c079b454445e",
-      "title": "TuscArts Holiday Market",
-      "source": "The Arts Council of Tuscaloosa",
-      "sourceUrl": "https://ci.ovationtix.com/36768/production/1292438?performanceId=11873151",
-      "start": "2026-12-05T08:30:00-06:00",
-      "end": "2026-12-05T12:30:00-06:00",
-      "allDay": false,
-      "timeStatus": "confirmed",
-      "venue": "Cultural Arts Center",
-      "address": "620 Greensboro Ave, Tuscaloosa, AL, 35401",
-      "description": "",
-      "category": "Arts",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-12-05",
-        "temperature": 76,
-        "temperatureUnit": "F",
-        "precipitationChance": 5,
-        "periodName": "This Afternoon"
-      }
-    },
-    {
-      "id": "university-of-alabama-pum-vculvke-enliketv-tate-the-home-of-our-ancestors-exhibit-2026-12-05-moundville-archaeological-p",
-      "title": "‘Pum vculvke enliketv tate’: “The Home of Our Ancestors” Exhibit",
-      "source": "University of Alabama",
-      "sourceUrl": "https://calendar.ua.edu/event/pum-vculvke-enliketv-tate-the-home-of-our-ancestors-exhibit",
-      "start": "2026-12-05T09:00:00-06:00",
-      "end": "2026-12-05T17:00:00-06:00",
-      "allDay": false,
-      "timeStatus": "confirmed",
-      "venue": "Moundville Archaeological Park",
-      "address": "634 Mound State Parkway, Moundville, AL 35474-6413",
-      "description": "Moundville Archaeological Park is thrilled to announce the opening of a new exhibition, ‘Pum vculvke enliketv tate’: “The Home of Our Ancestors”, co-curated by Jake Tiger of the Seminole Nation of Oklahoma. The exhibition makes a powerful...",
-      "category": "Campus",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-12-05",
-        "temperature": 76,
-        "temperatureUnit": "F",
-        "precipitationChance": 5,
-        "periodName": "This Afternoon"
-      }
-    },
-    {
-      "id": "university-of-alabama-talk-and-toys-exhibit-2026-12-05-gorgas-house-museum",
-      "title": "“Talk and Toys” Exhibit",
-      "source": "University of Alabama",
-      "sourceUrl": "https://calendar.ua.edu/event/talk-and-toys-exhibit",
-      "start": "2026-12-05T09:00:00-06:00",
-      "end": "2026-12-05T16:30:00-06:00",
-      "allDay": false,
-      "timeStatus": "confirmed",
-      "venue": "Gorgas House Museum",
-      "address": "810 Capstone Drive, Tuscaloosa, AL 35487",
-      "description": "Visit the Gorgas House Museum to see “Talk and Toys,\" an interactive history of American Christmas traditions. The exhibit features an etymological history of the words defining Christmas as well as the origin of gift-giving across differe...",
-      "category": "Campus",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-12-05",
-        "temperature": 76,
-        "temperatureUnit": "F",
-        "precipitationChance": 5,
-        "periodName": "This Afternoon"
-      }
-    },
-    {
-      "id": "visit-18935_20261205",
-      "title": "Kentuck Open Studio: Clay",
-      "source": "Visit Tuscaloosa",
-      "sourceUrl": "https://visittuscaloosa.com/event/kentuck-open-studio-clay/",
-      "start": "2026-12-05T10:00:00-06:00",
-      "end": "2026-12-05T13:00:00-06:00",
-      "allDay": false,
-      "timeStatus": "confirmed",
-      "venue": "",
-      "address": "503 Main Ave., Northport, AL, 35476",
-      "description": "",
-      "category": "Community",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-12-05",
-        "temperature": 76,
-        "temperatureUnit": "F",
-        "precipitationChance": 5,
-        "periodName": "This Afternoon"
-      }
-    },
-    {
-      "id": "tuscarts-f80c05c5-cf05-4aca-bd03-f0766787d74b",
-      "title": "The Heart of Christmas",
-      "source": "The Arts Council of Tuscaloosa",
-      "sourceUrl": "https://ci.ovationtix.com/36768/production/1281194?performanceId=11883420",
-      "start": "2026-12-05T10:00:00-06:00",
-      "end": "2026-12-05T11:00:00-06:00",
-      "allDay": false,
-      "timeStatus": "confirmed",
-      "venue": "Bama Theatre",
-      "address": "600 Greensboro Ave, Tuscaloosa, AL, 35401",
-      "description": "",
-      "category": "Arts",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-12-05",
-        "temperature": 76,
-        "temperatureUnit": "F",
-        "precipitationChance": 5,
-        "periodName": "This Afternoon"
-      }
-    },
-    {
-      "id": "library-193746",
-      "title": "Holiday Hometown Writer’s Fair",
-      "source": "Tuscaloosa Public Library",
-      "sourceUrl": "https://www.tuscaloosa-library.org/event/holiday-hometown-writers-fair-2/",
-      "start": "2026-12-05T12:00:00-06:00",
-      "end": "2026-12-05T16:00:00-06:00",
-      "allDay": false,
-      "timeStatus": "confirmed",
-      "venue": "Main Library – First Floor",
-      "address": "1801 Jack Warner PKWY, Tuscaloosa, 35401",
-      "description": "Celebrate the holiday season with hometown writers at the Tuscaloosa Public Library! Meet local authors, discover new books, and support local literary talent while enjoying a festive afternoon filled with stories and holiday cheer. Volunt...",
-      "category": "Library",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-12-05",
-        "temperature": 76,
-        "temperatureUnit": "F",
-        "precipitationChance": 5,
-        "periodName": "This Afternoon"
-      }
-    },
-    {
-      "id": "university-of-alabama-a-gorgas-house-christmas-2026-12-05-gorgas-house-museum",
-      "title": "A Gorgas House Christmas",
-      "source": "University of Alabama",
-      "sourceUrl": "https://calendar.ua.edu/event/a-gorgas-house-christmas-3003",
-      "start": "2026-12-05T13:00:00-06:00",
-      "end": "2026-12-05T16:00:00-06:00",
-      "allDay": false,
-      "timeStatus": "confirmed",
-      "venue": "Gorgas House Museum",
-      "address": "810 Capstone Drive, Tuscaloosa, AL 35487",
-      "description": "Celebrate the holidays with the Gorgas House on December 5, 2026 from 1:00 p.m. until 4:00 p.m.! Guests can enjoy writing letters to Santa with historical dip pens, make their own corn husk dolls, string together festive fresh garland, and...",
-      "category": "Campus",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-12-05",
-        "temperature": 76,
-        "temperatureUnit": "F",
-        "precipitationChance": 5,
-        "periodName": "This Afternoon"
-      }
-    },
-    {
-      "id": "visit-19828_20261205",
-      "title": "A Gorgas House Christmas",
-      "source": "Visit Tuscaloosa",
-      "sourceUrl": "https://visittuscaloosa.com/event/a-gorgas-house-christmas-2/",
-      "start": "2026-12-05T13:00:00-06:00",
-      "end": "2026-12-05T16:00:00-06:00",
-      "allDay": false,
-      "timeStatus": "confirmed",
-      "venue": "",
-      "address": "810 Capstone Drive, Tuscaloosa, AL, 35487",
-      "description": "",
-      "category": "Community",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-12-05",
-        "temperature": 76,
-        "temperatureUnit": "F",
-        "precipitationChance": 5,
-        "periodName": "This Afternoon"
-      }
-    },
-    {
-      "id": "tuscarts-d8694552-63df-4422-add1-39bba3808aeb",
-      "title": "The Heart of Christmas",
-      "source": "The Arts Council of Tuscaloosa",
-      "sourceUrl": "https://ci.ovationtix.com/36768/production/1281194?performanceId=11883423",
-      "start": "2026-12-05T14:00:00-06:00",
-      "end": "2026-12-05T15:30:00-06:00",
-      "allDay": false,
-      "timeStatus": "confirmed",
-      "venue": "Bama Theatre",
-      "address": "600 Greensboro Ave, Tuscaloosa, AL, 35401",
-      "description": "",
-      "category": "Arts",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-12-05",
-        "temperature": 76,
-        "temperatureUnit": "F",
-        "precipitationChance": 5,
-        "periodName": "This Afternoon"
-      }
-    },
-    {
-      "id": "visit-19849_20261205",
-      "title": "Santa’s Workshop & Christmas Express",
-      "source": "Visit Tuscaloosa",
-      "sourceUrl": "https://visittuscaloosa.com/event/santas-workshop-christmas-express/",
-      "start": "2026-12-05T15:00:00-06:00",
-      "end": "2026-12-05T20:00:00-06:00",
-      "allDay": false,
-      "timeStatus": "confirmed",
-      "venue": "",
-      "address": "",
-      "description": "",
-      "category": "Community",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-12-05",
-        "temperature": 76,
-        "temperatureUnit": "F",
-        "precipitationChance": 5,
-        "periodName": "This Afternoon"
-      }
-    },
-    {
-      "id": "visit-19843_20261205",
-      "title": "Santa In The Park",
-      "source": "Visit Tuscaloosa",
-      "sourceUrl": "https://visittuscaloosa.com/event/santa-in-the-park/",
-      "start": "2026-12-05T18:00:00-06:00",
-      "end": "2026-12-05T21:00:00-06:00",
-      "allDay": false,
-      "timeStatus": "confirmed",
-      "venue": "Lake Lurleen State Park",
-      "address": "13226 Lake Lurleen Rd., Coker, AL, 35452",
-      "description": "",
-      "category": "Community",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-12-05",
-        "temperature": 65,
-        "temperatureUnit": "F",
-        "precipitationChance": 59,
-        "periodName": "Tonight"
-      }
-    },
-    {
-      "id": "tuscarts-3fcbd913-3282-4600-af01-28011d56bf55",
-      "title": "The Heart of Christmas",
-      "source": "The Arts Council of Tuscaloosa",
-      "sourceUrl": "https://ci.ovationtix.com/36768/production/1281194?performanceId=11883429",
-      "start": "2026-12-05T18:30:00-06:00",
-      "end": "2026-12-05T20:00:00-06:00",
-      "allDay": false,
-      "timeStatus": "confirmed",
-      "venue": "Bama Theatre",
-      "address": "600 Greensboro Ave, Tuscaloosa, AL, 35401",
-      "description": "",
-      "category": "Arts",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-12-05",
-        "temperature": 65,
-        "temperatureUnit": "F",
-        "precipitationChance": 59,
-        "periodName": "Tonight"
-      }
-    },
     {
       "id": "visit-19952_20261206",
       "title": "Holidays on the Plaza 2026 – Ice Skating",
@@ -407,10 +33,10 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-06",
-        "temperature": 76,
+        "temperature": 77,
         "temperatureUnit": "F",
-        "precipitationChance": 95,
-        "periodName": "Sunday"
+        "precipitationChance": 99,
+        "periodName": "This Afternoon"
       }
     },
     {
@@ -429,10 +55,32 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-06",
-        "temperature": 76,
+        "temperature": 77,
         "temperatureUnit": "F",
-        "precipitationChance": 95,
-        "periodName": "Sunday"
+        "precipitationChance": 99,
+        "periodName": "This Afternoon"
+      }
+    },
+    {
+      "id": "university-of-alabama-pum-vculvke-enliketv-tate-the-home-of-our-ancestors-exhibit-2026-12-06-moundville-archaeological-p",
+      "title": "‘Pum vculvke enliketv tate’: “The Home of Our Ancestors” Exhibit",
+      "source": "University of Alabama",
+      "sourceUrl": "https://calendar.ua.edu/event/pum-vculvke-enliketv-tate-the-home-of-our-ancestors-exhibit",
+      "start": "2026-12-06T09:00:00-06:00",
+      "end": "2026-12-06T17:00:00-06:00",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "Moundville Archaeological Park",
+      "address": "634 Mound State Parkway, Moundville, AL 35474-6413",
+      "description": "Moundville Archaeological Park is thrilled to announce the opening of a new exhibition, ‘Pum vculvke enliketv tate’: “The Home of Our Ancestors”, co-curated by Jake Tiger of the Seminole Nation of Oklahoma. The exhibition makes a powerful...",
+      "category": "Campus",
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-06",
+        "temperature": 77,
+        "temperatureUnit": "F",
+        "precipitationChance": 99,
+        "periodName": "This Afternoon"
       }
     },
     {
@@ -451,10 +99,10 @@
       "isVirtual": true,
       "weather": {
         "forecastDate": "2026-12-06",
-        "temperature": 76,
+        "temperature": 77,
         "temperatureUnit": "F",
-        "precipitationChance": 95,
-        "periodName": "Sunday"
+        "precipitationChance": 99,
+        "periodName": "This Afternoon"
       }
     },
     {
@@ -473,10 +121,10 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-06",
-        "temperature": 76,
+        "temperature": 77,
         "temperatureUnit": "F",
-        "precipitationChance": 95,
-        "periodName": "Sunday"
+        "precipitationChance": 99,
+        "periodName": "This Afternoon"
       }
     },
     {
@@ -495,10 +143,10 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-06",
-        "temperature": 76,
+        "temperature": 77,
         "temperatureUnit": "F",
-        "precipitationChance": 95,
-        "periodName": "Sunday"
+        "precipitationChance": 99,
+        "periodName": "This Afternoon"
       }
     },
     {
@@ -517,10 +165,10 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-06",
-        "temperature": 76,
+        "temperature": 77,
         "temperatureUnit": "F",
-        "precipitationChance": 95,
-        "periodName": "Sunday"
+        "precipitationChance": 99,
+        "periodName": "This Afternoon"
       }
     },
     {
@@ -539,9 +187,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-07",
-        "temperature": 65,
+        "temperature": 60,
         "temperatureUnit": "F",
-        "precipitationChance": 1,
+        "precipitationChance": 7,
         "periodName": "Monday"
       }
     },
@@ -561,9 +209,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-07",
-        "temperature": 65,
+        "temperature": 60,
         "temperatureUnit": "F",
-        "precipitationChance": 1,
+        "precipitationChance": 7,
         "periodName": "Monday"
       }
     },
@@ -583,9 +231,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-07",
-        "temperature": 65,
+        "temperature": 60,
         "temperatureUnit": "F",
-        "precipitationChance": 1,
+        "precipitationChance": 7,
         "periodName": "Monday"
       }
     },
@@ -605,9 +253,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-07",
-        "temperature": 65,
+        "temperature": 60,
         "temperatureUnit": "F",
-        "precipitationChance": 1,
+        "precipitationChance": 7,
         "periodName": "Monday"
       }
     },
@@ -627,9 +275,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-07",
-        "temperature": 65,
+        "temperature": 60,
         "temperatureUnit": "F",
-        "precipitationChance": 1,
+        "precipitationChance": 7,
         "periodName": "Monday"
       }
     },
@@ -649,9 +297,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-07",
-        "temperature": 65,
+        "temperature": 60,
         "temperatureUnit": "F",
-        "precipitationChance": 1,
+        "precipitationChance": 7,
         "periodName": "Monday"
       }
     },
@@ -671,7 +319,7 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-07",
-        "temperature": 41,
+        "temperature": 33,
         "temperatureUnit": "F",
         "precipitationChance": 0,
         "periodName": "Monday Night"
@@ -693,7 +341,29 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-08",
-        "temperature": 61,
+        "temperature": 59,
+        "temperatureUnit": "F",
+        "precipitationChance": 0,
+        "periodName": "Tuesday"
+      }
+    },
+    {
+      "id": "university-of-alabama-talk-and-toys-exhibit-2026-12-08-gorgas-house-museum",
+      "title": "“Talk and Toys” Exhibit",
+      "source": "University of Alabama",
+      "sourceUrl": "https://calendar.ua.edu/event/talk-and-toys-exhibit",
+      "start": "2026-12-08T09:00:00-06:00",
+      "end": "2026-12-08T16:30:00-06:00",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "Gorgas House Museum",
+      "address": "810 Capstone Drive, Tuscaloosa, AL 35487",
+      "description": "Visit the Gorgas House Museum to see “Talk and Toys,\" an interactive history of American Christmas traditions. The exhibit features an etymological history of the words defining Christmas as well as the origin of gift-giving across differe...",
+      "category": "Campus",
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-08",
+        "temperature": 59,
         "temperatureUnit": "F",
         "precipitationChance": 0,
         "periodName": "Tuesday"
@@ -715,7 +385,7 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-08",
-        "temperature": 61,
+        "temperature": 59,
         "temperatureUnit": "F",
         "precipitationChance": 0,
         "periodName": "Tuesday"
@@ -737,7 +407,7 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-08",
-        "temperature": 61,
+        "temperature": 59,
         "temperatureUnit": "F",
         "precipitationChance": 0,
         "periodName": "Tuesday"
@@ -759,7 +429,7 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-08",
-        "temperature": 61,
+        "temperature": 59,
         "temperatureUnit": "F",
         "precipitationChance": 0,
         "periodName": "Tuesday"
@@ -781,7 +451,7 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-08",
-        "temperature": 61,
+        "temperature": 59,
         "temperatureUnit": "F",
         "precipitationChance": 0,
         "periodName": "Tuesday"
@@ -803,7 +473,29 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-08",
-        "temperature": 61,
+        "temperature": 59,
+        "temperatureUnit": "F",
+        "precipitationChance": 0,
+        "periodName": "Tuesday"
+      }
+    },
+    {
+      "id": "university-of-alabama-cit-blackboard-and-grading-drop-in-help-autherine-lucy-hall-2026-12-08-autherine-lucy-hall",
+      "title": "CIT Blackboard & Grading Drop in Help: Autherine Lucy Hall",
+      "source": "University of Alabama",
+      "sourceUrl": "https://calendar.ua.edu/event/cit-blackboard-grading-drop-in-help-autherine-lucy-hall",
+      "start": "2026-12-08T12:00:00-06:00",
+      "end": "2026-12-08T14:00:00-06:00",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "Autherine Lucy Hall",
+      "address": "902 UNIVERSITY BLVD , TUSCALOOSA , AL 35401",
+      "description": "Need help getting through finals week? Stop by for on-site support from CIT with Blackboard, grading, and other finals-related questions. Drop in anytime during the scheduled help session.",
+      "category": "Campus",
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-08",
+        "temperature": 59,
         "temperatureUnit": "F",
         "precipitationChance": 0,
         "periodName": "Tuesday"
@@ -825,7 +517,7 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-08",
-        "temperature": 61,
+        "temperature": 59,
         "temperatureUnit": "F",
         "precipitationChance": 0,
         "periodName": "Tuesday"
@@ -847,7 +539,7 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-08",
-        "temperature": 61,
+        "temperature": 59,
         "temperatureUnit": "F",
         "precipitationChance": 0,
         "periodName": "Tuesday"
@@ -869,9 +561,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-09",
-        "temperature": 56,
+        "temperature": 55,
         "temperatureUnit": "F",
-        "precipitationChance": 27,
+        "precipitationChance": 53,
         "periodName": "Wednesday"
       }
     },
@@ -891,9 +583,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-09",
-        "temperature": 56,
+        "temperature": 55,
         "temperatureUnit": "F",
-        "precipitationChance": 27,
+        "precipitationChance": 53,
         "periodName": "Wednesday"
       }
     },
@@ -913,9 +605,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-09",
-        "temperature": 56,
+        "temperature": 55,
         "temperatureUnit": "F",
-        "precipitationChance": 27,
+        "precipitationChance": 53,
         "periodName": "Wednesday"
       }
     },
@@ -935,9 +627,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-09",
-        "temperature": 56,
+        "temperature": 55,
         "temperatureUnit": "F",
-        "precipitationChance": 27,
+        "precipitationChance": 53,
         "periodName": "Wednesday"
       }
     },
@@ -957,9 +649,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-09",
-        "temperature": 39,
+        "temperature": 38,
         "temperatureUnit": "F",
-        "precipitationChance": 37,
+        "precipitationChance": 32,
         "periodName": "Wednesday Night"
       }
     },
@@ -979,9 +671,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-09",
-        "temperature": 39,
+        "temperature": 38,
         "temperatureUnit": "F",
-        "precipitationChance": 37,
+        "precipitationChance": 32,
         "periodName": "Wednesday Night"
       }
     },
@@ -1003,7 +695,7 @@
         "forecastDate": "2026-12-10",
         "temperature": 57,
         "temperatureUnit": "F",
-        "precipitationChance": 15,
+        "precipitationChance": 2,
         "periodName": "Thursday"
       }
     },
@@ -1025,7 +717,7 @@
         "forecastDate": "2026-12-10",
         "temperature": 57,
         "temperatureUnit": "F",
-        "precipitationChance": 15,
+        "precipitationChance": 2,
         "periodName": "Thursday"
       }
     },
@@ -1047,7 +739,7 @@
         "forecastDate": "2026-12-10",
         "temperature": 57,
         "temperatureUnit": "F",
-        "precipitationChance": 15,
+        "precipitationChance": 2,
         "periodName": "Thursday"
       }
     },
@@ -1069,7 +761,7 @@
         "forecastDate": "2026-12-10",
         "temperature": 57,
         "temperatureUnit": "F",
-        "precipitationChance": 15,
+        "precipitationChance": 2,
         "periodName": "Thursday"
       }
     },
@@ -1091,7 +783,7 @@
         "forecastDate": "2026-12-10",
         "temperature": 57,
         "temperatureUnit": "F",
-        "precipitationChance": 15,
+        "precipitationChance": 2,
         "periodName": "Thursday"
       }
     },
@@ -1113,7 +805,7 @@
         "forecastDate": "2026-12-10",
         "temperature": 57,
         "temperatureUnit": "F",
-        "precipitationChance": 15,
+        "precipitationChance": 2,
         "periodName": "Thursday"
       }
     },
@@ -1133,9 +825,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-10",
-        "temperature": 35,
+        "temperature": 34,
         "temperatureUnit": "F",
-        "precipitationChance": 11,
+        "precipitationChance": 1,
         "periodName": "Thursday Night"
       }
     },
@@ -1155,9 +847,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-10",
-        "temperature": 35,
+        "temperature": 34,
         "temperatureUnit": "F",
-        "precipitationChance": 11,
+        "precipitationChance": 1,
         "periodName": "Thursday Night"
       }
     },
@@ -1179,7 +871,7 @@
         "forecastDate": "2026-12-11",
         "temperature": 57,
         "temperatureUnit": "F",
-        "precipitationChance": 1,
+        "precipitationChance": 0,
         "periodName": "Friday"
       }
     },
@@ -1201,7 +893,7 @@
         "forecastDate": "2026-12-11",
         "temperature": 57,
         "temperatureUnit": "F",
-        "precipitationChance": 1,
+        "precipitationChance": 0,
         "periodName": "Friday"
       }
     },
@@ -1223,7 +915,7 @@
         "forecastDate": "2026-12-11",
         "temperature": 57,
         "temperatureUnit": "F",
-        "precipitationChance": 1,
+        "precipitationChance": 0,
         "periodName": "Friday"
       }
     },
@@ -1245,7 +937,7 @@
         "forecastDate": "2026-12-11",
         "temperature": 57,
         "temperatureUnit": "F",
-        "precipitationChance": 1,
+        "precipitationChance": 0,
         "periodName": "Friday"
       }
     },
@@ -1267,7 +959,7 @@
         "forecastDate": "2026-12-11",
         "temperature": 57,
         "temperatureUnit": "F",
-        "precipitationChance": 1,
+        "precipitationChance": 0,
         "periodName": "Friday"
       }
     },
@@ -1287,9 +979,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-11",
-        "temperature": 34,
+        "temperature": 33,
         "temperatureUnit": "F",
-        "precipitationChance": 4,
+        "precipitationChance": 0,
         "periodName": "Friday Night"
       }
     },
@@ -1309,9 +1001,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-11",
-        "temperature": 34,
+        "temperature": 33,
         "temperatureUnit": "F",
-        "precipitationChance": 4,
+        "precipitationChance": 0,
         "periodName": "Friday Night"
       }
     },
@@ -1331,9 +1023,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-11",
-        "temperature": 34,
+        "temperature": 33,
         "temperatureUnit": "F",
-        "precipitationChance": 4,
+        "precipitationChance": 0,
         "periodName": "Friday Night"
       }
     },
@@ -1350,7 +1042,14 @@
       "address": "2230 7th St., Tuscaloosa, AL, 35401",
       "description": "",
       "category": "Community",
-      "isVirtual": false
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-12",
+        "temperature": 61,
+        "temperatureUnit": "F",
+        "precipitationChance": 3,
+        "periodName": "Saturday"
+      }
     },
     {
       "id": "visit-19670_20261212",
@@ -1365,7 +1064,14 @@
       "address": "618 21st Ave, Tuscaloosa, AL, 35401",
       "description": "",
       "category": "Community",
-      "isVirtual": false
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-12",
+        "temperature": 61,
+        "temperatureUnit": "F",
+        "precipitationChance": 3,
+        "periodName": "Saturday"
+      }
     },
     {
       "id": "visit-14823_20261212",
@@ -1380,7 +1086,14 @@
       "address": "",
       "description": "",
       "category": "Community",
-      "isVirtual": false
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-12",
+        "temperature": 61,
+        "temperatureUnit": "F",
+        "precipitationChance": 3,
+        "periodName": "Saturday"
+      }
     },
     {
       "id": "visit-19343_20261212",
@@ -1395,7 +1108,14 @@
       "address": "401A 22nd Ave, Tuscaloosa, AL, 35401",
       "description": "",
       "category": "Community",
-      "isVirtual": false
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-12",
+        "temperature": 61,
+        "temperatureUnit": "F",
+        "precipitationChance": 3,
+        "periodName": "Saturday"
+      }
     },
     {
       "id": "visit-18935_20261212",
@@ -1410,7 +1130,14 @@
       "address": "503 Main Ave., Northport, AL, 35476",
       "description": "",
       "category": "Community",
-      "isVirtual": false
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-12",
+        "temperature": 61,
+        "temperatureUnit": "F",
+        "precipitationChance": 3,
+        "periodName": "Saturday"
+      }
     },
     {
       "id": "tuscarts-048150c7-bf21-4960-8d11-6a79e7e44ba2",
@@ -1425,7 +1152,14 @@
       "address": "600 Greensboro Ave, Tuscaloosa, AL, 35401",
       "description": "",
       "category": "Arts",
-      "isVirtual": false
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-12",
+        "temperature": 61,
+        "temperatureUnit": "F",
+        "precipitationChance": 3,
+        "periodName": "Saturday"
+      }
     },
     {
       "id": "visit-19672_20261212",
@@ -1440,7 +1174,14 @@
       "address": "618 21st Ave, Tuscaloosa , AL, 35401",
       "description": "",
       "category": "Community",
-      "isVirtual": false
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-12",
+        "temperature": 61,
+        "temperatureUnit": "F",
+        "precipitationChance": 3,
+        "periodName": "Saturday"
+      }
     },
     {
       "id": "visit-19849_20261212",
@@ -1455,7 +1196,14 @@
       "address": "",
       "description": "",
       "category": "Community",
-      "isVirtual": false
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-12",
+        "temperature": 61,
+        "temperatureUnit": "F",
+        "precipitationChance": 3,
+        "periodName": "Saturday"
+      }
     },
     {
       "id": "tuscarts-c875f453-a7e7-4e43-9a5e-791e9112cc3d",
@@ -1470,7 +1218,14 @@
       "address": "600 Greensboro Ave, Tuscaloosa, AL, 35401",
       "description": "",
       "category": "Arts",
-      "isVirtual": false
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-12",
+        "temperature": 61,
+        "temperatureUnit": "F",
+        "precipitationChance": 3,
+        "periodName": "Saturday"
+      }
     },
     {
       "id": "visit-19884_20261212",
@@ -1485,7 +1240,14 @@
       "address": "2712 Jack Warner Pkwy NE, Tuscaloosa, AL, 35401",
       "description": "",
       "category": "Community",
-      "isVirtual": false
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-12",
+        "temperature": 44,
+        "temperatureUnit": "F",
+        "precipitationChance": 22,
+        "periodName": "Saturday Night"
+      }
     },
     {
       "id": "visit-19843_20261212",
@@ -1500,7 +1262,14 @@
       "address": "13226 Lake Lurleen Rd., Coker, AL, 35452",
       "description": "",
       "category": "Community",
-      "isVirtual": false
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-12",
+        "temperature": 44,
+        "temperatureUnit": "F",
+        "precipitationChance": 22,
+        "periodName": "Saturday Night"
+      }
     },
     {
       "id": "visit-19194_20261212",
@@ -1515,7 +1284,14 @@
       "address": "9500 Old Greensboro Rd, Tuscalooa, AL, 35405",
       "description": "",
       "category": "Community",
-      "isVirtual": false
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-12",
+        "temperature": 44,
+        "temperatureUnit": "F",
+        "precipitationChance": 22,
+        "periodName": "Saturday Night"
+      }
     },
     {
       "id": "visit-19952_20261213",
