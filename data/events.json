@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-08T22:22:59.827Z",
+  "updatedAt": "2026-12-10T01:28:41.089Z",
   "timezone": "America/Chicago",
   "weatherSource": "https://api.weather.gov/",
-  "weatherUpdatedAt": "2026-12-08T22:22:59.827Z",
+  "weatherUpdatedAt": "2026-12-10T01:28:41.088Z",
   "sources": [
     "University of Alabama",
     "Alabama Athletics",
@@ -13,318 +13,10 @@
     "YMCA of Tuscaloosa"
   ],
   "warnings": [
-    "Visit Tuscaloosa: https://visittuscaloosa.com/wp-json/kraken/v1/events-expanded?date_filter=true&start_date=2026-12-08&end_date=2027-01-07&per_page=50&page=1: HTTP 403. Retained 56 upcoming event(s) from the previous snapshot.",
-    "Tuscaloosa Public Library: https://www.tuscaloosa-library.org/wp-json/tribe/events/v1/events?start_date=2026-12-08&end_date=2027-01-07&per_page=50&page=1: HTTP 403. Retained 29 upcoming event(s) from the previous snapshot."
+    "Visit Tuscaloosa: https://visittuscaloosa.com/wp-json/kraken/v1/events-expanded?date_filter=true&start_date=2026-12-09&end_date=2027-01-08&per_page=50&page=1: HTTP 403. Retained 55 upcoming event(s) from the previous snapshot.",
+    "Tuscaloosa Public Library: https://www.tuscaloosa-library.org/wp-json/tribe/events/v1/events?start_date=2026-12-09&end_date=2027-01-08&per_page=50&page=1: HTTP 403. Retained 26 upcoming event(s) from the previous snapshot."
   ],
   "events": [
-    {
-      "id": "visit-19952_20261208",
-      "title": "Holidays on the Plaza 2026 – Ice Skating",
-      "source": "Visit Tuscaloosa",
-      "sourceUrl": "https://visittuscaloosa.com/event/holidays-on-the-plaza-2026-ice-skating/",
-      "start": "2026-12-08T00:00:00-06:00",
-      "end": "2026-12-09T00:00:00-06:00",
-      "allDay": true,
-      "timeStatus": "unknown",
-      "venue": "",
-      "address": "2230 7th St., Tuscaloosa, AL, 35401",
-      "description": "",
-      "category": "Community",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-12-08",
-        "temperature": 61,
-        "temperatureUnit": "F",
-        "precipitationChance": 0,
-        "periodName": "This Afternoon"
-      }
-    },
-    {
-      "id": "university-of-alabama-pum-vculvke-enliketv-tate-the-home-of-our-ancestors-exhibit-2026-12-08-moundville-archaeological-p",
-      "title": "‘Pum vculvke enliketv tate’: “The Home of Our Ancestors” Exhibit",
-      "source": "University of Alabama",
-      "sourceUrl": "https://calendar.ua.edu/event/pum-vculvke-enliketv-tate-the-home-of-our-ancestors-exhibit",
-      "start": "2026-12-08T09:00:00-06:00",
-      "end": "2026-12-08T17:00:00-06:00",
-      "allDay": false,
-      "timeStatus": "confirmed",
-      "venue": "Moundville Archaeological Park",
-      "address": "634 Mound State Parkway, Moundville, AL 35474-6413",
-      "description": "Moundville Archaeological Park is thrilled to announce the opening of a new exhibition, ‘Pum vculvke enliketv tate’: “The Home of Our Ancestors”, co-curated by Jake Tiger of the Seminole Nation of Oklahoma. The exhibition makes a powerful...",
-      "category": "Campus",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-12-08",
-        "temperature": 61,
-        "temperatureUnit": "F",
-        "precipitationChance": 0,
-        "periodName": "This Afternoon"
-      }
-    },
-    {
-      "id": "university-of-alabama-talk-and-toys-exhibit-2026-12-08-gorgas-house-museum",
-      "title": "“Talk and Toys” Exhibit",
-      "source": "University of Alabama",
-      "sourceUrl": "https://calendar.ua.edu/event/talk-and-toys-exhibit",
-      "start": "2026-12-08T09:00:00-06:00",
-      "end": "2026-12-08T16:30:00-06:00",
-      "allDay": false,
-      "timeStatus": "confirmed",
-      "venue": "Gorgas House Museum",
-      "address": "810 Capstone Drive, Tuscaloosa, AL 35487",
-      "description": "Visit the Gorgas House Museum to see “Talk and Toys,\" an interactive history of American Christmas traditions. The exhibit features an etymological history of the words defining Christmas as well as the origin of gift-giving across differe...",
-      "category": "Campus",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-12-08",
-        "temperature": 61,
-        "temperatureUnit": "F",
-        "precipitationChance": 0,
-        "periodName": "This Afternoon"
-      }
-    },
-    {
-      "id": "university-of-alabama-historic-breakfast-at-the-gorgas-house-2026-12-08-gorgas-house-museum",
-      "title": "Historic Breakfast at the Gorgas House",
-      "source": "University of Alabama",
-      "sourceUrl": "https://calendar.ua.edu/event/historic-breakfast-at-the-gorgas-house-7140",
-      "start": "2026-12-08T10:00:00-06:00",
-      "end": "2026-12-08T12:00:00-06:00",
-      "allDay": false,
-      "timeStatus": "confirmed",
-      "venue": "Gorgas House Museum",
-      "address": "810 Capstone Drive, Tuscaloosa, AL, Tuscaloosa, AL",
-      "description": "On December 8, 2026 from 10:00 a.m. until 12:00 p.m., University of Alabama students are invited to a free Historic Breakfast at the Gorgas House Museum! Breakfast will be served on a first-come, first-served basis. The Gorgas House began...",
-      "category": "Campus",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-12-08",
-        "temperature": 61,
-        "temperatureUnit": "F",
-        "precipitationChance": 0,
-        "periodName": "This Afternoon"
-      }
-    },
-    {
-      "id": "university-of-alabama-historic-breakfast-at-the-gorgas-house-ua-students-only-2026-12-08-gorgas-house-museum",
-      "title": "Historic Breakfast at the Gorgas House (UA Students Only)",
-      "source": "University of Alabama",
-      "sourceUrl": "https://calendar.ua.edu/event/historic-breakfast-at-the-gorgas-house-ua-students-only",
-      "start": "2026-12-08T10:00:00-06:00",
-      "end": "2026-12-08T12:00:00-06:00",
-      "allDay": false,
-      "timeStatus": "confirmed",
-      "venue": "Gorgas House Museum",
-      "address": "",
-      "description": "On December 8, 2026 from 10:00 a.m. until 12:00 p.m., University of Alabama students are invited to a free Historic Breakfast at the Gorgas House Museum! Breakfast will be served on a first-come, first-served basis. The Gorgas House began...",
-      "category": "Campus",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-12-08",
-        "temperature": 61,
-        "temperatureUnit": "F",
-        "precipitationChance": 0,
-        "periodName": "This Afternoon"
-      }
-    },
-    {
-      "id": "university-of-alabama-intro-to-digital-accessibility-2026-12-08-gordon-palmer-hall",
-      "title": "Intro to Digital Accessibility",
-      "source": "University of Alabama",
-      "sourceUrl": "https://calendar.ua.edu/event/intro-to-digital-accessibility",
-      "start": "2026-12-08T10:00:00-06:00",
-      "end": "2026-12-08T11:00:00-06:00",
-      "allDay": false,
-      "timeStatus": "confirmed",
-      "venue": "Gordon Palmer Hall",
-      "address": "",
-      "description": "What’s all this about digital accessibility? This session looks at why we’re pursuing making our content accessible, and offers some tips on how to make your content more accessible.",
-      "category": "Campus",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-12-08",
-        "temperature": 61,
-        "temperatureUnit": "F",
-        "precipitationChance": 0,
-        "periodName": "This Afternoon"
-      }
-    },
-    {
-      "id": "library-10004303",
-      "title": "Community Knit/Crochet Group",
-      "source": "Tuscaloosa Public Library",
-      "sourceUrl": "https://www.tuscaloosa-library.org/event/community-knit-crochet-group-43/2026-12-08/",
-      "start": "2026-12-08T11:00:00-06:00",
-      "end": "2026-12-08T14:00:00-06:00",
-      "allDay": false,
-      "timeStatus": "confirmed",
-      "venue": "Main Library – First Floor",
-      "address": "1801 Jack Warner PKWY, Tuscaloosa, 35401",
-      "description": "Join the Knit and Crochet Group at the Tuscaloosa Public Library for a cozy way to spend your Tuesday and Thursday lunch hour. All skill levels are welcome. Bring your current, share ideas, and enjoy good conversation with kindred spirits....",
-      "category": "Library",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-12-08",
-        "temperature": 61,
-        "temperatureUnit": "F",
-        "precipitationChance": 0,
-        "periodName": "This Afternoon"
-      }
-    },
-    {
-      "id": "university-of-alabama-thriving-after-your-40s-2026-12-08",
-      "title": "Thriving After Your 40s",
-      "source": "University of Alabama",
-      "sourceUrl": "https://calendar.ua.edu/event/thriving-after-your-40s",
-      "start": "2026-12-08T11:00:00-06:00",
-      "end": "2026-12-08T12:00:00-06:00",
-      "allDay": false,
-      "timeStatus": "confirmed",
-      "venue": "",
-      "address": "",
-      "description": "Learn how the body changes over time, highlights key health screenings and labs to know about, and how to take a more proactive role in your health by understanding what to monitor and when.Register through your WellBAMA portal.",
-      "category": "Campus",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-12-08",
-        "temperature": 61,
-        "temperatureUnit": "F",
-        "precipitationChance": 0,
-        "periodName": "This Afternoon"
-      }
-    },
-    {
-      "id": "university-of-alabama-cit-blackboard-and-grading-drop-in-help-autherine-lucy-hall-2026-12-08-autherine-lucy-hall",
-      "title": "CIT Blackboard & Grading Drop in Help: Autherine Lucy Hall",
-      "source": "University of Alabama",
-      "sourceUrl": "https://calendar.ua.edu/event/cit-blackboard-grading-drop-in-help-autherine-lucy-hall",
-      "start": "2026-12-08T12:00:00-06:00",
-      "end": "2026-12-08T14:00:00-06:00",
-      "allDay": false,
-      "timeStatus": "confirmed",
-      "venue": "Autherine Lucy Hall",
-      "address": "902 UNIVERSITY BLVD , TUSCALOOSA , AL 35401",
-      "description": "Need help getting through finals week? Stop by for on-site support from CIT with Blackboard, grading, and other finals-related questions. Drop in anytime during the scheduled help session.",
-      "category": "Campus",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-12-08",
-        "temperature": 61,
-        "temperatureUnit": "F",
-        "precipitationChance": 0,
-        "periodName": "This Afternoon"
-      }
-    },
-    {
-      "id": "university-of-alabama-study-abroad-drop-in-advising-2026-12-08-ua-student-center-2100-real-tide-engagement-commons",
-      "title": "Study Abroad Drop-In Advising",
-      "source": "University of Alabama",
-      "sourceUrl": "https://calendar.ua.edu/event/study-abroad-drop-in-advising",
-      "start": "2026-12-08T13:00:00-06:00",
-      "end": "2026-12-08T15:00:00-06:00",
-      "allDay": false,
-      "timeStatus": "confirmed",
-      "venue": "UA Student Center, 2100 Real Tide Engagement Commons",
-      "address": "751 Campus W Dr., Tuscaloosa, AL, Tuscaloosa, AL",
-      "description": "Thinking about studying abroad? Stop by our weekly drop-in advising hours to meet one-on-one with an Education Abroad Advisor—no appointment needed! Whether you're just starting to explore your international education options or have quest...",
-      "category": "Campus",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-12-08",
-        "temperature": 61,
-        "temperatureUnit": "F",
-        "precipitationChance": 0,
-        "periodName": "This Afternoon"
-      }
-    },
-    {
-      "id": "university-of-alabama-creating-accessible-pdfs-2026-12-08-gordon-palmer-hall",
-      "title": "Creating Accessible PDFs",
-      "source": "University of Alabama",
-      "sourceUrl": "https://calendar.ua.edu/event/creating-accessible-pdfs-667",
-      "start": "2026-12-08T14:00:00-06:00",
-      "end": "2026-12-08T15:00:00-06:00",
-      "allDay": false,
-      "timeStatus": "confirmed",
-      "venue": "Gordon Palmer Hall",
-      "address": "505 HACKBERRY LANE , TUSCALOOSA, AL 35401",
-      "description": "Accessible PDFs are the goal, and creating them from scratch is the preferred method. This session examines how to make accessible PDFs using MS Office.",
-      "category": "Campus",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-12-08",
-        "temperature": 61,
-        "temperatureUnit": "F",
-        "precipitationChance": 0,
-        "periodName": "This Afternoon"
-      }
-    },
-    {
-      "id": "university-of-alabama-essential-tech-tools-for-instructors-2026-12-08",
-      "title": "Essential Tech Tools for Instructors",
-      "source": "University of Alabama",
-      "sourceUrl": "https://calendar.ua.edu/event/essential-tech-tools-for-instructors-7587",
-      "start": "2026-12-08T14:00:00-06:00",
-      "end": "2026-12-08T15:00:00-06:00",
-      "allDay": false,
-      "timeStatus": "confirmed",
-      "venue": "",
-      "address": "",
-      "description": "Empower your teaching with the essential instructional technologies supported at UA! This session introduces faculty to the most impactful tools for course design, delivery, and student engagement. Whether you’re new to UA or looking to re...",
-      "category": "Campus",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-12-08",
-        "temperature": 61,
-        "temperatureUnit": "F",
-        "precipitationChance": 0,
-        "periodName": "This Afternoon"
-      }
-    },
-    {
-      "id": "library-10007883",
-      "title": "Sewing Lab",
-      "source": "Tuscaloosa Public Library",
-      "sourceUrl": "https://www.tuscaloosa-library.org/event/sewing-lab-12-2/2026-12-08/",
-      "start": "2026-12-08T14:30:00-06:00",
-      "end": "2026-12-08T17:30:00-06:00",
-      "allDay": false,
-      "timeStatus": "confirmed",
-      "venue": "Weaver Bolden Branch",
-      "address": "2522 Lanier Ave, Tuscaloosa, AL, 35401",
-      "description": "Come to the Weaver Bolden Sewing Lab for all your sewing needs! Sign up for an hour slot (2:30, 3:30, and 4:30) for one-on-one instruction on our sewing machines. Bring a project you are working on, a simple repair or alteration, or learn....",
-      "category": "Library",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-12-08",
-        "temperature": 61,
-        "temperatureUnit": "F",
-        "precipitationChance": 0,
-        "periodName": "This Afternoon"
-      }
-    },
-    {
-      "id": "library-10007735",
-      "title": "Record Club",
-      "source": "Tuscaloosa Public Library",
-      "sourceUrl": "https://www.tuscaloosa-library.org/event/record-club/2026-12-08/",
-      "start": "2026-12-08T17:30:00-06:00",
-      "end": "2026-12-08T19:00:00-06:00",
-      "allDay": false,
-      "timeStatus": "confirmed",
-      "venue": "Main Library – Rotary Room",
-      "address": "1801 Jack Warner PKWY, Tuscaloosa, AL, 35401",
-      "description": "The program will work similarly to a book club. Patrons will gather monthly to listen to one album all the way through together without distractions. We will have a discussion afterwards. Guests from the community, such as local musicians....",
-      "category": "Library",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-12-08",
-        "temperature": 61,
-        "temperatureUnit": "F",
-        "precipitationChance": 0,
-        "periodName": "This Afternoon"
-      }
-    },
     {
       "id": "visit-19952_20261209",
       "title": "Holidays on the Plaza 2026 – Ice Skating",
@@ -341,10 +33,54 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-09",
-        "temperature": 54,
+        "temperature": 38,
         "temperatureUnit": "F",
-        "precipitationChance": 63,
-        "periodName": "Wednesday"
+        "precipitationChance": 11,
+        "periodName": "Tonight"
+      }
+    },
+    {
+      "id": "university-of-alabama-pum-vculvke-enliketv-tate-the-home-of-our-ancestors-exhibit-2026-12-09-moundville-archaeological-p",
+      "title": "‘Pum vculvke enliketv tate’: “The Home of Our Ancestors” Exhibit",
+      "source": "University of Alabama",
+      "sourceUrl": "https://calendar.ua.edu/event/pum-vculvke-enliketv-tate-the-home-of-our-ancestors-exhibit",
+      "start": "2026-12-09T09:00:00-06:00",
+      "end": "2026-12-09T17:00:00-06:00",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "Moundville Archaeological Park",
+      "address": "634 Mound State Parkway, Moundville, AL 35474-6413",
+      "description": "Moundville Archaeological Park is thrilled to announce the opening of a new exhibition, ‘Pum vculvke enliketv tate’: “The Home of Our Ancestors”, co-curated by Jake Tiger of the Seminole Nation of Oklahoma. The exhibition makes a powerful...",
+      "category": "Campus",
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-09",
+        "temperature": 38,
+        "temperatureUnit": "F",
+        "precipitationChance": 11,
+        "periodName": "Tonight"
+      }
+    },
+    {
+      "id": "university-of-alabama-talk-and-toys-exhibit-2026-12-09-gorgas-house-museum",
+      "title": "“Talk and Toys” Exhibit",
+      "source": "University of Alabama",
+      "sourceUrl": "https://calendar.ua.edu/event/talk-and-toys-exhibit",
+      "start": "2026-12-09T09:00:00-06:00",
+      "end": "2026-12-09T16:30:00-06:00",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "Gorgas House Museum",
+      "address": "810 Capstone Drive, Tuscaloosa, AL 35487",
+      "description": "Visit the Gorgas House Museum to see “Talk and Toys,\" an interactive history of American Christmas traditions. The exhibit features an etymological history of the words defining Christmas as well as the origin of gift-giving across differe...",
+      "category": "Campus",
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-09",
+        "temperature": 38,
+        "temperatureUnit": "F",
+        "precipitationChance": 11,
+        "periodName": "Tonight"
       }
     },
     {
@@ -363,10 +99,10 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-09",
-        "temperature": 54,
+        "temperature": 38,
         "temperatureUnit": "F",
-        "precipitationChance": 63,
-        "periodName": "Wednesday"
+        "precipitationChance": 11,
+        "periodName": "Tonight"
       }
     },
     {
@@ -385,10 +121,10 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-09",
-        "temperature": 54,
+        "temperature": 38,
         "temperatureUnit": "F",
-        "precipitationChance": 63,
-        "periodName": "Wednesday"
+        "precipitationChance": 11,
+        "periodName": "Tonight"
       }
     },
     {
@@ -407,10 +143,54 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-09",
-        "temperature": 54,
+        "temperature": 38,
         "temperatureUnit": "F",
-        "precipitationChance": 63,
-        "periodName": "Wednesday"
+        "precipitationChance": 11,
+        "periodName": "Tonight"
+      }
+    },
+    {
+      "id": "university-of-alabama-change-management-2026-12-09-employee-resource-center",
+      "title": "Change Management",
+      "source": "University of Alabama",
+      "sourceUrl": "https://calendar.ua.edu/event/change-management-6814",
+      "start": "2026-12-09T10:30:00-06:00",
+      "end": "2026-12-09T11:45:00-06:00",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "Employee Resource Center",
+      "address": "1515 FLINT RIVER DRIVE, TUSCALOOSA, AL 35401",
+      "description": "Change is a constant in our lives, from technology, processes, methods to people, and affect the way we perform our activities. The change management course presents concepts on how to implement and lead changes more smoothly and to have t...",
+      "category": "Campus",
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-09",
+        "temperature": 38,
+        "temperatureUnit": "F",
+        "precipitationChance": 11,
+        "periodName": "Tonight"
+      }
+    },
+    {
+      "id": "university-of-alabama-cit-blackboard-and-grading-drop-in-help-english-building-2026-12-09-english-building",
+      "title": "CIT Blackboard & Grading Drop in Help: English Building",
+      "source": "University of Alabama",
+      "sourceUrl": "https://calendar.ua.edu/event/cit-blackboard-grading-drop-in-help-english-building",
+      "start": "2026-12-09T12:00:00-06:00",
+      "end": "2026-12-09T14:00:00-06:00",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "English Building",
+      "address": "428 COLONIAL DRIVE , TUSCALOOSA , AL 35401",
+      "description": "Need help getting through finals week? Stop by for on-site support from CIT with Blackboard, grading, and other finals-related questions. Drop in anytime during the scheduled help session.",
+      "category": "Campus",
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-09",
+        "temperature": 38,
+        "temperatureUnit": "F",
+        "precipitationChance": 11,
+        "periodName": "Tonight"
       }
     },
     {
@@ -429,10 +209,10 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-09",
-        "temperature": 54,
+        "temperature": 38,
         "temperatureUnit": "F",
-        "precipitationChance": 63,
-        "periodName": "Wednesday"
+        "precipitationChance": 11,
+        "periodName": "Tonight"
       }
     },
     {
@@ -451,10 +231,10 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-09",
-        "temperature": 36,
+        "temperature": 38,
         "temperatureUnit": "F",
-        "precipitationChance": 24,
-        "periodName": "Wednesday Night"
+        "precipitationChance": 11,
+        "periodName": "Tonight"
       }
     },
     {
@@ -473,10 +253,10 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-09",
-        "temperature": 36,
+        "temperature": 38,
         "temperatureUnit": "F",
-        "precipitationChance": 24,
-        "periodName": "Wednesday Night"
+        "precipitationChance": 11,
+        "periodName": "Tonight"
       }
     },
     {
@@ -495,9 +275,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-10",
-        "temperature": 57,
+        "temperature": 58,
         "temperatureUnit": "F",
-        "precipitationChance": 2,
+        "precipitationChance": 22,
         "periodName": "Thursday"
       }
     },
@@ -517,9 +297,31 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-10",
-        "temperature": 57,
+        "temperature": 58,
         "temperatureUnit": "F",
-        "precipitationChance": 2,
+        "precipitationChance": 22,
+        "periodName": "Thursday"
+      }
+    },
+    {
+      "id": "university-of-alabama-creating-gradebook-columns-and-totals-in-blackboard-2026-12-10",
+      "title": "Creating Gradebook Columns & Totals in Blackboard",
+      "source": "University of Alabama",
+      "sourceUrl": "https://calendar.ua.edu/event/creating-gradebook-columns-totals-in-blackboard-8803",
+      "start": "2026-12-10T09:30:00-06:00",
+      "end": "2026-12-10T10:00:00-06:00",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "",
+      "address": "",
+      "description": "Take your Gradebook to the next level with calculated columns! This session will show you how to create custom columns that combine multiple grade items for advanced grading flexibility. Upcoming Sessions: Dec 2, 2026 at 1:30 pm virtual -...",
+      "category": "Campus",
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-10",
+        "temperature": 58,
+        "temperatureUnit": "F",
+        "precipitationChance": 22,
         "periodName": "Thursday"
       }
     },
@@ -539,9 +341,53 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-10",
-        "temperature": 57,
+        "temperature": 58,
         "temperatureUnit": "F",
-        "precipitationChance": 2,
+        "precipitationChance": 22,
+        "periodName": "Thursday"
+      }
+    },
+    {
+      "id": "university-of-alabama-cit-blackboard-and-grading-drop-in-help-bb-comer-hall-2026-12-10-bb-comer-hall",
+      "title": "CIT Blackboard & Grading Drop in Help: Bb Comer Hall",
+      "source": "University of Alabama",
+      "sourceUrl": "https://calendar.ua.edu/event/cit-blackboard-grading-drop-in-help-bb-comer-hall",
+      "start": "2026-12-10T12:00:00-06:00",
+      "end": "2026-12-10T14:00:00-06:00",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "BB Comer Hall",
+      "address": "400 MCCORVEY DRIVE , TUSCALOOSA, AL 35401",
+      "description": "Need help getting through finals week? Stop by for on-site support from CIT with Blackboard, grading, and other finals-related questions. Drop in anytime during the scheduled help session.",
+      "category": "Campus",
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-10",
+        "temperature": 58,
+        "temperatureUnit": "F",
+        "precipitationChance": 22,
+        "periodName": "Thursday"
+      }
+    },
+    {
+      "id": "university-of-alabama-connection-catalyst-fueling-belonging-at-work-2026-12-10-employee-resource-center",
+      "title": "Connection Catalyst: Fueling Belonging at Work",
+      "source": "University of Alabama",
+      "sourceUrl": "https://calendar.ua.edu/event/connection-catalyst-fueling-belonging-at-work-6939",
+      "start": "2026-12-10T12:00:00-06:00",
+      "end": "2026-12-10T13:00:00-06:00",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "Employee Resource Center",
+      "address": "1515 FLINT RIVER DRIVE, TUSCALOOSA, AL 35401",
+      "description": "Learn why connection at work matters, develop practical skills for building higher-quality relationships with colleagues, and make a personal commitment to take initiative. Lunch will be provided. Register through your WellBAMA portal.",
+      "category": "Campus",
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-10",
+        "temperature": 58,
+        "temperatureUnit": "F",
+        "precipitationChance": 22,
         "periodName": "Thursday"
       }
     },
@@ -561,9 +407,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-10",
-        "temperature": 57,
+        "temperature": 58,
         "temperatureUnit": "F",
-        "precipitationChance": 2,
+        "precipitationChance": 22,
         "periodName": "Thursday"
       }
     },
@@ -583,9 +429,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-10",
-        "temperature": 57,
+        "temperature": 58,
         "temperatureUnit": "F",
-        "precipitationChance": 2,
+        "precipitationChance": 22,
         "periodName": "Thursday"
       }
     },
@@ -605,9 +451,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-10",
-        "temperature": 57,
+        "temperature": 58,
         "temperatureUnit": "F",
-        "precipitationChance": 2,
+        "precipitationChance": 22,
         "periodName": "Thursday"
       }
     },
@@ -627,9 +473,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-10",
-        "temperature": 33,
+        "temperature": 34,
         "temperatureUnit": "F",
-        "precipitationChance": 0,
+        "precipitationChance": 5,
         "periodName": "Thursday Night"
       }
     },
@@ -649,9 +495,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-10",
-        "temperature": 33,
+        "temperature": 34,
         "temperatureUnit": "F",
-        "precipitationChance": 0,
+        "precipitationChance": 5,
         "periodName": "Thursday Night"
       }
     },
@@ -671,7 +517,7 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-11",
-        "temperature": 55,
+        "temperature": 57,
         "temperatureUnit": "F",
         "precipitationChance": 0,
         "periodName": "Friday"
@@ -693,7 +539,7 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-11",
-        "temperature": 55,
+        "temperature": 57,
         "temperatureUnit": "F",
         "precipitationChance": 0,
         "periodName": "Friday"
@@ -715,7 +561,29 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-11",
-        "temperature": 55,
+        "temperature": 57,
+        "temperatureUnit": "F",
+        "precipitationChance": 0,
+        "periodName": "Friday"
+      }
+    },
+    {
+      "id": "university-of-alabama-merry-roll-tide-party-2026-12-11-paul-w-bryant-museum",
+      "title": "Merry Roll Tide Party",
+      "source": "University of Alabama",
+      "sourceUrl": "https://calendar.ua.edu/event/merry-roll-tide-party-2164",
+      "start": "2026-12-11T10:00:00-06:00",
+      "end": "2026-12-11T20:00:00-06:00",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "Paul W. Bryant Museum",
+      "address": "300 Paul W. Bryant Drive, Tuscaloosa, AL 35487",
+      "description": "Get ready, Alabama fans! ​Join us for the Bryant Museum annual open house on Friday, December 11, 2026. Starting at 10:00 a.m. and running until 8:00 p.m., the Museum is offering free admission all day, along with autograph signings with B...",
+      "category": "Campus",
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-11",
+        "temperature": 57,
         "temperatureUnit": "F",
         "precipitationChance": 0,
         "periodName": "Friday"
@@ -737,7 +605,7 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-11",
-        "temperature": 55,
+        "temperature": 57,
         "temperatureUnit": "F",
         "precipitationChance": 0,
         "periodName": "Friday"
@@ -759,7 +627,7 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-11",
-        "temperature": 55,
+        "temperature": 57,
         "temperatureUnit": "F",
         "precipitationChance": 0,
         "periodName": "Friday"
@@ -849,7 +717,7 @@
         "forecastDate": "2026-12-12",
         "temperature": 59,
         "temperatureUnit": "F",
-        "precipitationChance": 0,
+        "precipitationChance": 2,
         "periodName": "Saturday"
       }
     },
@@ -871,7 +739,7 @@
         "forecastDate": "2026-12-12",
         "temperature": 59,
         "temperatureUnit": "F",
-        "precipitationChance": 0,
+        "precipitationChance": 2,
         "periodName": "Saturday"
       }
     },
@@ -893,7 +761,7 @@
         "forecastDate": "2026-12-12",
         "temperature": 59,
         "temperatureUnit": "F",
-        "precipitationChance": 0,
+        "precipitationChance": 2,
         "periodName": "Saturday"
       }
     },
@@ -915,7 +783,7 @@
         "forecastDate": "2026-12-12",
         "temperature": 59,
         "temperatureUnit": "F",
-        "precipitationChance": 0,
+        "precipitationChance": 2,
         "periodName": "Saturday"
       }
     },
@@ -937,7 +805,7 @@
         "forecastDate": "2026-12-12",
         "temperature": 59,
         "temperatureUnit": "F",
-        "precipitationChance": 0,
+        "precipitationChance": 2,
         "periodName": "Saturday"
       }
     },
@@ -959,7 +827,7 @@
         "forecastDate": "2026-12-12",
         "temperature": 59,
         "temperatureUnit": "F",
-        "precipitationChance": 0,
+        "precipitationChance": 2,
         "periodName": "Saturday"
       }
     },
@@ -981,7 +849,7 @@
         "forecastDate": "2026-12-12",
         "temperature": 59,
         "temperatureUnit": "F",
-        "precipitationChance": 0,
+        "precipitationChance": 2,
         "periodName": "Saturday"
       }
     },
@@ -1003,7 +871,7 @@
         "forecastDate": "2026-12-12",
         "temperature": 59,
         "temperatureUnit": "F",
-        "precipitationChance": 0,
+        "precipitationChance": 2,
         "periodName": "Saturday"
       }
     },
@@ -1025,7 +893,7 @@
         "forecastDate": "2026-12-12",
         "temperature": 59,
         "temperatureUnit": "F",
-        "precipitationChance": 0,
+        "precipitationChance": 2,
         "periodName": "Saturday"
       }
     },
@@ -1045,9 +913,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-12",
-        "temperature": 42,
+        "temperature": 44,
         "temperatureUnit": "F",
-        "precipitationChance": 32,
+        "precipitationChance": 52,
         "periodName": "Saturday Night"
       }
     },
@@ -1067,9 +935,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-12",
-        "temperature": 42,
+        "temperature": 44,
         "temperatureUnit": "F",
-        "precipitationChance": 32,
+        "precipitationChance": 52,
         "periodName": "Saturday Night"
       }
     },
@@ -1089,9 +957,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-12",
-        "temperature": 42,
+        "temperature": 44,
         "temperatureUnit": "F",
-        "precipitationChance": 32,
+        "precipitationChance": 52,
         "periodName": "Saturday Night"
       }
     },
@@ -1113,7 +981,7 @@
         "forecastDate": "2026-12-13",
         "temperature": 62,
         "temperatureUnit": "F",
-        "precipitationChance": 78,
+        "precipitationChance": 75,
         "periodName": "Sunday"
       }
     },
@@ -1135,7 +1003,7 @@
         "forecastDate": "2026-12-13",
         "temperature": 62,
         "temperatureUnit": "F",
-        "precipitationChance": 78,
+        "precipitationChance": 75,
         "periodName": "Sunday"
       }
     },
@@ -1157,7 +1025,7 @@
         "forecastDate": "2026-12-13",
         "temperature": 62,
         "temperatureUnit": "F",
-        "precipitationChance": 78,
+        "precipitationChance": 75,
         "periodName": "Sunday"
       }
     },
@@ -1179,7 +1047,7 @@
         "forecastDate": "2026-12-13",
         "temperature": 62,
         "temperatureUnit": "F",
-        "precipitationChance": 78,
+        "precipitationChance": 75,
         "periodName": "Sunday"
       }
     },
@@ -1199,9 +1067,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-14",
-        "temperature": 63,
+        "temperature": 60,
         "temperatureUnit": "F",
-        "precipitationChance": 27,
+        "precipitationChance": 41,
         "periodName": "Monday"
       }
     },
@@ -1221,9 +1089,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-14",
-        "temperature": 63,
+        "temperature": 60,
         "temperatureUnit": "F",
-        "precipitationChance": 27,
+        "precipitationChance": 41,
         "periodName": "Monday"
       }
     },
@@ -1243,9 +1111,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-14",
-        "temperature": 63,
+        "temperature": 60,
         "temperatureUnit": "F",
-        "precipitationChance": 27,
+        "precipitationChance": 41,
         "periodName": "Monday"
       }
     },
@@ -1265,9 +1133,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-14",
-        "temperature": 63,
+        "temperature": 60,
         "temperatureUnit": "F",
-        "precipitationChance": 27,
+        "precipitationChance": 41,
         "periodName": "Monday"
       }
     },
@@ -1284,7 +1152,14 @@
       "address": "2230 7th St., Tuscaloosa, AL, 35401",
       "description": "",
       "category": "Community",
-      "isVirtual": false
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-15",
+        "temperature": 53,
+        "temperatureUnit": "F",
+        "precipitationChance": 3,
+        "periodName": "Tuesday"
+      }
     },
     {
       "id": "library-10004305",
@@ -1299,7 +1174,14 @@
       "address": "1801 Jack Warner PKWY, Tuscaloosa, 35401",
       "description": "Join the Knit and Crochet Group at the Tuscaloosa Public Library for a cozy way to spend your Tuesday and Thursday lunch hour. All skill levels are welcome. Bring your current, share ideas, and enjoy good conversation with kindred spirits....",
       "category": "Library",
-      "isVirtual": false
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-15",
+        "temperature": 53,
+        "temperatureUnit": "F",
+        "precipitationChance": 3,
+        "periodName": "Tuesday"
+      }
     },
     {
       "id": "library-10007884",
@@ -1314,7 +1196,14 @@
       "address": "2522 Lanier Ave, Tuscaloosa, AL, 35401",
       "description": "Come to the Weaver Bolden Sewing Lab for all your sewing needs! Sign up for an hour slot (2:30, 3:30, and 4:30) for one-on-one instruction on our sewing machines. Bring a project you are working on, a simple repair or alteration, or learn....",
       "category": "Library",
-      "isVirtual": false
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-15",
+        "temperature": 53,
+        "temperatureUnit": "F",
+        "precipitationChance": 3,
+        "periodName": "Tuesday"
+      }
     },
     {
       "id": "library-10007751",
@@ -1329,7 +1218,14 @@
       "address": "1801 Jack Warner PKWY, Tuscaloosa, AL, 35401",
       "description": "Join us for our 2 nd genealogy workshop series starting Oct 20 at 5:30. This series will occur every other Tuesday in the Rotary Room. Patrons will receive more specialized instructions regarding family search, including how to navigate br...",
       "category": "Library",
-      "isVirtual": false
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-15",
+        "temperature": 53,
+        "temperatureUnit": "F",
+        "precipitationChance": 3,
+        "periodName": "Tuesday"
+      }
     },
     {
       "id": "tuscarts-55697b58-3fcb-4c72-8ba1-42d89d9545c0",
@@ -1344,7 +1240,14 @@
       "address": "600 Greensboro Ave, Tuscaloosa, AL, 35401",
       "description": "",
       "category": "Arts",
-      "isVirtual": false
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-15",
+        "temperature": 28,
+        "temperatureUnit": "F",
+        "precipitationChance": 3,
+        "periodName": "Tuesday Night"
+      }
     },
     {
       "id": "library-10007717",
@@ -1359,7 +1262,14 @@
       "address": "1801 Jack Warner PKWY, Tuscaloosa, AL, 35401",
       "description": "Recommended ages: Ages 13–18. Read books of your choice along a different theme each month! Teens can choose a fiction book, nonfiction book, graphic novel, or audiobook and enter to win a prize once they’ve finished reading. (Ages 13-18)",
       "category": "Library",
-      "isVirtual": false
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-16",
+        "temperature": 53,
+        "temperatureUnit": "F",
+        "precipitationChance": 3,
+        "periodName": "Wednesday"
+      }
     },
     {
       "id": "visit-19952_20261216",
@@ -1374,7 +1284,14 @@
       "address": "2230 7th St., Tuscaloosa, AL, 35401",
       "description": "",
       "category": "Community",
-      "isVirtual": false
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-16",
+        "temperature": 53,
+        "temperatureUnit": "F",
+        "precipitationChance": 3,
+        "periodName": "Wednesday"
+      }
     },
     {
       "id": "library-10007720",
@@ -1389,7 +1306,14 @@
       "address": "1801 Jack Warner PKWY, Tuscaloosa, 35401",
       "description": "Recommended ages: Ages 5–12. Read along with friends and family as you explore a new, fun theme each month! Children will choose their own book to read and will enter to win a prize once they’ve finished reading. (Ages 5-12)",
       "category": "Library",
-      "isVirtual": false
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-16",
+        "temperature": 53,
+        "temperatureUnit": "F",
+        "precipitationChance": 3,
+        "periodName": "Wednesday"
+      }
     },
     {
       "id": "library-193853",
@@ -1404,7 +1328,14 @@
       "address": "1801 Jack Warner PKWY, Tuscaloosa, 35401",
       "description": "This is an Intermediate class for Microsoft Excel. This class introduces patrons on how to properly use formulas, and perform searches on data within a spreadsheet.",
       "category": "Library",
-      "isVirtual": false
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-16",
+        "temperature": 53,
+        "temperatureUnit": "F",
+        "precipitationChance": 3,
+        "periodName": "Wednesday"
+      }
     },
     {
       "id": "library-10007390",
@@ -1419,7 +1350,14 @@
       "address": "2522 Lanier Ave, Tuscaloosa, AL, 35401",
       "description": "Come to the Weaver Bolden Sewing Lab for all your sewing needs! Sign up for an hour slot (9:30, 10:30, and 11:30) for one-on-one instruction on our sewing machines. Bring a project you are working on, a simple repair or alteration, or lear...",
       "category": "Library",
-      "isVirtual": false
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-16",
+        "temperature": 53,
+        "temperatureUnit": "F",
+        "precipitationChance": 3,
+        "periodName": "Wednesday"
+      }
     },
     {
       "id": "library-10006572",
@@ -1434,7 +1372,14 @@
       "address": "1801 Jack Warner PKWY, Tuscaloosa, 35401",
       "description": "Beginners and seasoned quilters are welcome every Wednesday. Projects will include creating blankets for donations to hospitals, retirement homes, and local shelters.",
       "category": "Library",
-      "isVirtual": false
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-16",
+        "temperature": 53,
+        "temperatureUnit": "F",
+        "precipitationChance": 3,
+        "periodName": "Wednesday"
+      }
     },
     {
       "id": "visit-19194_20261216",
@@ -1449,7 +1394,14 @@
       "address": "9500 Old Greensboro Rd, Tuscalooa, AL, 35405",
       "description": "",
       "category": "Community",
-      "isVirtual": false
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-16",
+        "temperature": 53,
+        "temperatureUnit": "F",
+        "precipitationChance": 3,
+        "periodName": "Wednesday"
+      }
     },
     {
       "id": "library-10005917",
@@ -1464,7 +1416,14 @@
       "address": "1801 Jack Warner PKWY, Tuscaloosa, AL, 35401",
       "description": "Love to write? Looking for a welcoming space to share your work or hear the work of other poets? Join us every Wednesday.",
       "category": "Library",
-      "isVirtual": false
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-16",
+        "temperature": 53,
+        "temperatureUnit": "F",
+        "precipitationChance": 3,
+        "periodName": "Wednesday"
+      }
     },
     {
       "id": "alabama-athletics-womens-basketball-21995",
@@ -1479,7 +1438,14 @@
       "address": "Tuscaloosa, AL",
       "description": "Alabama Women's Basketball in Tuscaloosa. See the official schedule for event details; end time is estimated.",
       "category": "Sports",
-      "isVirtual": false
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-16",
+        "temperature": 53,
+        "temperatureUnit": "F",
+        "precipitationChance": 3,
+        "periodName": "Wednesday"
+      }
     },
     {
       "id": "visit-19053_20261216",
@@ -1494,7 +1460,14 @@
       "address": "",
       "description": "",
       "category": "Community",
-      "isVirtual": false
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-16",
+        "temperature": 53,
+        "temperatureUnit": "F",
+        "precipitationChance": 3,
+        "periodName": "Wednesday"
+      }
     },
     {
       "id": "visit-19952_20261217",
@@ -2742,6 +2715,21 @@
       "isVirtual": false
     },
     {
+      "id": "university-of-alabama-press-any-key-to-continue-kevin-woosley-piano-2027-02-09-frank-moody-music-building",
+      "title": "Press Any Key to Continue: Kevin Woosley, piano",
+      "source": "University of Alabama",
+      "sourceUrl": "https://calendar.ua.edu/event/press-any-key-to-continue-kevin-woosley-piano",
+      "start": "2027-02-09T19:30:00-06:00",
+      "end": "2027-02-09T21:00:00-06:00",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "Frank Moody Music Building",
+      "address": "810 2nd Ave, Tuscaloosa, AL 35401",
+      "description": "Join us for a night of fun music for all! Featuring Dr. Kevin Woosley on the piano, accompanied by over 14 other musicians, this concert will feature works ranging from classical to jazz, ballet to rock. Whether you prefer Debussy, Edgar A...",
+      "category": "Campus",
+      "isVirtual": false
+    },
+    {
       "id": "alabama-athletics-womens-basketball-21977",
       "title": "Alabama Women's Basketball: Vanderbilt",
       "source": "Alabama Athletics",
@@ -2896,8 +2884,8 @@
       "title": "Alabama Baseball: Utah Valley",
       "source": "Alabama Athletics",
       "sourceUrl": "https://rolltide.com/sports/baseball/schedule",
-      "start": "2027-02-21T13:00:00-06:00",
-      "end": "2027-02-21T21:00:00.000Z",
+      "start": "2027-02-21T15:00:00-06:00",
+      "end": "2027-02-21T23:00:00.000Z",
       "allDay": false,
       "timeStatus": "confirmed",
       "venue": "Sewell-Thomas Stadium",
@@ -3421,8 +3409,8 @@
       "title": "Alabama Baseball: Central Arkansas",
       "source": "Alabama Athletics",
       "sourceUrl": "https://rolltide.com/sports/baseball/schedule",
-      "start": "2027-03-13T16:00:00-06:00",
-      "end": "2027-03-14T00:00:00.000Z",
+      "start": "2027-03-13T14:00:00-06:00",
+      "end": "2027-03-13T22:00:00.000Z",
       "allDay": false,
       "timeStatus": "confirmed",
       "venue": "Sewell-Thomas Stadium",
@@ -3852,6 +3840,21 @@
       "isVirtual": false
     },
     {
+      "id": "alabama-athletics-mens-tennis-22397",
+      "title": "Alabama Men's Tennis: Alcorn State",
+      "source": "Alabama Athletics",
+      "sourceUrl": "https://rolltide.com/sports/mens-tennis/schedule",
+      "start": "2027-04-03T18:00:00-05:00",
+      "end": "2027-04-04T01:00:00.000Z",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "",
+      "address": "Tuscaloosa, AL",
+      "description": "Alabama Men's Tennis in Tuscaloosa. See the official schedule for event details; end time is estimated.",
+      "category": "Sports",
+      "isVirtual": false
+    },
+    {
       "id": "alabama-athletics-softball-22049",
       "title": "Alabama Softball: Ole Miss",
       "source": "Alabama Athletics",
@@ -4156,13 +4159,13 @@
       "title": "Alabama Baseball: UAB",
       "source": "Alabama Athletics",
       "sourceUrl": "https://rolltide.com/sports/baseball/schedule",
-      "start": "2027-04-27T00:00:00-05:00",
-      "end": "2027-04-28T00:00:00-05:00",
-      "allDay": true,
-      "timeStatus": "unknown",
+      "start": "2027-04-27T18:00:00-05:00",
+      "end": "2027-04-28T01:00:00.000Z",
+      "allDay": false,
+      "timeStatus": "confirmed",
       "venue": "Sewell-Thomas Stadium",
       "address": "Tuscaloosa, AL",
-      "description": "Alabama Baseball in Tuscaloosa. Start time has not been announced; check the official schedule.",
+      "description": "Alabama Baseball in Tuscaloosa. See the official schedule for event details; end time is estimated.",
       "category": "Sports",
       "isVirtual": false
     },
