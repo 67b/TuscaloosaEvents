@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-15T08:37:53.396Z",
+  "updatedAt": "2026-12-16T05:01:00.260Z",
   "timezone": "America/Chicago",
   "weatherSource": "https://api.weather.gov/",
-  "weatherUpdatedAt": "2026-12-15T08:37:53.395Z",
+  "weatherUpdatedAt": "2026-12-16T05:01:00.260Z",
   "sources": [
     "University of Alabama",
     "Alabama Athletics",
@@ -33,10 +33,10 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-15",
-        "temperature": 48,
+        "temperature": 26,
         "temperatureUnit": "F",
         "precipitationChance": 0,
-        "periodName": "Tuesday"
+        "periodName": "Tonight"
       }
     },
     {
@@ -55,10 +55,10 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-15",
-        "temperature": 48,
+        "temperature": 26,
         "temperatureUnit": "F",
         "precipitationChance": 0,
-        "periodName": "Tuesday"
+        "periodName": "Tonight"
       }
     },
     {
@@ -77,10 +77,10 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-15",
-        "temperature": 48,
+        "temperature": 26,
         "temperatureUnit": "F",
         "precipitationChance": 0,
-        "periodName": "Tuesday"
+        "periodName": "Tonight"
       }
     },
     {
@@ -99,10 +99,10 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-15",
-        "temperature": 48,
+        "temperature": 26,
         "temperatureUnit": "F",
         "precipitationChance": 0,
-        "periodName": "Tuesday"
+        "periodName": "Tonight"
       }
     },
     {
@@ -121,10 +121,10 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-15",
-        "temperature": 48,
+        "temperature": 26,
         "temperatureUnit": "F",
         "precipitationChance": 0,
-        "periodName": "Tuesday"
+        "periodName": "Tonight"
       }
     },
     {
@@ -143,10 +143,10 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-15",
-        "temperature": 48,
+        "temperature": 26,
         "temperatureUnit": "F",
         "precipitationChance": 0,
-        "periodName": "Tuesday"
+        "periodName": "Tonight"
       }
     },
     {
@@ -165,10 +165,10 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-15",
-        "temperature": 48,
+        "temperature": 26,
         "temperatureUnit": "F",
         "precipitationChance": 0,
-        "periodName": "Tuesday"
+        "periodName": "Tonight"
       }
     },
     {
@@ -187,10 +187,10 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-15",
-        "temperature": 48,
+        "temperature": 26,
         "temperatureUnit": "F",
         "precipitationChance": 0,
-        "periodName": "Tuesday"
+        "periodName": "Tonight"
       }
     },
     {
@@ -209,10 +209,10 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-15",
-        "temperature": 48,
+        "temperature": 26,
         "temperatureUnit": "F",
         "precipitationChance": 0,
-        "periodName": "Tuesday"
+        "periodName": "Tonight"
       }
     },
     {
@@ -231,10 +231,10 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-15",
-        "temperature": 48,
+        "temperature": 26,
         "temperatureUnit": "F",
         "precipitationChance": 0,
-        "periodName": "Tuesday"
+        "periodName": "Tonight"
       }
     },
     {
@@ -253,10 +253,10 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-15",
-        "temperature": 48,
+        "temperature": 26,
         "temperatureUnit": "F",
         "precipitationChance": 0,
-        "periodName": "Tuesday"
+        "periodName": "Tonight"
       }
     },
     {
@@ -275,10 +275,10 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-15",
-        "temperature": 48,
+        "temperature": 26,
         "temperatureUnit": "F",
         "precipitationChance": 0,
-        "periodName": "Tuesday"
+        "periodName": "Tonight"
       }
     },
     {
@@ -299,8 +299,8 @@
         "forecastDate": "2026-12-15",
         "temperature": 26,
         "temperatureUnit": "F",
-        "precipitationChance": 5,
-        "periodName": "Tuesday Night"
+        "precipitationChance": 0,
+        "periodName": "Tonight"
       }
     },
     {
@@ -319,7 +319,7 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-16",
-        "temperature": 53,
+        "temperature": 54,
         "temperatureUnit": "F",
         "precipitationChance": 0,
         "periodName": "Wednesday"
@@ -341,7 +341,7 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-16",
-        "temperature": 53,
+        "temperature": 54,
         "temperatureUnit": "F",
         "precipitationChance": 0,
         "periodName": "Wednesday"
@@ -363,7 +363,7 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-16",
-        "temperature": 53,
+        "temperature": 54,
         "temperatureUnit": "F",
         "precipitationChance": 0,
         "periodName": "Wednesday"
@@ -385,7 +385,7 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-16",
-        "temperature": 53,
+        "temperature": 54,
         "temperatureUnit": "F",
         "precipitationChance": 0,
         "periodName": "Wednesday"
@@ -407,7 +407,7 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-16",
-        "temperature": 53,
+        "temperature": 54,
         "temperatureUnit": "F",
         "precipitationChance": 0,
         "periodName": "Wednesday"
@@ -429,7 +429,7 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-16",
-        "temperature": 53,
+        "temperature": 54,
         "temperatureUnit": "F",
         "precipitationChance": 0,
         "periodName": "Wednesday"
@@ -451,7 +451,7 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-16",
-        "temperature": 53,
+        "temperature": 54,
         "temperatureUnit": "F",
         "precipitationChance": 0,
         "periodName": "Wednesday"
@@ -473,7 +473,7 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-16",
-        "temperature": 53,
+        "temperature": 54,
         "temperatureUnit": "F",
         "precipitationChance": 0,
         "periodName": "Wednesday"
@@ -495,7 +495,7 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-16",
-        "temperature": 53,
+        "temperature": 54,
         "temperatureUnit": "F",
         "precipitationChance": 0,
         "periodName": "Wednesday"
@@ -517,7 +517,7 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-16",
-        "temperature": 53,
+        "temperature": 54,
         "temperatureUnit": "F",
         "precipitationChance": 0,
         "periodName": "Wednesday"
@@ -539,7 +539,7 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-16",
-        "temperature": 53,
+        "temperature": 54,
         "temperatureUnit": "F",
         "precipitationChance": 0,
         "periodName": "Wednesday"
@@ -563,7 +563,7 @@
         "forecastDate": "2026-12-16",
         "temperature": 34,
         "temperatureUnit": "F",
-        "precipitationChance": 4,
+        "precipitationChance": 2,
         "periodName": "Wednesday Night"
       }
     },
@@ -585,7 +585,7 @@
         "forecastDate": "2026-12-16",
         "temperature": 34,
         "temperatureUnit": "F",
-        "precipitationChance": 4,
+        "precipitationChance": 2,
         "periodName": "Wednesday Night"
       }
     },
@@ -605,9 +605,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-17",
-        "temperature": 54,
+        "temperature": 57,
         "temperatureUnit": "F",
-        "precipitationChance": 32,
+        "precipitationChance": 13,
         "periodName": "Thursday"
       }
     },
@@ -627,9 +627,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-17",
-        "temperature": 54,
+        "temperature": 57,
         "temperatureUnit": "F",
-        "precipitationChance": 32,
+        "precipitationChance": 13,
         "periodName": "Thursday"
       }
     },
@@ -649,9 +649,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-17",
-        "temperature": 54,
+        "temperature": 57,
         "temperatureUnit": "F",
-        "precipitationChance": 32,
+        "precipitationChance": 13,
         "periodName": "Thursday"
       }
     },
@@ -671,9 +671,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-17",
-        "temperature": 54,
+        "temperature": 57,
         "temperatureUnit": "F",
-        "precipitationChance": 32,
+        "precipitationChance": 13,
         "periodName": "Thursday"
       }
     },
@@ -693,9 +693,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-17",
-        "temperature": 54,
+        "temperature": 57,
         "temperatureUnit": "F",
-        "precipitationChance": 32,
+        "precipitationChance": 13,
         "periodName": "Thursday"
       }
     },
@@ -715,7 +715,7 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-17",
-        "temperature": 30,
+        "temperature": 29,
         "temperatureUnit": "F",
         "precipitationChance": 0,
         "periodName": "Thursday Night"
@@ -737,7 +737,7 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-17",
-        "temperature": 30,
+        "temperature": 29,
         "temperatureUnit": "F",
         "precipitationChance": 0,
         "periodName": "Thursday Night"
@@ -759,7 +759,7 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-17",
-        "temperature": 30,
+        "temperature": 29,
         "temperatureUnit": "F",
         "precipitationChance": 0,
         "periodName": "Thursday Night"
@@ -781,7 +781,7 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-18",
-        "temperature": 50,
+        "temperature": 53,
         "temperatureUnit": "F",
         "precipitationChance": 0,
         "periodName": "Friday"
@@ -803,7 +803,7 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-18",
-        "temperature": 50,
+        "temperature": 53,
         "temperatureUnit": "F",
         "precipitationChance": 0,
         "periodName": "Friday"
@@ -825,7 +825,7 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-18",
-        "temperature": 50,
+        "temperature": 53,
         "temperatureUnit": "F",
         "precipitationChance": 0,
         "periodName": "Friday"
@@ -847,7 +847,7 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-18",
-        "temperature": 50,
+        "temperature": 53,
         "temperatureUnit": "F",
         "precipitationChance": 0,
         "periodName": "Friday"
@@ -869,7 +869,7 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-18",
-        "temperature": 31,
+        "temperature": 28,
         "temperatureUnit": "F",
         "precipitationChance": 2,
         "periodName": "Friday Night"
@@ -891,9 +891,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-19",
-        "temperature": 49,
+        "temperature": 52,
         "temperatureUnit": "F",
-        "precipitationChance": 14,
+        "precipitationChance": 2,
         "periodName": "Saturday"
       }
     },
@@ -913,9 +913,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-19",
-        "temperature": 49,
+        "temperature": 52,
         "temperatureUnit": "F",
-        "precipitationChance": 14,
+        "precipitationChance": 2,
         "periodName": "Saturday"
       }
     },
@@ -935,9 +935,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-19",
-        "temperature": 49,
+        "temperature": 52,
         "temperatureUnit": "F",
-        "precipitationChance": 14,
+        "precipitationChance": 2,
         "periodName": "Saturday"
       }
     },
@@ -957,9 +957,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-19",
-        "temperature": 49,
+        "temperature": 52,
         "temperatureUnit": "F",
-        "precipitationChance": 14,
+        "precipitationChance": 2,
         "periodName": "Saturday"
       }
     },
@@ -979,9 +979,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-19",
-        "temperature": 49,
+        "temperature": 52,
         "temperatureUnit": "F",
-        "precipitationChance": 14,
+        "precipitationChance": 2,
         "periodName": "Saturday"
       }
     },
@@ -1001,9 +1001,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-20",
-        "temperature": 53,
+        "temperature": 56,
         "temperatureUnit": "F",
-        "precipitationChance": 6,
+        "precipitationChance": 0,
         "periodName": "Sunday"
       }
     },
@@ -1023,9 +1023,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-20",
-        "temperature": 53,
+        "temperature": 56,
         "temperatureUnit": "F",
-        "precipitationChance": 6,
+        "precipitationChance": 0,
         "periodName": "Sunday"
       }
     },
@@ -1045,9 +1045,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-20",
-        "temperature": 53,
+        "temperature": 56,
         "temperatureUnit": "F",
-        "precipitationChance": 6,
+        "precipitationChance": 0,
         "periodName": "Sunday"
       }
     },
@@ -1067,9 +1067,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-20",
-        "temperature": 53,
+        "temperature": 56,
         "temperatureUnit": "F",
-        "precipitationChance": 6,
+        "precipitationChance": 0,
         "periodName": "Sunday"
       }
     },
@@ -1089,9 +1089,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-21",
-        "temperature": 60,
+        "temperature": 61,
         "temperatureUnit": "F",
-        "precipitationChance": 0,
+        "precipitationChance": 1,
         "periodName": "Monday"
       }
     },
@@ -1111,9 +1111,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-21",
-        "temperature": 60,
+        "temperature": 61,
         "temperatureUnit": "F",
-        "precipitationChance": 0,
+        "precipitationChance": 1,
         "periodName": "Monday"
       }
     },
@@ -1133,9 +1133,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-21",
-        "temperature": 60,
+        "temperature": 61,
         "temperatureUnit": "F",
-        "precipitationChance": 0,
+        "precipitationChance": 1,
         "periodName": "Monday"
       }
     },
@@ -1152,7 +1152,14 @@
       "address": "2230 7th St., Tuscaloosa, AL, 35401",
       "description": "",
       "category": "Community",
-      "isVirtual": false
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-22",
+        "temperature": 66,
+        "temperatureUnit": "F",
+        "precipitationChance": 18,
+        "periodName": "Tuesday"
+      }
     },
     {
       "id": "library-10004307",
@@ -1167,7 +1174,14 @@
       "address": "1801 Jack Warner PKWY, Tuscaloosa, 35401",
       "description": "Join the Knit and Crochet Group at the Tuscaloosa Public Library for a cozy way to spend your Tuesday and Thursday lunch hour. All skill levels are welcome. Bring your current, share ideas, and enjoy good conversation with kindred spirits....",
       "category": "Library",
-      "isVirtual": false
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-22",
+        "temperature": 66,
+        "temperatureUnit": "F",
+        "precipitationChance": 18,
+        "periodName": "Tuesday"
+      }
     },
     {
       "id": "university-of-alabama-classes-dismissed-holiday-break-ua-offices-closed-2026-12-23",
