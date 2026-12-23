@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-22T17:57:49.281Z",
+  "updatedAt": "2026-12-23T17:53:33.918Z",
   "timezone": "America/Chicago",
   "weatherSource": "https://api.weather.gov/",
-  "weatherUpdatedAt": "2026-12-22T17:57:49.281Z",
+  "weatherUpdatedAt": "2026-12-23T17:53:33.917Z",
   "sources": [
     "University of Alabama",
     "Alabama Athletics",
@@ -13,98 +13,10 @@
     "YMCA of Tuscaloosa"
   ],
   "warnings": [
-    "Visit Tuscaloosa: https://visittuscaloosa.com/wp-json/kraken/v1/events-expanded?date_filter=true&start_date=2026-12-22&end_date=2027-01-21&per_page=50&page=1: HTTP 403. Retained 11 upcoming event(s) from the previous snapshot.",
-    "Tuscaloosa Public Library: https://www.tuscaloosa-library.org/wp-json/tribe/events/v1/events?start_date=2026-12-22&end_date=2027-01-21&per_page=50&page=1: HTTP 403. Retained 5 upcoming event(s) from the previous snapshot."
+    "Visit Tuscaloosa: https://visittuscaloosa.com/wp-json/kraken/v1/events-expanded?date_filter=true&start_date=2026-12-23&end_date=2027-01-22&per_page=50&page=1: HTTP 403. Retained 10 upcoming event(s) from the previous snapshot.",
+    "Tuscaloosa Public Library: https://www.tuscaloosa-library.org/wp-json/tribe/events/v1/events?start_date=2026-12-23&end_date=2027-01-22&per_page=50&page=1: HTTP 403. Retained 4 upcoming event(s) from the previous snapshot."
   ],
   "events": [
-    {
-      "id": "visit-19952_20261222",
-      "title": "Holidays on the Plaza 2026 – Ice Skating",
-      "source": "Visit Tuscaloosa",
-      "sourceUrl": "https://visittuscaloosa.com/event/holidays-on-the-plaza-2026-ice-skating/",
-      "start": "2026-12-22T00:00:00-06:00",
-      "end": "2026-12-23T00:00:00-06:00",
-      "allDay": true,
-      "timeStatus": "unknown",
-      "venue": "",
-      "address": "2230 7th St., Tuscaloosa, AL, 35401",
-      "description": "",
-      "category": "Community",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-12-22",
-        "temperature": 63,
-        "temperatureUnit": "F",
-        "precipitationChance": 29,
-        "periodName": "Today"
-      }
-    },
-    {
-      "id": "university-of-alabama-pum-vculvke-enliketv-tate-the-home-of-our-ancestors-exhibit-2026-12-22-moundville-archaeological-p",
-      "title": "‘Pum vculvke enliketv tate’: “The Home of Our Ancestors” Exhibit",
-      "source": "University of Alabama",
-      "sourceUrl": "https://calendar.ua.edu/event/pum-vculvke-enliketv-tate-the-home-of-our-ancestors-exhibit",
-      "start": "2026-12-22T09:00:00-06:00",
-      "end": "2026-12-22T17:00:00-06:00",
-      "allDay": false,
-      "timeStatus": "confirmed",
-      "venue": "Moundville Archaeological Park",
-      "address": "634 Mound State Parkway, Moundville, AL 35474-6413",
-      "description": "Moundville Archaeological Park is thrilled to announce the opening of a new exhibition, ‘Pum vculvke enliketv tate’: “The Home of Our Ancestors”, co-curated by Jake Tiger of the Seminole Nation of Oklahoma. The exhibition makes a powerful...",
-      "category": "Campus",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-12-22",
-        "temperature": 63,
-        "temperatureUnit": "F",
-        "precipitationChance": 29,
-        "periodName": "Today"
-      }
-    },
-    {
-      "id": "library-10004307",
-      "title": "Community Knit/Crochet Group",
-      "source": "Tuscaloosa Public Library",
-      "sourceUrl": "https://www.tuscaloosa-library.org/event/community-knit-crochet-group-43/2026-12-22/",
-      "start": "2026-12-22T11:00:00-06:00",
-      "end": "2026-12-22T14:00:00-06:00",
-      "allDay": false,
-      "timeStatus": "confirmed",
-      "venue": "Main Library – First Floor",
-      "address": "1801 Jack Warner PKWY, Tuscaloosa, 35401",
-      "description": "Join the Knit and Crochet Group at the Tuscaloosa Public Library for a cozy way to spend your Tuesday and Thursday lunch hour. All skill levels are welcome. Bring your current, share ideas, and enjoy good conversation with kindred spirits....",
-      "category": "Library",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-12-22",
-        "temperature": 63,
-        "temperatureUnit": "F",
-        "precipitationChance": 29,
-        "periodName": "Today"
-      }
-    },
-    {
-      "id": "university-of-alabama-classes-dismissed-holiday-break-ua-offices-closed-2026-12-23",
-      "title": "Classes Dismissed - Holiday Break (UA offices closed)",
-      "source": "University of Alabama",
-      "sourceUrl": "https://calendar.ua.edu/event/classes_dismissed_-_holiday_break_ua_offices_closed",
-      "start": "2026-12-23T00:00:00-05:00",
-      "end": "2026-12-23T00:00:00-05:00",
-      "allDay": true,
-      "timeStatus": "confirmed",
-      "venue": "",
-      "address": "",
-      "description": "University of Alabama event listed on the campus calendar.",
-      "category": "Campus",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-12-23",
-        "temperature": 69,
-        "temperatureUnit": "F",
-        "precipitationChance": 98,
-        "periodName": "Wednesday"
-      }
-    },
     {
       "id": "visit-19952_20261223",
       "title": "Holidays on the Plaza 2026 – Ice Skating",
@@ -121,10 +33,32 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-23",
-        "temperature": 69,
+        "temperature": 70,
         "temperatureUnit": "F",
-        "precipitationChance": 98,
-        "periodName": "Wednesday"
+        "precipitationChance": 99,
+        "periodName": "Today"
+      }
+    },
+    {
+      "id": "university-of-alabama-pum-vculvke-enliketv-tate-the-home-of-our-ancestors-exhibit-2026-12-23-moundville-archaeological-p",
+      "title": "‘Pum vculvke enliketv tate’: “The Home of Our Ancestors” Exhibit",
+      "source": "University of Alabama",
+      "sourceUrl": "https://calendar.ua.edu/event/pum-vculvke-enliketv-tate-the-home-of-our-ancestors-exhibit",
+      "start": "2026-12-23T09:00:00-06:00",
+      "end": "2026-12-23T17:00:00-06:00",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "Moundville Archaeological Park",
+      "address": "634 Mound State Parkway, Moundville, AL 35474-6413",
+      "description": "Moundville Archaeological Park is thrilled to announce the opening of a new exhibition, ‘Pum vculvke enliketv tate’: “The Home of Our Ancestors”, co-curated by Jake Tiger of the Seminole Nation of Oklahoma. The exhibition makes a powerful...",
+      "category": "Campus",
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-23",
+        "temperature": 70,
+        "temperatureUnit": "F",
+        "precipitationChance": 99,
+        "periodName": "Today"
       }
     },
     {
@@ -143,10 +77,10 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-23",
-        "temperature": 69,
+        "temperature": 70,
         "temperatureUnit": "F",
-        "precipitationChance": 98,
-        "periodName": "Wednesday"
+        "precipitationChance": 99,
+        "periodName": "Today"
       }
     },
     {
@@ -165,10 +99,10 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-23",
-        "temperature": 69,
+        "temperature": 70,
         "temperatureUnit": "F",
-        "precipitationChance": 98,
-        "periodName": "Wednesday"
+        "precipitationChance": 99,
+        "periodName": "Today"
       }
     },
     {
@@ -187,10 +121,10 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-23",
-        "temperature": 69,
+        "temperature": 70,
         "temperatureUnit": "F",
-        "precipitationChance": 98,
-        "periodName": "Wednesday"
+        "precipitationChance": 99,
+        "periodName": "Today"
       }
     },
     {
@@ -209,10 +143,10 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-23",
-        "temperature": 32,
+        "temperature": 31,
         "temperatureUnit": "F",
-        "precipitationChance": 12,
-        "periodName": "Wednesday Night"
+        "precipitationChance": 9,
+        "periodName": "Tonight"
       }
     },
     {
@@ -233,7 +167,7 @@
         "forecastDate": "2026-12-24",
         "temperature": 43,
         "temperatureUnit": "F",
-        "precipitationChance": 10,
+        "precipitationChance": 9,
         "periodName": "Thursday"
       }
     },
@@ -255,7 +189,7 @@
         "forecastDate": "2026-12-24",
         "temperature": 43,
         "temperatureUnit": "F",
-        "precipitationChance": 10,
+        "precipitationChance": 9,
         "periodName": "Thursday"
       }
     },
@@ -277,7 +211,7 @@
         "forecastDate": "2026-12-24",
         "temperature": 43,
         "temperatureUnit": "F",
-        "precipitationChance": 10,
+        "precipitationChance": 9,
         "periodName": "Thursday"
       }
     },
@@ -297,7 +231,7 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-25",
-        "temperature": 52,
+        "temperature": 50,
         "temperatureUnit": "F",
         "precipitationChance": 0,
         "periodName": "Christmas Day"
@@ -319,9 +253,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-26",
-        "temperature": 58,
+        "temperature": 56,
         "temperatureUnit": "F",
-        "precipitationChance": 3,
+        "precipitationChance": 1,
         "periodName": "Saturday"
       }
     },
@@ -341,9 +275,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-26",
-        "temperature": 58,
+        "temperature": 56,
         "temperatureUnit": "F",
-        "precipitationChance": 3,
+        "precipitationChance": 1,
         "periodName": "Saturday"
       }
     },
@@ -363,9 +297,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-26",
-        "temperature": 58,
+        "temperature": 56,
         "temperatureUnit": "F",
-        "precipitationChance": 3,
+        "precipitationChance": 1,
         "periodName": "Saturday"
       }
     },
@@ -385,9 +319,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-27",
-        "temperature": 56,
+        "temperature": 55,
         "temperatureUnit": "F",
-        "precipitationChance": 19,
+        "precipitationChance": 48,
         "periodName": "Sunday"
       }
     },
@@ -407,9 +341,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-28",
-        "temperature": 56,
+        "temperature": 55,
         "temperatureUnit": "F",
-        "precipitationChance": 5,
+        "precipitationChance": 1,
         "periodName": "Monday"
       }
     },
@@ -429,9 +363,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-28",
-        "temperature": 32,
+        "temperature": 29,
         "temperatureUnit": "F",
-        "precipitationChance": 14,
+        "precipitationChance": 6,
         "periodName": "Monday Night"
       }
     },
@@ -448,7 +382,14 @@
       "address": "Tuscaloosa, AL",
       "description": "Alabama Men's Basketball in Tuscaloosa. See the official schedule for event details; end time is estimated.",
       "category": "Sports",
-      "isVirtual": false
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-29",
+        "temperature": 29,
+        "temperatureUnit": "F",
+        "precipitationChance": 1,
+        "periodName": "Tuesday Night"
+      }
     },
     {
       "id": "alabama-athletics-womens-basketball-21967",
