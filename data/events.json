@@ -150,28 +150,6 @@
       }
     },
     {
-      "id": "visit-19952_20261224",
-      "title": "Holidays on the Plaza 2026 – Ice Skating",
-      "source": "Visit Tuscaloosa",
-      "sourceUrl": "https://visittuscaloosa.com/event/holidays-on-the-plaza-2026-ice-skating/",
-      "start": "2026-12-24T00:00:00-06:00",
-      "end": "2026-12-25T00:00:00-06:00",
-      "allDay": true,
-      "timeStatus": "unknown",
-      "venue": "",
-      "address": "2230 7th St., Tuscaloosa, AL, 35401",
-      "description": "",
-      "category": "Community",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-12-24",
-        "temperature": 43,
-        "temperatureUnit": "F",
-        "precipitationChance": 9,
-        "periodName": "Thursday"
-      }
-    },
-    {
       "id": "library-10004308",
       "title": "Community Knit/Crochet Group",
       "source": "Tuscaloosa Public Library",
@@ -216,28 +194,6 @@
       }
     },
     {
-      "id": "visit-19952_20261225",
-      "title": "Holidays on the Plaza 2026 – Ice Skating",
-      "source": "Visit Tuscaloosa",
-      "sourceUrl": "https://visittuscaloosa.com/event/holidays-on-the-plaza-2026-ice-skating/",
-      "start": "2026-12-25T00:00:00-06:00",
-      "end": "2026-12-26T00:00:00-06:00",
-      "allDay": true,
-      "timeStatus": "unknown",
-      "venue": "",
-      "address": "2230 7th St., Tuscaloosa, AL, 35401",
-      "description": "",
-      "category": "Community",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-12-25",
-        "temperature": 50,
-        "temperatureUnit": "F",
-        "precipitationChance": 0,
-        "periodName": "Christmas Day"
-      }
-    },
-    {
       "id": "visit-19952_20261226",
       "title": "Holidays on the Plaza 2026 – Ice Skating",
       "source": "Visit Tuscaloosa",
@@ -248,50 +204,6 @@
       "timeStatus": "unknown",
       "venue": "",
       "address": "2230 7th St., Tuscaloosa, AL, 35401",
-      "description": "",
-      "category": "Community",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-12-26",
-        "temperature": 56,
-        "temperatureUnit": "F",
-        "precipitationChance": 1,
-        "periodName": "Saturday"
-      }
-    },
-    {
-      "id": "visit-14823_20261226",
-      "title": "Tuscaloosa Farmers Market – Every Saturday",
-      "source": "Visit Tuscaloosa",
-      "sourceUrl": "https://visittuscaloosa.com/event/tuscaloosa-farmers-market/",
-      "start": "2026-12-26T07:00:00-06:00",
-      "end": "2026-12-26T12:00:00-06:00",
-      "allDay": false,
-      "timeStatus": "confirmed",
-      "venue": "",
-      "address": "",
-      "description": "",
-      "category": "Community",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-12-26",
-        "temperature": 56,
-        "temperatureUnit": "F",
-        "precipitationChance": 1,
-        "periodName": "Saturday"
-      }
-    },
-    {
-      "id": "visit-18935_20261226",
-      "title": "Kentuck Open Studio: Clay",
-      "source": "Visit Tuscaloosa",
-      "sourceUrl": "https://visittuscaloosa.com/event/kentuck-open-studio-clay/",
-      "start": "2026-12-26T10:00:00-06:00",
-      "end": "2026-12-26T13:00:00-06:00",
-      "allDay": false,
-      "timeStatus": "confirmed",
-      "venue": "",
-      "address": "503 Main Ave., Northport, AL, 35476",
       "description": "",
       "category": "Community",
       "isVirtual": false,

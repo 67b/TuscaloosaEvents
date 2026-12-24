@@ -34,3 +34,35 @@ test("verified holiday listings survive fresh, cached and empty source results",
     assert.match(createIcs(parade), /DTSTART:20261208T003000Z/);
   }
 });
+
+test("verified holiday closures stay excluded from fresh and cached source results", async () => {
+  const excluded = [
+    "visit-19952_20261224",
+    "visit-19952_20261225",
+    "visit-14823_20261226",
+    "visit-18935_20261226"
+  ];
+  const retained = [
+    ["visit-19952_20261226", "2026-12-26"],
+    ["visit-19952_20261227", "2026-12-27"],
+    ["visit-14823_20270102", "2027-01-02"],
+    ["visit-18935_20270102", "2027-01-02"],
+    ["other-event_20261226", "2026-12-26"]
+  ];
+  const rows = [
+    ...excluded.map(id => [id, id.slice(-8).replace(/(\d{4})(\d{2})(\d{2})/, "$1-$2-$3")]),
+    ...retained
+  ].map(([id, day]) => ({ ...base, id, start: day + "T10:00:00-06:00" }));
+  const warnings = [];
+  const refresh = createSourceRefresher(rows, warnings, new Date("2026-12-23T00:00:00-06:00"));
+  const fresh = await refresh(base.source, async () => rows);
+  const cached = await refresh(base.source, async () => { throw new Error("HTTP 403"); });
+  assert.deepEqual(fresh, rows);
+  assert.deepEqual(cached, rows);
+  assert.equal(warnings.length, 1);
+  for (const imported of [fresh, cached]) {
+    const ids = new Set(applyCuratedEvents(imported).map(({ id }) => id));
+    for (const id of excluded) assert.ok(!ids.has(id), id);
+    for (const [id] of retained) assert.ok(ids.has(id), id);
+  }
+});
