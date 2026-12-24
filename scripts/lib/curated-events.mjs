@@ -29,10 +29,20 @@ const curatedEvents = [
   }
 ];
 
+// Organizer-confirmed closures, scoped to individual upstream occurrences.
+const excludedOccurrenceIds = new Set([
+  // City rink calendar: closed Christmas Eve and Christmas Day.
+  "visit-19952_20261224",
+  "visit-19952_20261225",
+  // Market's annual holiday closure and Kentuck's posted holiday hours.
+  "visit-14823_20261226",
+  "visit-18935_20261226"
+]);
+
 // Replace by the upstream occurrence ID rather than by time, which is the
 // field being corrected. Applying this after source retrieval handles both
 // fresh rows and cached rows, or a source that omitted the listing entirely.
 export function applyCuratedEvents(events) {
   const curatedIds = new Set(curatedEvents.map(({ id }) => id));
-  return [...events.filter(({ id }) => !curatedIds.has(id)), ...curatedEvents];
+  return [...events.filter(({ id }) => !curatedIds.has(id) && !excludedOccurrenceIds.has(id)), ...curatedEvents];
 }
