@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-24T17:42:47.936Z",
+  "updatedAt": "2026-12-25T17:43:51.367Z",
   "timezone": "America/Chicago",
   "weatherSource": "https://api.weather.gov/",
-  "weatherUpdatedAt": "2026-12-24T17:42:47.936Z",
+  "weatherUpdatedAt": "2026-12-25T17:43:51.367Z",
   "sources": [
     "University of Alabama",
     "Alabama Athletics",
@@ -13,76 +13,11 @@
     "YMCA of Tuscaloosa"
   ],
   "warnings": [
-    "Visit Tuscaloosa: https://visittuscaloosa.com/wp-json/kraken/v1/events-expanded?date_filter=true&start_date=2026-12-24&end_date=2027-01-23&per_page=50&page=1: HTTP 403. Retained 4 upcoming event(s) from the previous snapshot.",
-    "Tuscaloosa Public Library: https://www.tuscaloosa-library.org/wp-json/tribe/events/v1/events?start_date=2026-12-24&end_date=2027-01-23&per_page=50&page=1: HTTP 403. Retained 1 upcoming event(s) from the previous snapshot."
+    "Visit Tuscaloosa: https://visittuscaloosa.com/wp-json/kraken/v1/events-expanded?date_filter=true&start_date=2026-12-25&end_date=2027-01-24&per_page=50&page=1: HTTP 403. Retained 3 upcoming event(s) from the previous snapshot.",
+    "Tuscaloosa Public Library: https://www.tuscaloosa-library.org/wp-json/tribe/events/v1/events?start_date=2026-12-25&end_date=2027-01-24&per_page=50&page=1: HTTP 403. Retained 0 upcoming event(s) from the previous snapshot.",
+    "University of Alabama: https://calendar.ua.edu/: The operation was aborted due to timeout. Retained 25 upcoming event(s) from the previous snapshot."
   ],
   "events": [
-    {
-      "id": "university-of-alabama-pum-vculvke-enliketv-tate-the-home-of-our-ancestors-exhibit-2026-12-24-moundville-archaeological-p",
-      "title": "‘Pum vculvke enliketv tate’: “The Home of Our Ancestors” Exhibit",
-      "source": "University of Alabama",
-      "sourceUrl": "https://calendar.ua.edu/event/pum-vculvke-enliketv-tate-the-home-of-our-ancestors-exhibit",
-      "start": "2026-12-24T09:00:00-06:00",
-      "end": "2026-12-24T17:00:00-06:00",
-      "allDay": false,
-      "timeStatus": "confirmed",
-      "venue": "Moundville Archaeological Park",
-      "address": "634 Mound State Parkway, Moundville, AL 35474-6413",
-      "description": "Moundville Archaeological Park is thrilled to announce the opening of a new exhibition, ‘Pum vculvke enliketv tate’: “The Home of Our Ancestors”, co-curated by Jake Tiger of the Seminole Nation of Oklahoma. The exhibition makes a powerful...",
-      "category": "Campus",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-12-24",
-        "temperature": 44,
-        "temperatureUnit": "F",
-        "precipitationChance": 10,
-        "periodName": "Today"
-      }
-    },
-    {
-      "id": "library-10004308",
-      "title": "Community Knit/Crochet Group",
-      "source": "Tuscaloosa Public Library",
-      "sourceUrl": "https://www.tuscaloosa-library.org/event/community-knit-crochet-group-43/2026-12-24/",
-      "start": "2026-12-24T11:00:00-06:00",
-      "end": "2026-12-24T14:00:00-06:00",
-      "allDay": false,
-      "timeStatus": "confirmed",
-      "venue": "Main Library – First Floor",
-      "address": "1801 Jack Warner PKWY, Tuscaloosa, 35401",
-      "description": "Join the Knit and Crochet Group at the Tuscaloosa Public Library for a cozy way to spend your Tuesday and Thursday lunch hour. All skill levels are welcome. Bring your current, share ideas, and enjoy good conversation with kindred spirits....",
-      "category": "Library",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-12-24",
-        "temperature": 44,
-        "temperatureUnit": "F",
-        "precipitationChance": 10,
-        "periodName": "Today"
-      }
-    },
-    {
-      "id": "visit-18935_20261224",
-      "title": "Kentuck Open Studio: Clay",
-      "source": "Visit Tuscaloosa",
-      "sourceUrl": "https://visittuscaloosa.com/event/kentuck-open-studio-clay/",
-      "start": "2026-12-24T17:00:00-06:00",
-      "end": "2026-12-24T20:00:00-06:00",
-      "allDay": false,
-      "timeStatus": "confirmed",
-      "venue": "",
-      "address": "503 Main Ave., Northport, AL, 35476",
-      "description": "",
-      "category": "Community",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-12-24",
-        "temperature": 44,
-        "temperatureUnit": "F",
-        "precipitationChance": 10,
-        "periodName": "Today"
-      }
-    },
     {
       "id": "visit-19952_20261226",
       "title": "Holidays on the Plaza 2026 – Ice Skating",
@@ -99,7 +34,7 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-26",
-        "temperature": 57,
+        "temperature": 56,
         "temperatureUnit": "F",
         "precipitationChance": 0,
         "periodName": "Saturday"
@@ -123,7 +58,7 @@
         "forecastDate": "2026-12-27",
         "temperature": 56,
         "temperatureUnit": "F",
-        "precipitationChance": 41,
+        "precipitationChance": 10,
         "periodName": "Sunday"
       }
     },
@@ -143,9 +78,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-28",
-        "temperature": 56,
+        "temperature": 55,
         "temperatureUnit": "F",
-        "precipitationChance": 1,
+        "precipitationChance": 0,
         "periodName": "Monday"
       }
     },
@@ -167,7 +102,7 @@
         "forecastDate": "2026-12-28",
         "temperature": 29,
         "temperatureUnit": "F",
-        "precipitationChance": 2,
+        "precipitationChance": 4,
         "periodName": "Monday Night"
       }
     },
@@ -249,7 +184,7 @@
       "timeStatus": "confirmed",
       "venue": "Riverchase United Methodist Church",
       "address": "1953 Old Montgomery Highway, Hoover",
-      "description": "Join us for our free public programs — and bring a friend! Beyond Human Limits: The Power and Peril of AI Grab a cup and join a lively morning conversation about where artificial intelligence is taking us — and what to watch for along the...",
+      "description": "Join us for our free public programs — and bring a friend! Beyond Human Limits: The Power and Peril of AI Grab a cup and join a lively morning conversation about where artificial intelligence is taking us — and what to watch for along the....",
       "category": "Campus",
       "isVirtual": false
     },
@@ -519,7 +454,7 @@
       "timeStatus": "confirmed",
       "venue": "The University of Alabama Student Center",
       "address": "751 CAMPUS DRIVE WEST, TUSCALOOSA , AL 35401",
-      "description": "Join us for International Coffee Hour, a vibrant gathering where friends from around the world come together over a shared love of coffee, tea, and snacks from different parts of the world. Everyone is welcome to share, learn, and connect...",
+      "description": "Join us for International Coffee Hour, a vibrant gathering where friends from around the world come together over a shared love of coffee, tea, and snacks from different parts of the world. Everyone is welcome to share, learn, and connect....",
       "category": "Campus",
       "isVirtual": false
     },
@@ -1029,7 +964,7 @@
       "timeStatus": "confirmed",
       "venue": "Student Center room 3108",
       "address": "",
-      "description": "Blue button is a training open to anyone on campus interested in providing peer support. Participants will receive an overview of local and on-campus mental health and crisis resources that are available to our students. Participants will...",
+      "description": "Blue button is a training open to anyone on campus interested in providing peer support. Participants will receive an overview of local and on-campus mental health and crisis resources that are available to our students. Participants will....",
       "category": "Campus",
       "isVirtual": false
     },
@@ -1584,7 +1519,7 @@
       "timeStatus": "confirmed",
       "venue": "Student Center room 3700- Forum",
       "address": "",
-      "description": "Blue button is a training open to anyone on campus interested in providing peer support. Participants will receive an overview of local and on-campus mental health and crisis resources that are available to our students. Participants will...",
+      "description": "Blue button is a training open to anyone on campus interested in providing peer support. Participants will receive an overview of local and on-campus mental health and crisis resources that are available to our students. Participants will....",
       "category": "Campus",
       "isVirtual": false
     },
