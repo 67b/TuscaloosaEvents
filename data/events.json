@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-25T17:43:51.367Z",
+  "updatedAt": "2026-12-26T16:50:50.371Z",
   "timezone": "America/Chicago",
   "weatherSource": "https://api.weather.gov/",
-  "weatherUpdatedAt": "2026-12-25T17:43:51.367Z",
+  "weatherUpdatedAt": "2026-12-26T16:50:50.371Z",
   "sources": [
     "University of Alabama",
     "Alabama Athletics",
@@ -13,9 +13,8 @@
     "YMCA of Tuscaloosa"
   ],
   "warnings": [
-    "Visit Tuscaloosa: https://visittuscaloosa.com/wp-json/kraken/v1/events-expanded?date_filter=true&start_date=2026-12-25&end_date=2027-01-24&per_page=50&page=1: HTTP 403. Retained 3 upcoming event(s) from the previous snapshot.",
-    "Tuscaloosa Public Library: https://www.tuscaloosa-library.org/wp-json/tribe/events/v1/events?start_date=2026-12-25&end_date=2027-01-24&per_page=50&page=1: HTTP 403. Retained 0 upcoming event(s) from the previous snapshot.",
-    "University of Alabama: https://calendar.ua.edu/: The operation was aborted due to timeout. Retained 25 upcoming event(s) from the previous snapshot."
+    "Visit Tuscaloosa: https://visittuscaloosa.com/wp-json/kraken/v1/events-expanded?date_filter=true&start_date=2026-12-26&end_date=2027-01-25&per_page=50&page=1: HTTP 403. Retained 3 upcoming event(s) from the previous snapshot.",
+    "Tuscaloosa Public Library: https://www.tuscaloosa-library.org/wp-json/tribe/events/v1/events?start_date=2026-12-26&end_date=2027-01-25&per_page=50&page=1: HTTP 403. Retained 0 upcoming event(s) from the previous snapshot."
   ],
   "events": [
     {
@@ -37,7 +36,29 @@
         "temperature": 56,
         "temperatureUnit": "F",
         "precipitationChance": 0,
-        "periodName": "Saturday"
+        "periodName": "Today"
+      }
+    },
+    {
+      "id": "university-of-alabama-pum-vculvke-enliketv-tate-the-home-of-our-ancestors-exhibit-2026-12-26-moundville-archaeological-p",
+      "title": "‘Pum vculvke enliketv tate’: “The Home of Our Ancestors” Exhibit",
+      "source": "University of Alabama",
+      "sourceUrl": "https://calendar.ua.edu/event/pum-vculvke-enliketv-tate-the-home-of-our-ancestors-exhibit",
+      "start": "2026-12-26T09:00:00-06:00",
+      "end": "2026-12-26T17:00:00-06:00",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "Moundville Archaeological Park",
+      "address": "634 Mound State Parkway, Moundville, AL 35474-6413",
+      "description": "Moundville Archaeological Park is thrilled to announce the opening of a new exhibition, ‘Pum vculvke enliketv tate’: “The Home of Our Ancestors”, co-curated by Jake Tiger of the Seminole Nation of Oklahoma. The exhibition makes a powerful...",
+      "category": "Campus",
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-26",
+        "temperature": 56,
+        "temperatureUnit": "F",
+        "precipitationChance": 0,
+        "periodName": "Today"
       }
     },
     {
@@ -56,9 +77,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-27",
-        "temperature": 56,
+        "temperature": 55,
         "temperatureUnit": "F",
-        "precipitationChance": 10,
+        "precipitationChance": 43,
         "periodName": "Sunday"
       }
     },
@@ -78,7 +99,7 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-28",
-        "temperature": 55,
+        "temperature": 56,
         "temperatureUnit": "F",
         "precipitationChance": 0,
         "periodName": "Monday"
@@ -100,9 +121,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-28",
-        "temperature": 29,
+        "temperature": 28,
         "temperatureUnit": "F",
-        "precipitationChance": 4,
+        "precipitationChance": 0,
         "periodName": "Monday Night"
       }
     },
@@ -122,7 +143,7 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-29",
-        "temperature": 26,
+        "temperature": 28,
         "temperatureUnit": "F",
         "precipitationChance": 0,
         "periodName": "Tuesday Night"
@@ -184,7 +205,7 @@
       "timeStatus": "confirmed",
       "venue": "Riverchase United Methodist Church",
       "address": "1953 Old Montgomery Highway, Hoover",
-      "description": "Join us for our free public programs — and bring a friend! Beyond Human Limits: The Power and Peril of AI Grab a cup and join a lively morning conversation about where artificial intelligence is taking us — and what to watch for along the....",
+      "description": "Join us for our free public programs — and bring a friend! Beyond Human Limits: The Power and Peril of AI Grab a cup and join a lively morning conversation about where artificial intelligence is taking us — and what to watch for along the...",
       "category": "Campus",
       "isVirtual": false
     },
@@ -339,6 +360,21 @@
       "isVirtual": false
     },
     {
+      "id": "university-of-alabama-united-way-success-by-6-book-drive-2027-01-11-donation-boxes-outside-of-the-sga-office",
+      "title": "United Way Success by 6 Book Drive",
+      "source": "University of Alabama",
+      "sourceUrl": "https://calendar.ua.edu/event/united-way-success-by-6-book-drive",
+      "start": "2027-01-11T08:00:00-06:00",
+      "end": "2027-01-11T17:00:00-06:00",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "Donation Boxes: Outside of the SGA Office",
+      "address": "751 Campus W Dr, Tuscaloosa, AL, Tuscaloosa, AL",
+      "description": "In continuation of the United Way Campaign, SGA is participating in the United Way 'Success by 6 Book Drive' in Partnership with NPHC, APA, IFC, and UGC! We are collecting new or gently used books for the Dolly Parton Imagination Library....",
+      "category": "Campus",
+      "isVirtual": false
+    },
+    {
       "id": "alabama-athletics-mens-basketball-21894",
       "title": "Alabama Men's Basketball: Ole Miss",
       "source": "Alabama Athletics",
@@ -454,7 +490,7 @@
       "timeStatus": "confirmed",
       "venue": "The University of Alabama Student Center",
       "address": "751 CAMPUS DRIVE WEST, TUSCALOOSA , AL 35401",
-      "description": "Join us for International Coffee Hour, a vibrant gathering where friends from around the world come together over a shared love of coffee, tea, and snacks from different parts of the world. Everyone is welcome to share, learn, and connect....",
+      "description": "Join us for International Coffee Hour, a vibrant gathering where friends from around the world come together over a shared love of coffee, tea, and snacks from different parts of the world. Everyone is welcome to share, learn, and connect...",
       "category": "Campus",
       "isVirtual": false
     },
@@ -964,7 +1000,7 @@
       "timeStatus": "confirmed",
       "venue": "Student Center room 3108",
       "address": "",
-      "description": "Blue button is a training open to anyone on campus interested in providing peer support. Participants will receive an overview of local and on-campus mental health and crisis resources that are available to our students. Participants will....",
+      "description": "Blue button is a training open to anyone on campus interested in providing peer support. Participants will receive an overview of local and on-campus mental health and crisis resources that are available to our students. Participants will...",
       "category": "Campus",
       "isVirtual": false
     },
@@ -1519,7 +1555,7 @@
       "timeStatus": "confirmed",
       "venue": "Student Center room 3700- Forum",
       "address": "",
-      "description": "Blue button is a training open to anyone on campus interested in providing peer support. Participants will receive an overview of local and on-campus mental health and crisis resources that are available to our students. Participants will....",
+      "description": "Blue button is a training open to anyone on campus interested in providing peer support. Participants will receive an overview of local and on-campus mental health and crisis resources that are available to our students. Participants will...",
       "category": "Campus",
       "isVirtual": false
     },
