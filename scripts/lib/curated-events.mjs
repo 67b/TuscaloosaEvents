@@ -2,7 +2,41 @@
 // the same Central Time cutoff as the upstream listings in fetch-events.mjs.
 export const YMCA = "YMCA of Tuscaloosa";
 
+// Final week of the city rink's 2026–27 seasonal calendar.
+const skatingDates = [
+  ["2026-12-29", "10:00", "21:00", 12],
+  ["2026-12-30", "10:00", "21:00", 15],
+  ["2026-12-31", "10:00", "18:00", 15],
+  ["2027-01-01", "10:00", "22:00", 15],
+  ["2027-01-02", "10:00", "22:00", 15],
+  ["2027-01-03", "13:00", "20:00", 10]
+];
+
 const curatedEvents = [
+  ...skatingDates.map(([date, opens, closes, price]) => ({
+    id: `visit-19952_${date.replaceAll("-", "")}`,
+    title: "Holidays on the Plaza 2026 – Ice Skating",
+    source: "Visit Tuscaloosa",
+    sourceUrl: "https://liveplaytuscaloosa.com/city-events/holidays-on-the-plaza/",
+    start: `${date}T${opens}:00-06:00`,
+    end: `${date}T${closes}:00-06:00`,
+    venue: "Government Plaza",
+    address: "Almon Avenue, Tuscaloosa, AL",
+    description: `$${price} per skater, including skate rental. Pay on site (cashless). Adult supervision required; check the organizer for weather closures.`,
+    category: "Community"
+  })),
+  {
+    id: "visit-14823_20270102",
+    title: "Tuscaloosa Farmers Market",
+    source: "Visit Tuscaloosa",
+    sourceUrl: "https://www.tuscaloosafarmersmarket.com/",
+    start: "2027-01-02T07:00:00-06:00",
+    end: "2027-01-02T12:00:00-06:00",
+    venue: "Tuscaloosa River Market",
+    address: "1900 Jack Warner Parkway, Tuscaloosa, AL 35401",
+    description: "The Saturday market reopens after the holiday closure. Free admission and parking; held inside, rain or shine.",
+    category: "Community"
+  },
   {
     id: "visit-19835_20261207",
     title: "50th Annual West Alabama Christmas Parade",
