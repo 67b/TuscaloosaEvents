@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-27T17:22:22.609Z",
+  "updatedAt": "2026-12-28T21:29:02.620Z",
   "timezone": "America/Chicago",
   "weatherSource": "https://api.weather.gov/",
-  "weatherUpdatedAt": "2026-12-27T17:22:22.609Z",
+  "weatherUpdatedAt": "2026-12-28T21:29:02.620Z",
   "sources": [
     "University of Alabama",
     "Alabama Athletics",
@@ -13,32 +13,10 @@
     "YMCA of Tuscaloosa"
   ],
   "warnings": [
-    "Visit Tuscaloosa: https://visittuscaloosa.com/wp-json/kraken/v1/events-expanded?date_filter=true&start_date=2026-12-27&end_date=2027-01-26&per_page=50&page=1: HTTP 403. Retained 2 upcoming event(s) from the previous snapshot.",
-    "Tuscaloosa Public Library: https://www.tuscaloosa-library.org/wp-json/tribe/events/v1/events?start_date=2026-12-27&end_date=2027-01-26&per_page=50&page=1: HTTP 403. Retained 0 upcoming event(s) from the previous snapshot."
+    "Visit Tuscaloosa: https://visittuscaloosa.com/wp-json/kraken/v1/events-expanded?date_filter=true&start_date=2026-12-28&end_date=2027-01-27&per_page=50&page=1: HTTP 403. Retained 8 upcoming event(s) from the previous snapshot.",
+    "Tuscaloosa Public Library: https://www.tuscaloosa-library.org/wp-json/tribe/events/v1/events?start_date=2026-12-28&end_date=2027-01-27&per_page=50&page=1: HTTP 403. Retained 0 upcoming event(s) from the previous snapshot."
   ],
   "events": [
-    {
-      "id": "visit-19952_20261227",
-      "title": "Holidays on the Plaza 2026 – Ice Skating",
-      "source": "Visit Tuscaloosa",
-      "sourceUrl": "https://visittuscaloosa.com/event/holidays-on-the-plaza-2026-ice-skating/",
-      "start": "2026-12-27T00:00:00-06:00",
-      "end": "2026-12-28T00:00:00-06:00",
-      "allDay": true,
-      "timeStatus": "unknown",
-      "venue": "",
-      "address": "2230 7th St., Tuscaloosa, AL, 35401",
-      "description": "",
-      "category": "Community",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-12-27",
-        "temperature": 54,
-        "temperatureUnit": "F",
-        "precipitationChance": 15,
-        "periodName": "Today"
-      }
-    },
     {
       "id": "visit-19952_20261228",
       "title": "Holidays on the Plaza 2026 – Ice Skating",
@@ -55,10 +33,10 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-28",
-        "temperature": 55,
+        "temperature": 56,
         "temperatureUnit": "F",
         "precipitationChance": 0,
-        "periodName": "Monday"
+        "periodName": "This Afternoon"
       }
     },
     {
@@ -77,10 +55,10 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-28",
-        "temperature": 31,
+        "temperature": 29,
         "temperatureUnit": "F",
         "precipitationChance": 0,
-        "periodName": "Monday Night"
+        "periodName": "Tonight"
       }
     },
     {
@@ -96,7 +74,14 @@
       "address": "Almon Avenue, Tuscaloosa, AL",
       "description": "$12 per skater, including skate rental. Pay on site (cashless). Adult supervision required; check the organizer for weather closures.",
       "category": "Community",
-      "isVirtual": false
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-29",
+        "temperature": 55,
+        "temperatureUnit": "F",
+        "precipitationChance": 0,
+        "periodName": "Tuesday"
+      }
     },
     {
       "id": "alabama-athletics-mens-basketball-21855",
@@ -114,7 +99,7 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-29",
-        "temperature": 31,
+        "temperature": 30,
         "temperatureUnit": "F",
         "precipitationChance": 0,
         "periodName": "Tuesday Night"
@@ -133,7 +118,14 @@
       "address": "Almon Avenue, Tuscaloosa, AL",
       "description": "$15 per skater, including skate rental. Pay on site (cashless). Adult supervision required; check the organizer for weather closures.",
       "category": "Community",
-      "isVirtual": false
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-30",
+        "temperature": 56,
+        "temperatureUnit": "F",
+        "precipitationChance": 0,
+        "periodName": "Wednesday"
+      }
     },
     {
       "id": "visit-19952_20261231",
@@ -148,7 +140,14 @@
       "address": "Almon Avenue, Tuscaloosa, AL",
       "description": "$15 per skater, including skate rental. Pay on site (cashless). Adult supervision required; check the organizer for weather closures.",
       "category": "Community",
-      "isVirtual": false
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2026-12-31",
+        "temperature": 59,
+        "temperatureUnit": "F",
+        "precipitationChance": 0,
+        "periodName": "Thursday"
+      }
     },
     {
       "id": "visit-19952_20270101",
@@ -163,7 +162,14 @@
       "address": "Almon Avenue, Tuscaloosa, AL",
       "description": "$15 per skater, including skate rental. Pay on site (cashless). Adult supervision required; check the organizer for weather closures.",
       "category": "Community",
-      "isVirtual": false
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2027-01-01",
+        "temperature": 62,
+        "temperatureUnit": "F",
+        "precipitationChance": 20,
+        "periodName": "New Year's Day"
+      }
     },
     {
       "id": "visit-14823_20270102",
@@ -178,7 +184,14 @@
       "address": "1900 Jack Warner Parkway, Tuscaloosa, AL 35401",
       "description": "The Saturday market reopens after the holiday closure. Free admission and parking; held inside, rain or shine.",
       "category": "Community",
-      "isVirtual": false
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2027-01-02",
+        "temperature": 64,
+        "temperatureUnit": "F",
+        "precipitationChance": 5,
+        "periodName": "Saturday"
+      }
     },
     {
       "id": "visit-19952_20270102",
@@ -193,7 +206,14 @@
       "address": "Almon Avenue, Tuscaloosa, AL",
       "description": "$15 per skater, including skate rental. Pay on site (cashless). Adult supervision required; check the organizer for weather closures.",
       "category": "Community",
-      "isVirtual": false
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2027-01-02",
+        "temperature": 64,
+        "temperatureUnit": "F",
+        "precipitationChance": 5,
+        "periodName": "Saturday"
+      }
     },
     {
       "id": "visit-19952_20270103",
@@ -208,7 +228,14 @@
       "address": "Almon Avenue, Tuscaloosa, AL",
       "description": "$10 per skater, including skate rental. Pay on site (cashless). Adult supervision required; check the organizer for weather closures.",
       "category": "Community",
-      "isVirtual": false
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2027-01-03",
+        "temperature": 62,
+        "temperatureUnit": "F",
+        "precipitationChance": 15,
+        "periodName": "Sunday"
+      }
     },
     {
       "id": "alabama-athletics-womens-basketball-21967",
@@ -223,7 +250,14 @@
       "address": "Tuscaloosa, AL",
       "description": "Alabama Women's Basketball in Tuscaloosa. See the official schedule for event details; end time is estimated.",
       "category": "Sports",
-      "isVirtual": false
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2027-01-03",
+        "temperature": 62,
+        "temperatureUnit": "F",
+        "precipitationChance": 15,
+        "periodName": "Sunday"
+      }
     },
     {
       "id": "university-of-alabama-blackboard-basics-virtual-2027-01-04",
@@ -1002,6 +1036,21 @@
       "venue": "Frank Moody Music Building",
       "address": "810 2nd Ave, Tuscaloosa, AL 35401",
       "description": "Join us for a night of fun music for all! Featuring Dr. Kevin Woosley on the piano, accompanied by over 14 other musicians, this concert will feature works ranging from classical to jazz, ballet to rock. Whether you prefer Debussy, Edgar A...",
+      "category": "Campus",
+      "isVirtual": false
+    },
+    {
+      "id": "university-of-alabama-hands-on-ai-series-for-teaching-excellence-haste-workshop-1-assessment-after-chatgpt-what-still-wo",
+      "title": "Hands-on AI Series for Teaching Excellence (HASTE): Workshop 1 - Assessment After ChatGPT: What Still Works?",
+      "source": "University of Alabama",
+      "sourceUrl": "https://calendar.ua.edu/event/hands-on-ai-series-for-teaching-excellence-haste-workshop-1-assessment-after-chatgpt-what-still-works",
+      "start": "2027-02-10T12:00:00-06:00",
+      "end": "2027-02-10T13:15:00-06:00",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "University Hall",
+      "address": "275 KILGORE LANE, TUSCALOOSA, AL 35401",
+      "description": "Hands-on AI Series for Teaching Excellence (HASTE) Workshop 1 - Assessment After ChatGPT: What Still Works? Facilitators: Dr. Lawrence Capello and Dr. Katie Chiou This HASTE workshop will explore the current state of assessment in higher e...",
       "category": "Campus",
       "isVirtual": false
     },
