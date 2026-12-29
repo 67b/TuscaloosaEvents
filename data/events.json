@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-28T21:29:02.620Z",
+  "updatedAt": "2026-12-29T18:49:47.601Z",
   "timezone": "America/Chicago",
   "weatherSource": "https://api.weather.gov/",
-  "weatherUpdatedAt": "2026-12-28T21:29:02.620Z",
+  "weatherUpdatedAt": "2026-12-29T18:49:47.601Z",
   "sources": [
     "University of Alabama",
     "Alabama Athletics",
@@ -13,54 +13,11 @@
     "YMCA of Tuscaloosa"
   ],
   "warnings": [
-    "Visit Tuscaloosa: https://visittuscaloosa.com/wp-json/kraken/v1/events-expanded?date_filter=true&start_date=2026-12-28&end_date=2027-01-27&per_page=50&page=1: HTTP 403. Retained 8 upcoming event(s) from the previous snapshot.",
-    "Tuscaloosa Public Library: https://www.tuscaloosa-library.org/wp-json/tribe/events/v1/events?start_date=2026-12-28&end_date=2027-01-27&per_page=50&page=1: HTTP 403. Retained 0 upcoming event(s) from the previous snapshot."
+    "Visit Tuscaloosa: https://visittuscaloosa.com/wp-json/kraken/v1/events-expanded?date_filter=true&start_date=2026-12-29&end_date=2027-01-28&per_page=50&page=1: HTTP 403. Retained 7 upcoming event(s) from the previous snapshot.",
+    "Tuscaloosa Public Library: https://www.tuscaloosa-library.org/wp-json/tribe/events/v1/events?start_date=2026-12-29&end_date=2027-01-28&per_page=50&page=1: HTTP 403. Retained 0 upcoming event(s) from the previous snapshot.",
+    "Alabama Athletics (https://rolltide.com/sports/womens-soccer/schedule): https://rolltide.com/sports/womens-soccer/schedule: The operation was aborted due to timeout. Retained 0 upcoming event(s) from the previous snapshot."
   ],
   "events": [
-    {
-      "id": "visit-19952_20261228",
-      "title": "Holidays on the Plaza 2026 – Ice Skating",
-      "source": "Visit Tuscaloosa",
-      "sourceUrl": "https://visittuscaloosa.com/event/holidays-on-the-plaza-2026-ice-skating/",
-      "start": "2026-12-28T00:00:00-06:00",
-      "end": "2026-12-29T00:00:00-06:00",
-      "allDay": true,
-      "timeStatus": "unknown",
-      "venue": "",
-      "address": "2230 7th St., Tuscaloosa, AL, 35401",
-      "description": "",
-      "category": "Community",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-12-28",
-        "temperature": 56,
-        "temperatureUnit": "F",
-        "precipitationChance": 0,
-        "periodName": "This Afternoon"
-      }
-    },
-    {
-      "id": "university-of-alabama-up-book-fair-2026-12-28-university-of-alabama-student-center",
-      "title": "UP Book Fair",
-      "source": "University of Alabama",
-      "sourceUrl": "https://calendar.ua.edu/event/up-book-fair-6002",
-      "start": "2026-12-28T18:00:00-06:00",
-      "end": "2026-12-28T21:00:00-06:00",
-      "allDay": false,
-      "timeStatus": "confirmed",
-      "venue": "University of Alabama Student Center",
-      "address": "751 Campus W Dr, Tuscaloosa, Alabama, Tuscaloosa, Alabama",
-      "description": "Join us Thursday, Jan. 28 at 6 p.m. as we step into the coziest book nook on campus at the UP-Book Fair! Create ambient stained-glass candles, custom leather stamped bookmarks, add the newest titles to your TBR Jar. Unlock the mystery with...",
-      "category": "Campus",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-12-28",
-        "temperature": 29,
-        "temperatureUnit": "F",
-        "precipitationChance": 0,
-        "periodName": "Tonight"
-      }
-    },
     {
       "id": "visit-19952_20261229",
       "title": "Holidays on the Plaza 2026 – Ice Skating",
@@ -80,7 +37,7 @@
         "temperature": 55,
         "temperatureUnit": "F",
         "precipitationChance": 0,
-        "periodName": "Tuesday"
+        "periodName": "This Afternoon"
       }
     },
     {
@@ -99,10 +56,10 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-29",
-        "temperature": 30,
+        "temperature": 31,
         "temperatureUnit": "F",
         "precipitationChance": 0,
-        "periodName": "Tuesday Night"
+        "periodName": "Tonight"
       }
     },
     {
@@ -121,7 +78,7 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-30",
-        "temperature": 56,
+        "temperature": 54,
         "temperatureUnit": "F",
         "precipitationChance": 0,
         "periodName": "Wednesday"
@@ -167,7 +124,7 @@
         "forecastDate": "2027-01-01",
         "temperature": 62,
         "temperatureUnit": "F",
-        "precipitationChance": 20,
+        "precipitationChance": 3,
         "periodName": "New Year's Day"
       }
     },
@@ -187,9 +144,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2027-01-02",
-        "temperature": 64,
+        "temperature": 65,
         "temperatureUnit": "F",
-        "precipitationChance": 5,
+        "precipitationChance": 9,
         "periodName": "Saturday"
       }
     },
@@ -209,9 +166,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2027-01-02",
-        "temperature": 64,
+        "temperature": 65,
         "temperatureUnit": "F",
-        "precipitationChance": 5,
+        "precipitationChance": 9,
         "periodName": "Saturday"
       }
     },
@@ -231,9 +188,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2027-01-03",
-        "temperature": 62,
+        "temperature": 65,
         "temperatureUnit": "F",
-        "precipitationChance": 15,
+        "precipitationChance": 10,
         "periodName": "Sunday"
       }
     },
@@ -253,9 +210,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2027-01-03",
-        "temperature": 62,
+        "temperature": 65,
         "temperatureUnit": "F",
-        "precipitationChance": 15,
+        "precipitationChance": 10,
         "periodName": "Sunday"
       }
     },
@@ -272,7 +229,14 @@
       "address": "",
       "description": "Join this session to learn the basics: navigation, key features, and how to build course content from scratch and by copying courses. This session is for instructors, teaching assistants, and course designers and builders. Upcoming session...",
       "category": "Campus",
-      "isVirtual": false
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2027-01-04",
+        "temperature": 61,
+        "temperatureUnit": "F",
+        "precipitationChance": 76,
+        "periodName": "Monday"
+      }
     },
     {
       "id": "university-of-alabama-monitoring-student-success-in-blackboard-virtual-2027-01-04",
@@ -287,7 +251,14 @@
       "address": "",
       "description": "See the signs. Spot the patterns. Support student success. Learn how to use Blackboard’s performance alerts, Gradebook, and Analytics tools to monitor student progress, identify opportunities for early intervention, and make meaningful con...",
       "category": "Campus",
-      "isVirtual": false
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2027-01-04",
+        "temperature": 61,
+        "temperatureUnit": "F",
+        "precipitationChance": 76,
+        "periodName": "Monday"
+      }
     },
     {
       "id": "university-of-alabama-coffee-with-an-expert-2027-01-05-riverchase-united-methodist-church",
@@ -421,6 +392,21 @@
       "venue": "Indoor Tabling (Elephant)",
       "address": "",
       "description": "Refill Your Cup Affirmations is a once-a-month tabling session from 12-2pm on the first Wednesday of each month to remind students that mental health matters. During this tabling students can stop by and write positive affirmations for oth...",
+      "category": "Campus",
+      "isVirtual": false
+    },
+    {
+      "id": "university-of-alabama-designing-exemplary-blackboard-courses-2027-01-07",
+      "title": "Designing Exemplary Blackboard Courses",
+      "source": "University of Alabama",
+      "sourceUrl": "https://calendar.ua.edu/event/designing-exemplary-blackboard-courses-9917",
+      "start": "2027-01-07T13:00:00-06:00",
+      "end": "2027-01-07T14:00:00-06:00",
+      "allDay": false,
+      "timeStatus": "confirmed",
+      "venue": "",
+      "address": "",
+      "description": "Join us to learn how to build a Blackboard course that is clear, organized, and designed for student success. This workshop focuses on course structure and content organization aligned with exemplary course design standards. Participants w...",
       "category": "Campus",
       "isVirtual": false
     },
