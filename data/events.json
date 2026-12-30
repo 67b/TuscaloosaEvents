@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-29T18:49:47.601Z",
+  "updatedAt": "2026-12-30T23:00:18.223Z",
   "timezone": "America/Chicago",
   "weatherSource": "https://api.weather.gov/",
-  "weatherUpdatedAt": "2026-12-29T18:49:47.601Z",
+  "weatherUpdatedAt": "2026-12-30T23:00:18.223Z",
   "sources": [
     "University of Alabama",
     "Alabama Athletics",
@@ -13,55 +13,10 @@
     "YMCA of Tuscaloosa"
   ],
   "warnings": [
-    "Visit Tuscaloosa: https://visittuscaloosa.com/wp-json/kraken/v1/events-expanded?date_filter=true&start_date=2026-12-29&end_date=2027-01-28&per_page=50&page=1: HTTP 403. Retained 7 upcoming event(s) from the previous snapshot.",
-    "Tuscaloosa Public Library: https://www.tuscaloosa-library.org/wp-json/tribe/events/v1/events?start_date=2026-12-29&end_date=2027-01-28&per_page=50&page=1: HTTP 403. Retained 0 upcoming event(s) from the previous snapshot.",
-    "Alabama Athletics (https://rolltide.com/sports/womens-soccer/schedule): https://rolltide.com/sports/womens-soccer/schedule: The operation was aborted due to timeout. Retained 0 upcoming event(s) from the previous snapshot."
+    "Tuscaloosa Public Library: https://www.tuscaloosa-library.org/wp-json/tribe/events/v1/events?start_date=2026-12-30&end_date=2027-01-29&per_page=50&page=1: HTTP 403. Retained 0 upcoming event(s) from the previous snapshot.",
+    "Visit Tuscaloosa: https://visittuscaloosa.com/wp-json/kraken/v1/events-expanded?date_filter=true&start_date=2026-12-30&end_date=2027-01-29&per_page=50&page=1: HTTP 403. Retained 6 upcoming event(s) from the previous snapshot."
   ],
   "events": [
-    {
-      "id": "visit-19952_20261229",
-      "title": "Holidays on the Plaza 2026 – Ice Skating",
-      "source": "Visit Tuscaloosa",
-      "sourceUrl": "https://liveplaytuscaloosa.com/city-events/holidays-on-the-plaza/",
-      "start": "2026-12-29T10:00:00-06:00",
-      "end": "2026-12-29T21:00:00-06:00",
-      "allDay": false,
-      "timeStatus": "confirmed",
-      "venue": "Government Plaza",
-      "address": "Almon Avenue, Tuscaloosa, AL",
-      "description": "$12 per skater, including skate rental. Pay on site (cashless). Adult supervision required; check the organizer for weather closures.",
-      "category": "Community",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-12-29",
-        "temperature": 55,
-        "temperatureUnit": "F",
-        "precipitationChance": 0,
-        "periodName": "This Afternoon"
-      }
-    },
-    {
-      "id": "alabama-athletics-mens-basketball-21855",
-      "title": "Alabama Men's Basketball: Samford",
-      "source": "Alabama Athletics",
-      "sourceUrl": "https://rolltide.com/sports/mens-basketball/schedule",
-      "start": "2026-12-29T21:00:00-06:00",
-      "end": "2026-12-30T05:00:00.000Z",
-      "allDay": false,
-      "timeStatus": "confirmed",
-      "venue": "Coleman Coliseum",
-      "address": "Tuscaloosa, AL",
-      "description": "Alabama Men's Basketball in Tuscaloosa. See the official schedule for event details; end time is estimated.",
-      "category": "Sports",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-12-29",
-        "temperature": 31,
-        "temperatureUnit": "F",
-        "precipitationChance": 0,
-        "periodName": "Tonight"
-      }
-    },
     {
       "id": "visit-19952_20261230",
       "title": "Holidays on the Plaza 2026 – Ice Skating",
@@ -81,7 +36,7 @@
         "temperature": 54,
         "temperatureUnit": "F",
         "precipitationChance": 0,
-        "periodName": "Wednesday"
+        "periodName": "This Afternoon"
       }
     },
     {
@@ -100,7 +55,7 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2026-12-31",
-        "temperature": 59,
+        "temperature": 57,
         "temperatureUnit": "F",
         "precipitationChance": 0,
         "periodName": "Thursday"
@@ -124,7 +79,7 @@
         "forecastDate": "2027-01-01",
         "temperature": 62,
         "temperatureUnit": "F",
-        "precipitationChance": 3,
+        "precipitationChance": 0,
         "periodName": "New Year's Day"
       }
     },
@@ -144,7 +99,7 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2027-01-02",
-        "temperature": 65,
+        "temperature": 66,
         "temperatureUnit": "F",
         "precipitationChance": 9,
         "periodName": "Saturday"
@@ -166,7 +121,7 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2027-01-02",
-        "temperature": 65,
+        "temperature": 66,
         "temperatureUnit": "F",
         "precipitationChance": 9,
         "periodName": "Saturday"
@@ -188,7 +143,7 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2027-01-03",
-        "temperature": 65,
+        "temperature": 67,
         "temperatureUnit": "F",
         "precipitationChance": 10,
         "periodName": "Sunday"
@@ -210,7 +165,7 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2027-01-03",
-        "temperature": 65,
+        "temperature": 67,
         "temperatureUnit": "F",
         "precipitationChance": 10,
         "periodName": "Sunday"
@@ -232,9 +187,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2027-01-04",
-        "temperature": 61,
+        "temperature": 62,
         "temperatureUnit": "F",
-        "precipitationChance": 76,
+        "precipitationChance": 84,
         "periodName": "Monday"
       }
     },
@@ -254,9 +209,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2027-01-04",
-        "temperature": 61,
+        "temperature": 62,
         "temperatureUnit": "F",
-        "precipitationChance": 76,
+        "precipitationChance": 84,
         "periodName": "Monday"
       }
     },
@@ -273,7 +228,14 @@
       "address": "1953 Old Montgomery Highway, Hoover",
       "description": "Join us for our free public programs — and bring a friend! Beyond Human Limits: The Power and Peril of AI Grab a cup and join a lively morning conversation about where artificial intelligence is taking us — and what to watch for along the...",
       "category": "Campus",
-      "isVirtual": false
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2027-01-05",
+        "temperature": 64,
+        "temperatureUnit": "F",
+        "precipitationChance": 51,
+        "periodName": "Tuesday"
+      }
     },
     {
       "id": "university-of-alabama-turnitin-beyond-the-basics-virtual-2027-01-05",
@@ -288,7 +250,14 @@
       "address": "",
       "description": "Think Turnitin is just a plagiarism checker? Think again! Join us for an interactive workshop that explores the essential tools and features available in Turnitin Feedback Studio. You'll learn how to create both standard and multipart assi...",
       "category": "Campus",
-      "isVirtual": false
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2027-01-05",
+        "temperature": 64,
+        "temperatureUnit": "F",
+        "precipitationChance": 51,
+        "periodName": "Tuesday"
+      }
     },
     {
       "id": "university-of-alabama-essential-tech-tools-for-instructors-2027-01-05",
@@ -303,7 +272,14 @@
       "address": "",
       "description": "Empower your teaching with the essential instructional technologies supported at UA! This session introduces faculty to the most impactful tools for course design, delivery, and student engagement. Whether you’re new to UA or looking to re...",
       "category": "Campus",
-      "isVirtual": false
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2027-01-05",
+        "temperature": 64,
+        "temperatureUnit": "F",
+        "precipitationChance": 51,
+        "periodName": "Tuesday"
+      }
     },
     {
       "id": "university-of-alabama-panopto-basics-virtual-2027-01-05",
@@ -318,7 +294,14 @@
       "address": "",
       "description": "Learn to create and edit videos using Panopto, UA’s media manager and lecture capture tool. Upcoming Sessions: January 5, 2027 at 1:00 pm virtual - Register for 1/5 Panopto Basics",
       "category": "Campus",
-      "isVirtual": false
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2027-01-05",
+        "temperature": 64,
+        "temperatureUnit": "F",
+        "precipitationChance": 51,
+        "periodName": "Tuesday"
+      }
     },
     {
       "id": "university-of-alabama-blackboard-gradebook-essentials-2027-01-05",
@@ -333,7 +316,14 @@
       "address": "",
       "description": "Take the mystery out of the Blackboard Gradebook in this hands-on workshop! Learn how to confidently set up and manage your gradebook by creating columns, creating categories, configuring gradebook settings, customizing the grading schema,...",
       "category": "Campus",
-      "isVirtual": false
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2027-01-05",
+        "temperature": 64,
+        "temperatureUnit": "F",
+        "precipitationChance": 51,
+        "periodName": "Tuesday"
+      }
     },
     {
       "id": "alabama-athletics-mens-basketball-21892",
@@ -348,7 +338,14 @@
       "address": "Tuscaloosa, AL",
       "description": "Alabama Men's Basketball in Tuscaloosa. See the official schedule for event details; end time is estimated.",
       "category": "Sports",
-      "isVirtual": false
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2027-01-05",
+        "temperature": 50,
+        "temperatureUnit": "F",
+        "precipitationChance": 38,
+        "periodName": "Tuesday Night"
+      }
     },
     {
       "id": "university-of-alabama-simple-syllabus-workshop-2027-01-06",
