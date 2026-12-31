@@ -123,3 +123,36 @@ test("the Arts Council supplies independent performances and its venue's publish
   assert.deepEqual(await fetchArtsEvents(async () => '{"filters":[]}'), []);
   await assert.rejects(fetchArtsEvents(async () => "{}"), /tuscarts.org.*unrecognized/);
 });
+
+test("calendar refusals log only safe fields and retain rows until expiry", async (t) => {
+  const log = t.mock.method(console, "warn", () => {});
+  const request = t.mock.method(globalThis, "fetch", async () => new Response("private body", {
+    status: 403,
+    headers: {
+      server: "cloudflare", "cf-ray": "0123456789abcdef-ATL", "cf-mitigated": "challenge",
+      "content-type": "text/html; boundary=private", "set-cookie": "private",
+      authorization: "private", location: "https://example.org/?token=private"
+    }
+  }));
+  const warnings = [];
+  const load = () => fetchVisitEvents(fetchText, now);
+  const fresh = await fetchVisitEvents(async () => JSON.stringify([visit]), now);
+  const refresh = createSourceRefresher(fresh, warnings, startOfLocalDay(now));
+  const cached = await refresh(VISIT, load);
+  assert.deepEqual(cached, fresh);
+  assert.equal(warnings[0], "Visit Tuscaloosa: visittuscaloosa.com: HTTP 403. Retained 1 upcoming event(s) from the previous snapshot.");
+  assert.deepEqual(log.mock.calls[0].arguments, [
+    "Visit Tuscaloosa HTTP 403: server=cloudflare cf-ray=0123456789abcdef-ATL content-type=text/html cf-mitigated=challenge"
+  ]);
+
+  request.mock.mockImplementation(async () => new Response(null, {
+    status: 403, headers: { server: "x".repeat(41), "cf-ray": "::warning::", "content-type": "text/html?key=private" }
+  }));
+  const later = createSourceRefresher(cached, warnings, new Date("2026-10-05T05:00:00Z"));
+  assert.deepEqual(await later(VISIT, load), []);
+  assert.match(warnings[1], /Retained 0/);
+  await assert.rejects(fetchText("https://www.tuscaloosa-library.org/?token=private"),
+    { message: "www.tuscaloosa-library.org: HTTP 403" });
+  assert.equal(log.mock.callCount(), 1);
+  assert.equal(request.mock.callCount(), 3);
+});

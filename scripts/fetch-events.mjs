@@ -257,14 +257,37 @@ async function fetchTuscaloosaWeather() {
   return byDate;
 }
 
+// Keep response metadata in the job log only. Error messages reach events.json.
+function logCalendarRefusal(source, headers) {
+  const details = [];
+  const server = headers.get("server");
+  const ray = headers.get("cf-ray");
+  const type = headers.get("content-type")?.split(";", 1)[0].trim();
+  if (server && /^[a-z0-9._-]{1,40}$/i.test(server)) details.push(`server=${server}`);
+  if (ray && /^[a-f0-9]{16}(-[a-z]{3})?$/i.test(ray)) details.push(`cf-ray=${ray}`);
+  if (type && /^[a-z0-9.+-]{1,24}\/[a-z0-9.+-]{1,48}$/i.test(type)) details.push(`content-type=${type}`);
+  if (headers.get("cf-mitigated") === "challenge") details.push("cf-mitigated=challenge");
+  if (details.length) console.warn(`${source} HTTP 403: ${details.join(" ")}`);
+}
+
 export async function fetchText(url) {
+  let requestLabel = url;
   let text;
   try {
     const response = await fetch(url, { ...fetchOptions, signal: AbortSignal.timeout(20000) });
+    if (response.status === 403) {
+      const host = new URL(url).hostname;
+      const source = host === "visittuscaloosa.com" ? VISIT
+        : host === "www.tuscaloosa-library.org" ? LIBRARY : null;
+      if (source) {
+        logCalendarRefusal(source, response.headers);
+        requestLabel = host;
+      }
+    }
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     text = await response.text();
   } catch (error) {
-    if (!shouldUseCurlFallback(error)) throw new Error(`${url}: ${error.message}`);
+    if (!shouldUseCurlFallback(error)) throw new Error(`${requestLabel}: ${error.message}`);
     text = await fetchTextWithCurl(url);
   }
   if (/<title[^>]*>\s*(?:Just a moment\.{0,3}|Access denied|Attention Required!.*Cloudflare)\s*<\/title>|<form\b[^>]*id=["']challenge-form["']/i.test(text)) {
