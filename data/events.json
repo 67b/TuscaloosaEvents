@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-30T23:00:18.223Z",
+  "updatedAt": "2026-12-31T18:43:25.880Z",
   "timezone": "America/Chicago",
   "weatherSource": "https://api.weather.gov/",
-  "weatherUpdatedAt": "2026-12-30T23:00:18.223Z",
+  "weatherUpdatedAt": "2026-12-31T18:43:25.879Z",
   "sources": [
     "University of Alabama",
     "Alabama Athletics",
@@ -13,32 +13,10 @@
     "YMCA of Tuscaloosa"
   ],
   "warnings": [
-    "Tuscaloosa Public Library: https://www.tuscaloosa-library.org/wp-json/tribe/events/v1/events?start_date=2026-12-30&end_date=2027-01-29&per_page=50&page=1: HTTP 403. Retained 0 upcoming event(s) from the previous snapshot.",
-    "Visit Tuscaloosa: https://visittuscaloosa.com/wp-json/kraken/v1/events-expanded?date_filter=true&start_date=2026-12-30&end_date=2027-01-29&per_page=50&page=1: HTTP 403. Retained 6 upcoming event(s) from the previous snapshot."
+    "Visit Tuscaloosa: visittuscaloosa.com: HTTP 403. Retained 5 upcoming event(s) from the previous snapshot.",
+    "Tuscaloosa Public Library: www.tuscaloosa-library.org: HTTP 403. Retained 0 upcoming event(s) from the previous snapshot."
   ],
   "events": [
-    {
-      "id": "visit-19952_20261230",
-      "title": "Holidays on the Plaza 2026 – Ice Skating",
-      "source": "Visit Tuscaloosa",
-      "sourceUrl": "https://liveplaytuscaloosa.com/city-events/holidays-on-the-plaza/",
-      "start": "2026-12-30T10:00:00-06:00",
-      "end": "2026-12-30T21:00:00-06:00",
-      "allDay": false,
-      "timeStatus": "confirmed",
-      "venue": "Government Plaza",
-      "address": "Almon Avenue, Tuscaloosa, AL",
-      "description": "$15 per skater, including skate rental. Pay on site (cashless). Adult supervision required; check the organizer for weather closures.",
-      "category": "Community",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-12-30",
-        "temperature": 54,
-        "temperatureUnit": "F",
-        "precipitationChance": 0,
-        "periodName": "This Afternoon"
-      }
-    },
     {
       "id": "visit-19952_20261231",
       "title": "Holidays on the Plaza 2026 – Ice Skating",
@@ -58,7 +36,7 @@
         "temperature": 57,
         "temperatureUnit": "F",
         "precipitationChance": 0,
-        "periodName": "Thursday"
+        "periodName": "This Afternoon"
       }
     },
     {
@@ -79,7 +57,7 @@
         "forecastDate": "2027-01-01",
         "temperature": 62,
         "temperatureUnit": "F",
-        "precipitationChance": 0,
+        "precipitationChance": 1,
         "periodName": "New Year's Day"
       }
     },
@@ -99,9 +77,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2027-01-02",
-        "temperature": 66,
+        "temperature": 65,
         "temperatureUnit": "F",
-        "precipitationChance": 9,
+        "precipitationChance": 51,
         "periodName": "Saturday"
       }
     },
@@ -121,9 +99,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2027-01-02",
-        "temperature": 66,
+        "temperature": 65,
         "temperatureUnit": "F",
-        "precipitationChance": 9,
+        "precipitationChance": 51,
         "periodName": "Saturday"
       }
     },
@@ -145,7 +123,7 @@
         "forecastDate": "2027-01-03",
         "temperature": 67,
         "temperatureUnit": "F",
-        "precipitationChance": 10,
+        "precipitationChance": 4,
         "periodName": "Sunday"
       }
     },
@@ -167,7 +145,7 @@
         "forecastDate": "2027-01-03",
         "temperature": 67,
         "temperatureUnit": "F",
-        "precipitationChance": 10,
+        "precipitationChance": 4,
         "periodName": "Sunday"
       }
     },
@@ -187,9 +165,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2027-01-04",
-        "temperature": 62,
+        "temperature": 59,
         "temperatureUnit": "F",
-        "precipitationChance": 84,
+        "precipitationChance": 85,
         "periodName": "Monday"
       }
     },
@@ -209,9 +187,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2027-01-04",
-        "temperature": 62,
+        "temperature": 59,
         "temperatureUnit": "F",
-        "precipitationChance": 84,
+        "precipitationChance": 85,
         "periodName": "Monday"
       }
     },
@@ -231,9 +209,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2027-01-05",
-        "temperature": 64,
+        "temperature": 62,
         "temperatureUnit": "F",
-        "precipitationChance": 51,
+        "precipitationChance": 66,
         "periodName": "Tuesday"
       }
     },
@@ -253,9 +231,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2027-01-05",
-        "temperature": 64,
+        "temperature": 62,
         "temperatureUnit": "F",
-        "precipitationChance": 51,
+        "precipitationChance": 66,
         "periodName": "Tuesday"
       }
     },
@@ -275,9 +253,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2027-01-05",
-        "temperature": 64,
+        "temperature": 62,
         "temperatureUnit": "F",
-        "precipitationChance": 51,
+        "precipitationChance": 66,
         "periodName": "Tuesday"
       }
     },
@@ -297,9 +275,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2027-01-05",
-        "temperature": 64,
+        "temperature": 62,
         "temperatureUnit": "F",
-        "precipitationChance": 51,
+        "precipitationChance": 66,
         "periodName": "Tuesday"
       }
     },
@@ -319,9 +297,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2027-01-05",
-        "temperature": 64,
+        "temperature": 62,
         "temperatureUnit": "F",
-        "precipitationChance": 51,
+        "precipitationChance": 66,
         "periodName": "Tuesday"
       }
     },
@@ -343,7 +321,7 @@
         "forecastDate": "2027-01-05",
         "temperature": 50,
         "temperatureUnit": "F",
-        "precipitationChance": 38,
+        "precipitationChance": 44,
         "periodName": "Tuesday Night"
       }
     },
@@ -360,7 +338,14 @@
       "address": "",
       "description": "Learn the basics of using Simple Syllabus in this hands-on webinar for instructors. We’ll cover how to access Simple Syllabus, add it to your Blackboard courses, edit and customize syllabus content, review syllabus accessibility, and publi...",
       "category": "Campus",
-      "isVirtual": false
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2027-01-06",
+        "temperature": 63,
+        "temperatureUnit": "F",
+        "precipitationChance": 29,
+        "periodName": "Wednesday"
+      }
     },
     {
       "id": "university-of-alabama-gradescope-essentials-virtual-2027-01-06",
@@ -375,7 +360,14 @@
       "address": "",
       "description": "Looking for a more efficient way to grade student work? Join us for an introduction to Gradescope, a tool designed to simplify grading and feedback. Learn how to create assignments, manage student submissions, use grading rubrics, and conn...",
       "category": "Campus",
-      "isVirtual": false
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2027-01-06",
+        "temperature": 63,
+        "temperatureUnit": "F",
+        "precipitationChance": 29,
+        "periodName": "Wednesday"
+      }
     },
     {
       "id": "university-of-alabama-refill-your-cup-affirmations-2027-01-06-indoor-tabling-elephant",
@@ -390,7 +382,14 @@
       "address": "",
       "description": "Refill Your Cup Affirmations is a once-a-month tabling session from 12-2pm on the first Wednesday of each month to remind students that mental health matters. During this tabling students can stop by and write positive affirmations for oth...",
       "category": "Campus",
-      "isVirtual": false
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2027-01-06",
+        "temperature": 63,
+        "temperatureUnit": "F",
+        "precipitationChance": 29,
+        "periodName": "Wednesday"
+      }
     },
     {
       "id": "university-of-alabama-designing-exemplary-blackboard-courses-2027-01-07",
