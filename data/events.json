@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-31T18:43:25.880Z",
+  "updatedAt": "2027-01-01T18:51:06.996Z",
   "timezone": "America/Chicago",
   "weatherSource": "https://api.weather.gov/",
-  "weatherUpdatedAt": "2026-12-31T18:43:25.879Z",
+  "weatherUpdatedAt": "2027-01-01T18:51:06.996Z",
   "sources": [
     "University of Alabama",
     "Alabama Athletics",
@@ -13,32 +13,10 @@
     "YMCA of Tuscaloosa"
   ],
   "warnings": [
-    "Visit Tuscaloosa: visittuscaloosa.com: HTTP 403. Retained 5 upcoming event(s) from the previous snapshot.",
-    "Tuscaloosa Public Library: www.tuscaloosa-library.org: HTTP 403. Retained 0 upcoming event(s) from the previous snapshot."
+    "Tuscaloosa Public Library: www.tuscaloosa-library.org: HTTP 403. Retained 0 upcoming event(s) from the previous snapshot.",
+    "Visit Tuscaloosa: visittuscaloosa.com: HTTP 403. Retained 4 upcoming event(s) from the previous snapshot."
   ],
   "events": [
-    {
-      "id": "visit-19952_20261231",
-      "title": "Holidays on the Plaza 2026 – Ice Skating",
-      "source": "Visit Tuscaloosa",
-      "sourceUrl": "https://liveplaytuscaloosa.com/city-events/holidays-on-the-plaza/",
-      "start": "2026-12-31T10:00:00-06:00",
-      "end": "2026-12-31T18:00:00-06:00",
-      "allDay": false,
-      "timeStatus": "confirmed",
-      "venue": "Government Plaza",
-      "address": "Almon Avenue, Tuscaloosa, AL",
-      "description": "$15 per skater, including skate rental. Pay on site (cashless). Adult supervision required; check the organizer for weather closures.",
-      "category": "Community",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2026-12-31",
-        "temperature": 57,
-        "temperatureUnit": "F",
-        "precipitationChance": 0,
-        "periodName": "This Afternoon"
-      }
-    },
     {
       "id": "visit-19952_20270101",
       "title": "Holidays on the Plaza 2026 – Ice Skating",
@@ -57,7 +35,7 @@
         "forecastDate": "2027-01-01",
         "temperature": 62,
         "temperatureUnit": "F",
-        "precipitationChance": 1,
+        "precipitationChance": 6,
         "periodName": "New Year's Day"
       }
     },
@@ -77,9 +55,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2027-01-02",
-        "temperature": 65,
+        "temperature": 63,
         "temperatureUnit": "F",
-        "precipitationChance": 51,
+        "precipitationChance": 46,
         "periodName": "Saturday"
       }
     },
@@ -99,9 +77,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2027-01-02",
-        "temperature": 65,
+        "temperature": 63,
         "temperatureUnit": "F",
-        "precipitationChance": 51,
+        "precipitationChance": 46,
         "periodName": "Saturday"
       }
     },
@@ -121,9 +99,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2027-01-03",
-        "temperature": 67,
+        "temperature": 63,
         "temperatureUnit": "F",
-        "precipitationChance": 4,
+        "precipitationChance": 19,
         "periodName": "Sunday"
       }
     },
@@ -143,9 +121,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2027-01-03",
-        "temperature": 67,
+        "temperature": 63,
         "temperatureUnit": "F",
-        "precipitationChance": 4,
+        "precipitationChance": 19,
         "periodName": "Sunday"
       }
     },
@@ -165,9 +143,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2027-01-04",
-        "temperature": 59,
+        "temperature": 57,
         "temperatureUnit": "F",
-        "precipitationChance": 85,
+        "precipitationChance": 73,
         "periodName": "Monday"
       }
     },
@@ -187,9 +165,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2027-01-04",
-        "temperature": 59,
+        "temperature": 57,
         "temperatureUnit": "F",
-        "precipitationChance": 85,
+        "precipitationChance": 73,
         "periodName": "Monday"
       }
     },
@@ -209,9 +187,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2027-01-05",
-        "temperature": 62,
+        "temperature": 58,
         "temperatureUnit": "F",
-        "precipitationChance": 66,
+        "precipitationChance": 60,
         "periodName": "Tuesday"
       }
     },
@@ -231,9 +209,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2027-01-05",
-        "temperature": 62,
+        "temperature": 58,
         "temperatureUnit": "F",
-        "precipitationChance": 66,
+        "precipitationChance": 60,
         "periodName": "Tuesday"
       }
     },
@@ -253,9 +231,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2027-01-05",
-        "temperature": 62,
+        "temperature": 58,
         "temperatureUnit": "F",
-        "precipitationChance": 66,
+        "precipitationChance": 60,
         "periodName": "Tuesday"
       }
     },
@@ -275,9 +253,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2027-01-05",
-        "temperature": 62,
+        "temperature": 58,
         "temperatureUnit": "F",
-        "precipitationChance": 66,
+        "precipitationChance": 60,
         "periodName": "Tuesday"
       }
     },
@@ -297,9 +275,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2027-01-05",
-        "temperature": 62,
+        "temperature": 58,
         "temperatureUnit": "F",
-        "precipitationChance": 66,
+        "precipitationChance": 60,
         "periodName": "Tuesday"
       }
     },
@@ -319,7 +297,7 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2027-01-05",
-        "temperature": 50,
+        "temperature": 47,
         "temperatureUnit": "F",
         "precipitationChance": 44,
         "periodName": "Tuesday Night"
@@ -341,7 +319,7 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2027-01-06",
-        "temperature": 63,
+        "temperature": 62,
         "temperatureUnit": "F",
         "precipitationChance": 29,
         "periodName": "Wednesday"
@@ -363,7 +341,7 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2027-01-06",
-        "temperature": 63,
+        "temperature": 62,
         "temperatureUnit": "F",
         "precipitationChance": 29,
         "periodName": "Wednesday"
@@ -385,7 +363,7 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2027-01-06",
-        "temperature": 63,
+        "temperature": 62,
         "temperatureUnit": "F",
         "precipitationChance": 29,
         "periodName": "Wednesday"
@@ -404,7 +382,14 @@
       "address": "",
       "description": "Join us to learn how to build a Blackboard course that is clear, organized, and designed for student success. This workshop focuses on course structure and content organization aligned with exemplary course design standards. Participants w...",
       "category": "Campus",
-      "isVirtual": false
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2027-01-07",
+        "temperature": 64,
+        "temperatureUnit": "F",
+        "precipitationChance": 13,
+        "periodName": "Thursday"
+      }
     },
     {
       "id": "alabama-athletics-womens-basketball-21968",
@@ -419,7 +404,14 @@
       "address": "Tuscaloosa, AL",
       "description": "Alabama Women's Basketball in Tuscaloosa. See the official schedule for event details; end time is estimated.",
       "category": "Sports",
-      "isVirtual": false
+      "isVirtual": false,
+      "weather": {
+        "forecastDate": "2027-01-07",
+        "temperature": 46,
+        "temperatureUnit": "F",
+        "precipitationChance": 7,
+        "periodName": "Thursday Night"
+      }
     },
     {
       "id": "alabama-athletics-swimming-and-diving-21865",
@@ -588,7 +580,7 @@
     },
     {
       "id": "alabama-athletics-womens-gymnastics-22075",
-      "title": "Alabama Gymnastics: New Hampshire",
+      "title": "Alabama Gymnastics: Be the Change Quad Meet",
       "source": "Alabama Athletics",
       "sourceUrl": "https://rolltide.com/sports/womens-gymnastics/schedule",
       "start": "2027-01-22T18:30:00-06:00",
@@ -597,37 +589,7 @@
       "timeStatus": "confirmed",
       "venue": "Coleman Coliseum",
       "address": "Tuscaloosa, AL",
-      "description": "Alabama Gymnastics in Tuscaloosa. See the official schedule for event details; end time is estimated.",
-      "category": "Sports",
-      "isVirtual": false
-    },
-    {
-      "id": "alabama-athletics-womens-gymnastics-22233",
-      "title": "Alabama Gymnastics: Sacramento State",
-      "source": "Alabama Athletics",
-      "sourceUrl": "https://rolltide.com/sports/womens-gymnastics/schedule",
-      "start": "2027-01-22T18:30:00-06:00",
-      "end": "2027-01-23T02:30:00.000Z",
-      "allDay": false,
-      "timeStatus": "confirmed",
-      "venue": "Coleman Coliseum",
-      "address": "Tuscaloosa, AL",
-      "description": "Alabama Gymnastics in Tuscaloosa. See the official schedule for event details; end time is estimated.",
-      "category": "Sports",
-      "isVirtual": false
-    },
-    {
-      "id": "alabama-athletics-womens-gymnastics-22234",
-      "title": "Alabama Gymnastics: Southeast Missouri State",
-      "source": "Alabama Athletics",
-      "sourceUrl": "https://rolltide.com/sports/womens-gymnastics/schedule",
-      "start": "2027-01-22T18:30:00-06:00",
-      "end": "2027-01-23T02:30:00.000Z",
-      "allDay": false,
-      "timeStatus": "confirmed",
-      "venue": "Coleman Coliseum",
-      "address": "Tuscaloosa, AL",
-      "description": "Alabama Gymnastics in Tuscaloosa. See the official schedule for event details; end time is estimated.",
+      "description": "Capes and Crowns Night with New Hampshire, Sacramento State and Southeast Missouri State. Alabama Gymnastics in Tuscaloosa. See the official schedule for event details; end time is estimated.",
       "category": "Sports",
       "isVirtual": false
     },
