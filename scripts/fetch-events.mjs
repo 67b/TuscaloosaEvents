@@ -1,6 +1,6 @@
 import { pathToFileURL } from "node:url";
 import { applyCuratedEvents, YMCA } from "./lib/curated-events.mjs";
-import { ATHLETICS_SCHEDULES, parseAthleticsSchedule } from "./lib/athletics.mjs";
+import { ATHLETICS_SCHEDULES, combineQuadMeet, parseAthleticsSchedule } from "./lib/athletics.mjs";
 import {
   ARTS_COUNCIL, LIBRARY, VISIT, fetchArtsEvents, fetchLibraryEvents, fetchVisitEvents,
   preferArtsPerformances, startOfLocalDay
@@ -40,8 +40,9 @@ export function createSourceRefresher(previous, warnings, today = startOfLocalDa
     try {
       return await load();
     } catch (error) {
-      const cached = previous.filter((event) => event.source === source
+      const upcoming = previous.filter((event) => event.source === source
         && (!sourceUrl || event.sourceUrl === sourceUrl) && new Date(event.start) >= today);
+      const cached = source === ATHLETICS ? combineQuadMeet(upcoming) : upcoming;
       const label = sourceUrl ? `${source} (${sourceUrl})` : source;
       warnings.push(`${label}: ${error.message}. Retained ${cached.length} upcoming event(s) from the previous snapshot.`);
       return cached;

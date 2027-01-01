@@ -32,6 +32,7 @@ export function parseAthleticsSchedule(html, sport) {
   if (!Array.isArray(games)) throw new Error(`${sport.name}: schedule game list unavailable`);
 
   const events = [];
+  const quadRows = [];
   for (const index of games) {
     const game = read(index);
     if (!game || !/^Tuscaloosa\b/i.test(read(game.location) || "") || read(game.location_indicator) === "A") continue;
@@ -66,8 +67,35 @@ export function parseAthleticsSchedule(html, sport) {
       category: "Sports",
       isVirtual: false
     });
+    const tournament = read(game.tournament);
+    if (sport.slug === "womens-gymnastics" && read(tournament?.id) === 696
+      && read(tournament.title) === quadTitle) quadRows.push(events.at(-1));
   }
-  return events;
+  return combineQuadMeet(events, quadRows);
+}
+
+// The 2027 schedule lists one row per opponent for this single home meet.
+// https://rolltide.com/news/2026/11/3/meet-times-tv-designations-unveiled-for-2027-gymnastics-season
+const quadTitle = "Be the Change Quad Meet";
+const quadIds = [22075, 22233, 22234].map((id) => `alabama-athletics-womens-gymnastics-${id}`);
+
+// Older snapshots lack tournament metadata. Only migrate the verified occurrences.
+export function combineQuadMeet(events, rows = events.filter((event) =>
+  quadIds.includes(event.id) && event.start.startsWith("2027-01-22T"))) {
+  if (rows.length !== 3) return events;
+  const ordered = quadIds.map((id) => rows.find((row) => row.id === id));
+  const [first] = ordered;
+  if (!ordered.every((row) => row && row.start === first.start && row.venue === first.venue
+    && row.timeStatus === "confirmed" && row.title.startsWith("Alabama Gymnastics: "))) return events;
+
+  const opponents = ordered.map((row) => row.title.slice("Alabama Gymnastics: ".length));
+  const meet = {
+    ...first,
+    title: `Alabama Gymnastics: ${quadTitle}`,
+    description: `Capes and Crowns Night with ${opponents[0]}, ${opponents[1]} and ${opponents[2]}. ${first.description}`
+  };
+  return events.filter((event) => !rows.includes(event) || event === first)
+    .map((event) => event === first ? meet : event);
 }
 
 // Dates in the schedule are local wall-clock dates; honor CST as well as CDT.

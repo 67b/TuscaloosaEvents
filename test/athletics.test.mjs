@@ -1,5 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
+import { createSourceRefresher } from "../scripts/fetch-events.mjs";
 import { ATHLETICS_SCHEDULES, parseAthleticsSchedule } from "../scripts/lib/athletics.mjs";
 import { normalizeEvent, validateEvents } from "../scripts/lib/normalize.mjs";
 
@@ -78,4 +79,49 @@ test("omits cancelled and postponed events", () => {
 test("changed/missing source markup raises a warning instead of silently returning no games", () => {
   assert.throws(() => parseAthleticsSchedule("<html>Blocked</html>", sport("football")), /schedule data unavailable/);
   assert.deepEqual(parseAthleticsSchedule(page([]), sport("football")), []);
+});
+
+const gymnastics = sport("womens-gymnastics");
+const quad = [[22075, "New Hampshire"], [22233, "Sacramento State"], [22234, "Southeast Missouri State"]]
+  .map(([id, title]) => game({
+    id, opponent: { title }, date: "2027-01-22T18:30:00", time: "6:30 p.m. CT",
+    tournament: { id: 696, title: "Be the Change Quad Meet" }
+  }));
+const parseGymnastics = (games) => parseAthleticsSchedule(page(games), gymnastics);
+
+test("one named quad meet keeps its ID and opponents regardless of schedule order", () => {
+  const [meet] = parseGymnastics(quad);
+  assert.deepEqual(parseGymnastics([...quad].reverse()), [meet]);
+  assert.equal(meet.id, "alabama-athletics-womens-gymnastics-22075");
+  assert.equal(meet.title, "Alabama Gymnastics: Be the Change Quad Meet");
+  assert.match(meet.description, /New Hampshire, Sacramento State and Southeast Missouri State/);
+  assert.equal(meet.start, "2027-01-22T18:30:00-06:00");
+  assert.equal(meet.timeStatus, "confirmed");
+  assert.equal(meet.venue, "Coleman Coliseum");
+  assert.equal(meet.sourceUrl, gymnastics.url);
+});
+
+test("unrelated games, repeated opponents, and incomplete or conflicting meets stay separate", () => {
+  const other = { ...quad[0], id: 999, tournament: null };
+  const repeat = { ...other, id: 1000, time: "8 p.m. CT" };
+  assert.deepEqual(parseGymnastics([...quad, other, repeat]),
+    [...parseGymnastics(quad), ...parseGymnastics([other, repeat])]);
+  assert.equal(parseGymnastics(quad.slice(1)).length, 2);
+  assert.equal(parseGymnastics([{ ...quad[0], tournament: null }, ...quad.slice(1)]).length, 3);
+  assert.equal(parseGymnastics([{ ...quad[0], time: "8 p.m. CT" }, ...quad.slice(1)]).length, 3);
+});
+
+test("a failed refresh consolidates legacy rows once and lets the meet expire", async () => {
+  const legacy = parseGymnastics(quad.map((row) => ({ ...row, tournament: null }))).map(normalizeEvent);
+  assert.equal(legacy.length, 3);
+  const fallback = (previous, day = "2027-01-01") => {
+    const refresh = createSourceRefresher(previous, [], new Date(day + "T00:00:00-06:00"));
+    return refresh("Alabama Athletics", async () => { throw new Error("offline"); }, gymnastics.url);
+  };
+  const cached = await fallback(legacy);
+  assert.deepEqual(cached, parseGymnastics(quad).map(normalizeEvent));
+  assert.deepEqual(await fallback(cached), cached);
+  assert.deepEqual(await fallback(cached, "2027-01-23"), []);
+  const later = legacy.map((row) => ({ ...row, start: "2027-01-29T18:30:00-06:00" }));
+  assert.deepEqual(await fallback(later), later);
 });
