@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2027-01-01T18:51:06.996Z",
+  "updatedAt": "2027-01-02T17:24:06.435Z",
   "timezone": "America/Chicago",
   "weatherSource": "https://api.weather.gov/",
-  "weatherUpdatedAt": "2027-01-01T18:51:06.996Z",
+  "weatherUpdatedAt": "2027-01-02T17:24:06.434Z",
   "sources": [
     "University of Alabama",
     "Alabama Athletics",
@@ -14,31 +14,9 @@
   ],
   "warnings": [
     "Tuscaloosa Public Library: www.tuscaloosa-library.org: HTTP 403. Retained 0 upcoming event(s) from the previous snapshot.",
-    "Visit Tuscaloosa: visittuscaloosa.com: HTTP 403. Retained 4 upcoming event(s) from the previous snapshot."
+    "Visit Tuscaloosa: visittuscaloosa.com: HTTP 403. Retained 3 upcoming event(s) from the previous snapshot."
   ],
   "events": [
-    {
-      "id": "visit-19952_20270101",
-      "title": "Holidays on the Plaza 2026 – Ice Skating",
-      "source": "Visit Tuscaloosa",
-      "sourceUrl": "https://liveplaytuscaloosa.com/city-events/holidays-on-the-plaza/",
-      "start": "2027-01-01T10:00:00-06:00",
-      "end": "2027-01-01T22:00:00-06:00",
-      "allDay": false,
-      "timeStatus": "confirmed",
-      "venue": "Government Plaza",
-      "address": "Almon Avenue, Tuscaloosa, AL",
-      "description": "$15 per skater, including skate rental. Pay on site (cashless). Adult supervision required; check the organizer for weather closures.",
-      "category": "Community",
-      "isVirtual": false,
-      "weather": {
-        "forecastDate": "2027-01-01",
-        "temperature": 62,
-        "temperatureUnit": "F",
-        "precipitationChance": 6,
-        "periodName": "New Year's Day"
-      }
-    },
     {
       "id": "visit-14823_20270102",
       "title": "Tuscaloosa Farmers Market",
@@ -57,8 +35,8 @@
         "forecastDate": "2027-01-02",
         "temperature": 63,
         "temperatureUnit": "F",
-        "precipitationChance": 46,
-        "periodName": "Saturday"
+        "precipitationChance": 57,
+        "periodName": "Today"
       }
     },
     {
@@ -79,8 +57,8 @@
         "forecastDate": "2027-01-02",
         "temperature": 63,
         "temperatureUnit": "F",
-        "precipitationChance": 46,
-        "periodName": "Saturday"
+        "precipitationChance": 57,
+        "periodName": "Today"
       }
     },
     {
@@ -99,9 +77,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2027-01-03",
-        "temperature": 63,
+        "temperature": 61,
         "temperatureUnit": "F",
-        "precipitationChance": 19,
+        "precipitationChance": 22,
         "periodName": "Sunday"
       }
     },
@@ -121,9 +99,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2027-01-03",
-        "temperature": 63,
+        "temperature": 61,
         "temperatureUnit": "F",
-        "precipitationChance": 19,
+        "precipitationChance": 22,
         "periodName": "Sunday"
       }
     },
@@ -143,9 +121,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2027-01-04",
-        "temperature": 57,
+        "temperature": 55,
         "temperatureUnit": "F",
-        "precipitationChance": 73,
+        "precipitationChance": 53,
         "periodName": "Monday"
       }
     },
@@ -165,9 +143,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2027-01-04",
-        "temperature": 57,
+        "temperature": 55,
         "temperatureUnit": "F",
-        "precipitationChance": 73,
+        "precipitationChance": 53,
         "periodName": "Monday"
       }
     },
@@ -187,9 +165,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2027-01-05",
-        "temperature": 58,
+        "temperature": 57,
         "temperatureUnit": "F",
-        "precipitationChance": 60,
+        "precipitationChance": 49,
         "periodName": "Tuesday"
       }
     },
@@ -209,9 +187,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2027-01-05",
-        "temperature": 58,
+        "temperature": 57,
         "temperatureUnit": "F",
-        "precipitationChance": 60,
+        "precipitationChance": 49,
         "periodName": "Tuesday"
       }
     },
@@ -231,9 +209,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2027-01-05",
-        "temperature": 58,
+        "temperature": 57,
         "temperatureUnit": "F",
-        "precipitationChance": 60,
+        "precipitationChance": 49,
         "periodName": "Tuesday"
       }
     },
@@ -253,9 +231,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2027-01-05",
-        "temperature": 58,
+        "temperature": 57,
         "temperatureUnit": "F",
-        "precipitationChance": 60,
+        "precipitationChance": 49,
         "periodName": "Tuesday"
       }
     },
@@ -275,9 +253,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2027-01-05",
-        "temperature": 58,
+        "temperature": 57,
         "temperatureUnit": "F",
-        "precipitationChance": 60,
+        "precipitationChance": 49,
         "periodName": "Tuesday"
       }
     },
@@ -297,9 +275,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2027-01-05",
-        "temperature": 47,
+        "temperature": 45,
         "temperatureUnit": "F",
-        "precipitationChance": 44,
+        "precipitationChance": 48,
         "periodName": "Tuesday Night"
       }
     },
@@ -319,9 +297,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2027-01-06",
-        "temperature": 62,
+        "temperature": 60,
         "temperatureUnit": "F",
-        "precipitationChance": 29,
+        "precipitationChance": 35,
         "periodName": "Wednesday"
       }
     },
@@ -341,9 +319,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2027-01-06",
-        "temperature": 62,
+        "temperature": 60,
         "temperatureUnit": "F",
-        "precipitationChance": 29,
+        "precipitationChance": 35,
         "periodName": "Wednesday"
       }
     },
@@ -363,9 +341,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2027-01-06",
-        "temperature": 62,
+        "temperature": 60,
         "temperatureUnit": "F",
-        "precipitationChance": 29,
+        "precipitationChance": 35,
         "periodName": "Wednesday"
       }
     },
@@ -387,7 +365,7 @@
         "forecastDate": "2027-01-07",
         "temperature": 64,
         "temperatureUnit": "F",
-        "precipitationChance": 13,
+        "precipitationChance": 3,
         "periodName": "Thursday"
       }
     },
@@ -407,9 +385,9 @@
       "isVirtual": false,
       "weather": {
         "forecastDate": "2027-01-07",
-        "temperature": 46,
+        "temperature": 44,
         "temperatureUnit": "F",
-        "precipitationChance": 7,
+        "precipitationChance": 1,
         "periodName": "Thursday Night"
       }
     },
